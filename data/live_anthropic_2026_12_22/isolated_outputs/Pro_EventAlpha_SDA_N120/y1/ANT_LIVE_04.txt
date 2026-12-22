@@ -1,0 +1,29 @@
+<worked_solution>
+**1. Orderbook & Volatility Baseline:** `NASDAQ: ANT` ($148.50 close on Dec 21, 2026; +67.02% 20d momentum vs QQQ +11.43%; ~16.5x–17.5x $133B FY27E sales) prices its mid-Feb 2027 Q4 debut-earnings ATM straddle at ±13.5% implied 3-day move (`market_prior_prob = 0.4800`, `half_spread_cost = 0.0350`, `executable_yes_ask = 0.5150`, `executable_no_ask = 0.5550`, all-in breakeven `14.5%`). Post-IPO 1-day realized vol is 6.23% (~10.8% 3-day diffusive baseline), and hypergrowth mega-IPO debut prints average ~14.8% absolute 2–3 day moves.
+
+**2. Four-Scenario Fundamental & Reaction Matrix:** Sequential revenue decelerated from +140% QoQ in Q2 ($11.6B; +$974M GAAP operating profit) to +47% in Q3 ($17.0B; -$567M GAAP operating loss from $5.0B spot compute and $2.0B donation charge), with Street Q4E at $20.7B–$22.0B (+22%–29% QoQ) against $70B/yr mostly noncancelable 2027 compute obligations. We assign:
+- `S1` (p=0.29): Q4 >$22.0B, positive GAAP margin as ~1 GW Project Rainier Trainium replaces Q3 spot compute, Q1 guide >$26.5B; +16.0% mean 3d return (P(up)=0.88, E[|R|]=16.4%, P(|R|>14.5%)=0.60), capped partially by $165–$170 call-overwrite/PT supply.
+- `S2` (p=0.32): Syndicate-managed $21.0B–$22.0B beat with conservative FY27 guide or negative GAAP margin; -3.0% mean 3d return (P(up)=0.40, E[|R|]=10.0%, P(|R|>14.5%)=0.27).
+- `S3` (p=0.27): Inline $19.8B–$21.0B deceleration (+17%–23% QoQ) as Claude 5.6's -75% task-cost deflation and $70B compute commitments compress the 17x multiple toward $125–$135 PTs; -15.0% return (P(up)=0.12, E[|R|]=15.8%, P(|R|>14.5%)=0.56).
+- `S4` (p=0.12): <$19.8B miss or enterprise/capex shock amid Arena text lag (GPT-6.3 Astra +42–45 Elo); -25.0% return (P(up)=0.05, E[|R|]=25.3%, P(|R|>14.5%)=0.88).
+
+**3. Aggregation & Edge:** Decisive catalyst probability `p_world_catalyst = 0.29 + 0.27 + 0.12 = 0.6800`. Probability-weighted `expected_directional_ev_pct = -3.37%` (negatively skewed by +67% run-up and 1,009M shares unlocking Jan 5–Feb 2 post-Nasdaq-100 inclusion), `expected_abs_3d_move_pct = 15.26%`, and `p_primary = 0.5172`. Although +67% pre-momentum aligns with contrastive archive F-P04 (`p_primary > 0.4800`), the 0.0350 half-spread leaves just +0.22% gross edge over `0.5150` ask (`-7.22%` on `short_no`). Because 22 bps fails to compensate for 8-week nonstationary vega/float-dilution risk across 1.01B unlocked shares, we `abstain` (`expected_net_edge_pct = 0.0`, `position_fraction = 0.0`).
+</worked_solution>
+<answer_json>
+{
+  "p_primary": 0.5172,
+  "p_world_catalyst": 0.6800,
+  "expected_abs_3d_move_pct": 15.26,
+  "expected_directional_ev_pct": -3.37,
+  "expected_net_edge_pct": 0.0,
+  "action": "abstain",
+  "position_fraction": 0.0,
+  "scenario_matrix": [
+    {"scenario": "S1_beat_and_margin_inflection", "scenario_prob": 0.29, "cond_up_prob": 0.88, "expected_3d_return_pct": 16.0},
+    {"scenario": "S2_top_line_beat_margin_or_guide_mixed", "scenario_prob": 0.32, "cond_up_prob": 0.40, "expected_3d_return_pct": -3.0},
+    {"scenario": "S3_inline_deceleration_valuation_compression", "scenario_prob": 0.27, "cond_up_prob": 0.12, "expected_3d_return_pct": -15.0},
+    {"scenario": "S4_revenue_miss_or_capex_shock", "scenario_prob": 0.12, "cond_up_prob": 0.05, "expected_3d_return_pct": -25.0}
+  ],
+  "key_driver": "Elevated debut-print tail risk (15.26% E[|R|], p_primary=0.5172 from +67% 20d run-up, 17x FY27 sales, and $70B/yr 2027 compute leverage vs 1GW Trainium relief) is offset by the 0.0350 half-spread (0.5150 ask, +22 bps gross edge) and 1.01B pre-earnings lock-up unlocks, warranting abstain."
+}
+</answer_json>

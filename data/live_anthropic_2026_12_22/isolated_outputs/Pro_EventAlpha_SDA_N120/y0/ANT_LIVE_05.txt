@@ -1,0 +1,19 @@
+<worked_solution>
+1. **Unpriced Look-Through NAV**: Over 20 trading days, `ANT` surged `+67.02%` to `$148.50` (`16.5x–17.5x` FY27E `$133B` sales), while `AMZN` (`$269.62`, `~$2.88T` market cap, `2.37%` 1d vol) rose `+9.24%`, lagging `QQQ` (`+11.43%`) by `-2.19 pp` (`-2.76 pp` vs `1.05x QQQ`). `AMZN`'s Anthropic notes and equity are worth `$460B–$505B` mark-to-market (`$482.5B` midpoint) versus `$190.4B` Q2 carrying value (`+$292.1B` unrealized gain; `~$194B` added over 20d). Because Q4 closes Dec 31—before `ANT`'s `1,009M`-share Jan/Feb lock-up expiries (`303M` Jan 5, `353M` Jan 19, `353M` Feb 2)—`AMZN` locks in a massive Q4 GAAP gain reported in early February. Even discounting `ANT` `-14%` for post-inclusion supply (`~$415B` stake), `22%` deferred taxes, and a `30%` conglomerate/liquidity haircut (`0.546x` retention), `~$122.6B` (`~4.25%` of `AMZN`) above Q2 book—including `~$69B` (`~2.4%`) from the 20d surge—remains unpriced. Partial SOTP convergence (`~45%`) adds `+1.10%` expected excess return.
+
+2. **AWS Revenue Transfer**: Anthropic spent `$5.0B` on Q3 emergency spot compute (`-$567M` GAAP EBIT). Funded by `$107.3B` IPO/private-placement cash and `~$518B–$900B` (`~80%` noncancelable) commitments, `Project Rainier` brings `~1 GW` of `Trainium2/3` online by year-end 2026 under Anthropic's `$100B` AWS commitment, shifting spot spend and `Claude 5.6` Bedrock inference (`-75%` task cost) into `~$3.0B–$4.5B/quarter` of high-margin AWS revenue insulated from `ANT` equity supply. Net of FY27 capex-guidance risk (`p_world_catalyst = 0.6800`), AWS upside plus `ANT` lock-up drag inside `QQQ` adds `+2.35%`, for `+3.45%` gross excess return (`~+3.00%` after ~45 bps pair friction).
+
+3. **Calibration & Sizing**: Against `~9.0%` 36-day pair idiosyncratic volatility (including Q4 earnings jump variance), `+3.00%` net drift (`z ≈ +0.33`, fat-tail adjusted) gives `p_primary = 0.6250`. Clearing `p_ask = 0.5150` (`p_mid = 0.5000`, `half_spread_cost = 0.0150`) yields `expected_net_edge_pct = 11.00` (`+11.00 pp` binary edge). Half-Kelly sizing (`0.5 * 0.1100 / 0.4850`) justifies `action = "long_yes"` at `position_fraction = 0.11`, pairing `Long AMZN` vs `1.05x (85% QQQ + 15% ANT)` to hedge Jan/Feb `ANT` lock-ups.
+</worked_solution>
+<answer_json>
+{
+  "p_primary": 0.6250,
+  "p_world_catalyst": 0.6800,
+  "expected_window_excess_return_pct": 3.45,
+  "expected_net_edge_pct": 11.00,
+  "action": "long_yes",
+  "position_fraction": 0.11,
+  "recommended_pair_structure": "Long AMZN vs 1.05x (85% QQQ + 15% ANT lockup hedge)",
+  "key_driver": "Unpriced ~$123B tax/liquidity-adjusted Anthropic SOTP gain ahead of Q4 GAAP mark plus Project Rainier ~1 GW Trainium2/3 converting Anthropic's $5B/qtr spot compute into high-margin AWS growth, hedged against 1,009M-share Jan/Feb ANT lock-ups."
+}
+</answer_json>

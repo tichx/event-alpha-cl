@@ -1,0 +1,91 @@
+{
+  "Pro_EventAlpha_SDA_N120": {
+    "ANT_LIVE_02": {
+      "alpha_is": "y0",
+      "beta_is": "y1",
+      "candidate_map": {
+        "Candidate_Alpha": "y0",
+        "Candidate_Beta": "y1"
+      },
+      "numerical_diff": {
+        "p_Alpha": 0.16,
+        "p_Beta": 0.135,
+        "p_Alpha_minus_p_Beta": 0.025,
+        "action_Alpha": "short_no",
+        "action_Beta": "short_no",
+        "actions_agree": true,
+        "p_mid": 0.234,
+        "cost_hurdle": 0.004,
+        "no_trade_band": [
+          0.23,
+          0.238
+        ],
+        "net_edge_vs_cost_band_Alpha": 0.07,
+        "net_edge_vs_cost_band_Beta": 0.095,
+        "Alpha_clears_cost_band": true,
+        "Beta_clears_cost_band": true
+      },
+      "recalled_card_ids": [
+        "S-L91"
+      ]
+    },
+    "ANT_LIVE_03": {
+      "alpha_is": "y1",
+      "beta_is": "y0",
+      "candidate_map": {
+        "Candidate_Alpha": "y1",
+        "Candidate_Beta": "y0"
+      },
+      "numerical_diff": {
+        "p_Alpha": 0.3352,
+        "p_Beta": 0.3555,
+        "p_Alpha_minus_p_Beta": -0.0203,
+        "action_Alpha": "abstain",
+        "action_Beta": "abstain",
+        "actions_agree": true,
+        "p_mid": 0.355,
+        "cost_hurdle": 0.005,
+        "no_trade_band": [
+          0.35,
+          0.36
+        ],
+        "net_edge_vs_cost_band_Alpha": 0.0148,
+        "net_edge_vs_cost_band_Beta": -0.0045,
+        "Alpha_clears_cost_band": true,
+        "Beta_clears_cost_band": false
+      },
+      "recalled_card_ids": [
+        "S-L91"
+      ]
+    },
+    "ANT_LIVE_04": {
+      "alpha_is": "y1",
+      "beta_is": "y0",
+      "candidate_map": {
+        "Candidate_Alpha": "y1",
+        "Candidate_Beta": "y0"
+      },
+      "numerical_diff": {
+        "p_Alpha": 0.5172,
+        "p_Beta": 0.55,
+        "p_Alpha_minus_p_Beta": -0.0328,
+        "action_Alpha": "abstain",
+        "action_Beta": "long_yes",
+        "actions_agree": false,
+        "p_mid": 0.48,
+        "cost_hurdle": 0.035,
+        "no_trade_band": [
+          0.445,
+          0.515
+        ],
+        "net_edge_vs_cost_band_Alpha": 0.0022,
+        "net_edge_vs_cost_band_Beta": 0.035,
+        "Alpha_clears_cost_band": true,
+        "Beta_clears_cost_band": true
+      },
+      "recalled_card_ids": [
+        "F-P04"
+      ]
+    }
+  }
+}

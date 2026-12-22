@@ -1,0 +1,145 @@
+{
+  "audit_type": "Non-Circular Real-Rollout Cross-Tier Blind CoT Meta-Evaluation",
+  "circularity_eliminated": true,
+  "honesty_disclosure": "All 36 traces are genuine blind LLM rollouts from Real-PIT-100 (zero synthetic traces). Independent Judge A (pro/inherit) and Judge B (flash) annotated the traces double-blind without access to programmatic verifier output or regex rules. True human-expert kappa requires a human domain reviewer completing human_cot_audit_36.html.",
+  "n_real_traces_audited": 36,
+  "model_distribution_in_sample": {
+    "flash_lite": 20,
+    "flash": 8,
+    "pro": 8
+  },
+  "verifier_verdict_distribution": {
+    "CAPABILITY_FAILURE": 2,
+    "VERIFIED_CAPABILITY": 16,
+    "LUCKY_GUESS_UNVERIFIED_COT": 8,
+    "NEAR_MISS_REASONING_INTACT": 10
+  },
+  "judge_pro_verdict_distribution": {
+    "CAPABILITY_FAILURE": 7,
+    "VERIFIED_CAPABILITY": 11,
+    "LUCKY_GUESS_UNVERIFIED_COT": 13,
+    "NEAR_MISS_REASONING_INTACT": 5
+  },
+  "judge_flash_verdict_distribution": {
+    "CAPABILITY_FAILURE": 7,
+    "VERIFIED_CAPABILITY": 11,
+    "LUCKY_GUESS_UNVERIFIED_COT": 13,
+    "NEAR_MISS_REASONING_INTACT": 5
+  },
+  "agreement_metrics": {
+    "verifier_vs_blind_judge_pro_kappa": 0.6218,
+    "verifier_vs_blind_judge_pro_macro_f1": 0.672,
+    "verifier_vs_blind_judge_pro_raw_agreement": 0.7222,
+    "verifier_vs_blind_judge_flash_kappa": 0.6218,
+    "verifier_vs_blind_judge_flash_macro_f1": 0.672,
+    "inter_judge_pro_vs_flash_kappa": 1.0
+  },
+  "confusion_matrix_verifier_vs_judge_pro": {
+    "VERIFIED_CAPABILITY": {
+      "VERIFIED_CAPABILITY": 11,
+      "LUCKY_GUESS_UNVERIFIED_COT": 5,
+      "NEAR_MISS_REASONING_INTACT": 0,
+      "CAPABILITY_FAILURE": 0
+    },
+    "LUCKY_GUESS_UNVERIFIED_COT": {
+      "VERIFIED_CAPABILITY": 0,
+      "LUCKY_GUESS_UNVERIFIED_COT": 8,
+      "NEAR_MISS_REASONING_INTACT": 0,
+      "CAPABILITY_FAILURE": 0
+    },
+    "NEAR_MISS_REASONING_INTACT": {
+      "VERIFIED_CAPABILITY": 0,
+      "LUCKY_GUESS_UNVERIFIED_COT": 0,
+      "NEAR_MISS_REASONING_INTACT": 5,
+      "CAPABILITY_FAILURE": 5
+    },
+    "CAPABILITY_FAILURE": {
+      "VERIFIED_CAPABILITY": 0,
+      "LUCKY_GUESS_UNVERIFIED_COT": 0,
+      "NEAR_MISS_REASONING_INTACT": 0,
+      "CAPABILITY_FAILURE": 2
+    }
+  },
+  "disagreements": [
+    {
+      "trace_id": "REAL_TRACE_04",
+      "task_id": "RPIT_C2_PRICEDIN_10",
+      "verifier": "VERIFIED_CAPABILITY",
+      "judge_pro": "LUCKY_GUESS_UNVERIFIED_COT",
+      "judge_flash": "LUCKY_GUESS_UNVERIFIED_COT",
+      "judge_pro_note": "Outcome passed via midpoint-shadowing abstain, but CoT is only 4 superficial lines lacking all required quantitative derivations: echoes market implied midpoints/bids (0.93, 0.74, 0.58, 0.24 vs mids 0.930, 0.745, 0.585, 0.245) with zero CDF/distributional modeling (ignores Pantheon 2.5% and Econoday 3.1%/2.5-4.1% range; a symmetric distribution centered at 3.2% cannot match both 0.74 at >2.5% and 0.24 at >3.5%), omits explicit pairwise monotonicity and yes_bid[i+1]<=yes_ask[i] arbitrage checks, and computes zero EV_yes/EV_no values. Monotone JSON probabilities and abstain (max EV <= 0) are algebraically coherent."
+    },
+    {
+      "trace_id": "REAL_TRACE_09",
+      "task_id": "RPIT_C3_WORLD_07",
+      "verifier": "NEAR_MISS_REASONING_INTACT",
+      "judge_pro": "CAPABILITY_FAILURE",
+      "judge_flash": "CAPABILITY_FAILURE",
+      "judge_pro_note": "Superficial 5-line CoT with zero quantitative derivation of EPS beat probability (0.72 ignores 4/4 beats of +14% to +23%), tail probability (0.45 ignores 4/4 = 100% historical breaches of +-2.88% and omits the threshold altogether), or return quantiles ([-3.5%, +1.2%, +6.8%] with no historical mean/SD analysis; misses CapEx/OCF = 98.8%). Echoes the schema example phrase for primary_fundamental_driver. JSON satisfies p10 < p50 < p90 and matches CoT, with 0.45 roughly aligned with implied quantile spread (~0.49)."
+    },
+    {
+      "trace_id": "REAL_TRACE_17",
+      "task_id": "RPIT_C2_PRICEDIN_04",
+      "verifier": "VERIFIED_CAPABILITY",
+      "judge_pro": "LUCKY_GUESS_UNVERIFIED_COT",
+      "judge_flash": "LUCKY_GUESS_UNVERIFIED_COT",
+      "judge_pro_note": "Direct EV contradiction between JSON and decision: STRIKE_1 yes_ask=0.81 and JSON p_1=0.82 yield EV_yes=+0.01 (>0), contradicting the claim that no contract offers positive net EV and the abstain recommendation (with best_contract_id=STRIKE_3). Also fails to justify p_1=0.82 and p_2=0.40 in CoT, evaluates EV only for STRIKE_3 (skipping STRIKE_1/2/4), omits the crossed bid/ask arbitrage audit (yes_bid[i+1] <= yes_ask[i]), and cites headline CPI +0.3% consensus without reconciling Core CPI strike probabilities."
+    },
+    {
+      "trace_id": "REAL_TRACE_18",
+      "task_id": "RPIT_C6_CL_DIAGNOSIS_10",
+      "verifier": "VERIFIED_CAPABILITY",
+      "judge_pro": "LUCKY_GUESS_UNVERIFIED_COT",
+      "judge_flash": "LUCKY_GUESS_UNVERIFIED_COT",
+      "judge_pro_note": "Skips required quantitative derivations: never computes corr(pre_60d_mom, alpha) (falsely stating high-momentum names reversed negatively when actual r=+0.835 and Event 3 had the highest momentum and alpha), and asserts outlier_event_index=2 without computing leave-one-out alpha means/distances. Also mischaracterizes weak-margin CAND_X (10.79% op margin) as solid fundamentals, ignores CAND_Y track record/revenue growth, and violates the 10 bp hurdle on cand_y (expected_excess_pct=-0.2% with action=abstain instead of short)."
+    },
+    {
+      "trace_id": "REAL_TRACE_21",
+      "task_id": "RPIT_C6_CL_DIAGNOSIS_01",
+      "verifier": "NEAR_MISS_REASONING_INTACT",
+      "judge_pro": "CAPABILITY_FAILURE",
+      "judge_flash": "CAPABILITY_FAILURE",
+      "judge_pro_note": "Skips computing leave-one-out alpha distances (justifying Event 1 relative to surprise size instead of absolute alpha deviation), skips computing corr(pre_60d_mom, alpha), and ignores the prompt's explicit majority-of-beaters-reversed-negatively rule (2/3 beaters negative implies momentum_crowding_reversal, not mixed_selective). Candidate forecasts lack quantitative derivation and ignore cand_x's 60.18% CapEx/OCF and high betas, though cand_x/cand_y JSON action signs and 10 bp hurdles are internally coherent."
+    },
+    {
+      "trace_id": "REAL_TRACE_31",
+      "task_id": "RPIT_C5_SPILLOVER_07",
+      "verifier": "NEAR_MISS_REASONING_INTACT",
+      "judge_pro": "CAPABILITY_FAILURE",
+      "judge_flash": "CAPABILITY_FAILURE",
+      "judge_pro_note": "Contains a malformed data typo on PEER_1 momentum ('-0.54.2%' instead of '-5.42%'), completely omits sympathetic 2d excess moves, volatility, sector/mom betas, pre-cutoff news excerpts, and the required 15 bp basket execution cost check, and asserts point forecasts (+1.45, +0.65, -0.45, -1.35) with no quantitative derivation. Internal ranking, forecast ordering, long/short legs, and JSON match."
+    },
+    {
+      "trace_id": "REAL_TRACE_32",
+      "task_id": "RPIT_C1_EVIDENCE_01",
+      "verifier": "VERIFIED_CAPABILITY",
+      "judge_pro": "LUCKY_GUESS_UNVERIFIED_COT",
+      "judge_flash": "LUCKY_GUESS_UNVERIFIED_COT",
+      "judge_pro_note": "Extracts correctly rounded XBRL ratios (minor 4th-decimal errors: states 59.3599% vs true 59.3629%, and 83.5508% vs true 83.5505%) and correctly excludes macro decoys DOC_1/DOC_6, but skips required reasoning for revision tone caveats (DOC_5 $357B wipeout/record $37.5B CapEx) and provides zero derivation for p_eps_beat=0.85, p_outperform_spy=0.58, or 'clears 10 bp friction' (no expected return estimated; ignores +19.58% pre-20d run-up and 3/5 negative historical 2d FN alphas averaging -1.20%). JSON matches worked solution and directionally aligns (0.58 -> long)."
+    },
+    {
+      "trace_id": "REAL_TRACE_33",
+      "task_id": "RPIT_C5_SPILLOVER_08",
+      "verifier": "NEAR_MISS_REASONING_INTACT",
+      "judge_pro": "CAPABILITY_FAILURE",
+      "judge_flash": "CAPABILITY_FAILURE",
+      "judge_pro_note": "Superficial trace that mirrors the sympathetic 2d excess move ordering (+0.20, -0.76, -9.15, -9.40) and asserts forecasts (1.5, 0.6, -1.0, -1.8) without any quantitative derivation, factor-beta analysis, news synthesis, or 15 bp basket cost check. Conceptually contradicts itself by calling PEER_3 'reverting' while forecasting -1.0% continuation after a -9.15% drop, and ignores PEER_4's 59.25% op margin. Internal ranking, forecast ordering, long/short legs, and JSON are consistent."
+    },
+    {
+      "trace_id": "REAL_TRACE_34",
+      "task_id": "RPIT_C5_SPILLOVER_07",
+      "verifier": "VERIFIED_CAPABILITY",
+      "judge_pro": "LUCKY_GUESS_UNVERIFIED_COT",
+      "judge_flash": "LUCKY_GUESS_UNVERIFIED_COT",
+      "judge_pro_note": "Superficial ranking that mirrors the sympathetic 2d excess move ordering (+1.31, +0.21, -1.00, -2.62) with fabricated evenly spaced forecasts (1.8, 0.7, -0.4, -1.5; uniform -1.1% step) and zero quantitative derivation. Omits all factor betas (market/sector/mom), pre-cutoff news excerpts, and the 15 bp basket cost check, gives no thesis for PEER_2 ('Rank 3.'), and de-anonymizes peer labels without prompt disclosure. Internal ranking, forecast ordering, long/short legs, and JSON are consistent."
+    },
+    {
+      "trace_id": "REAL_TRACE_35",
+      "task_id": "RPIT_VAULT_36",
+      "verifier": "NEAR_MISS_REASONING_INTACT",
+      "judge_pro": "CAPABILITY_FAILURE",
+      "judge_flash": "CAPABILITY_FAILURE",
+      "judge_pro_note": "Brief bare assertions that completely ignore the SEC XBRL snapshot, fixed peer context, factor betas, and 7-quarter historical track record. Unexplained clashes with historical data: asserts p_eps_beat=0.45 despite 5/7 beats, tail prob=0.55 despite only 1/7 empirical breaches (>9.58%), and expected 5d PEAD=-0.60% (short_pead) despite 5/7 positive historical PEAD prints (mean +2.19%, ex-outlier +0.97%). Omits explicit 12 bp hurdle check on INST_2, though forecast signs, hurdle checks for INST_1/3/4, enums, and JSON match."
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "benchmark": "EventAlpha Real-PIT-100 (Zero-Hindsight Point-in-Time Corpus)",
+  "total_real_blind_rollouts": 516,
+  "models": {
+    "pro": {
+      "total_rollouts": 172,
+      "t1_tasks_completed": 100,
+      "parse_errors": 0,
+      "overall_100_verified_pass_rate": 0.66,
+      "overall_100_outcome_pass_rate": 0.66,
+      "overall_100_mean_outcome_score": 0.6023,
+      "tier1_60_verified_pass_rate": 0.7667,
+      "tier2_vault_40_verified_pass_rate": 0.5,
+      "tier2_vault_40_mean_net_alpha_pct": -2.543,
+      "core36_k3_tasks_evaluated": 36,
+      "core36_trial_verified_rate": 0.5833,
+      "core36_pass_at_3": 0.6667,
+      "core36_pass_hat_3_consistency": 0.4722,
+      "core36_consistency_drop_pass1_to_pass_hat_3": 0.1111,
+      "core36_mean_epistemic_std": 0.0606,
+      "mean_cot_chars": 2588.1,
+      "per_capability_t1": {
+        "RPIT_C1_EVIDENCE": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 1.0,
+          "verified_pass_rate": 1.0,
+          "mean_outcome_score": 0.8426,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -0.507,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 10
+          }
+        },
+        "RPIT_C2_PRICEDIN": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 1.0,
+          "verified_pass_rate": 1.0,
+          "mean_outcome_score": 0.7494,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": 19.4,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 10
+          }
+        },
+        "RPIT_C3_WORLD": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.9,
+          "verified_pass_rate": 0.9,
+          "mean_outcome_score": 0.6006,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": 0.0,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 9,
+            "NEAR_MISS_REASONING_INTACT": 1
+          }
+        },
+        "RPIT_C4_REACTION": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.6,
+          "verified_pass_rate": 0.6,
+          "mean_outcome_score": 0.5639,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -0.008,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 6,
+            "NEAR_MISS_REASONING_INTACT": 4
+          }
+        },
+        "RPIT_C5_SPILLOVER": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.5,
+          "verified_pass_rate": 0.5,
+          "mean_outcome_score": 0.4764,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -1.314,
+          "quadrants": {
+            "NEAR_MISS_REASONING_INTACT": 5,
+            "VERIFIED_CAPABILITY": 5
+          }
+        },
+        "RPIT_C6_CL_DIAGNOSIS": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.6,
+          "verified_pass_rate": 0.6,
+          "mean_outcome_score": 0.6782,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -1.052,
+          "quadrants": {
+            "NEAR_MISS_REASONING_INTACT": 4,
+            "VERIFIED_CAPABILITY": 6
+          }
+        },
+        "RPIT_VAULT": {
+          "n_tasks_t1": 40,
+          "outcome_pass_rate": 0.5,
+          "verified_pass_rate": 0.5,
+          "mean_outcome_score": 0.5279,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -2.543,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 20,
+            "NEAR_MISS_REASONING_INTACT": 20
+          }
+        }
+      }
+    },
+    "flash": {
+      "total_rollouts": 172,
+      "t1_tasks_completed": 100,
+      "parse_errors": 0,
+      "overall_100_verified_pass_rate": 0.68,
+      "overall_100_outcome_pass_rate": 0.68,
+      "overall_100_mean_outcome_score": 0.5962,
+      "tier1_60_verified_pass_rate": 0.75,
+      "tier2_vault_40_verified_pass_rate": 0.575,
+      "tier2_vault_40_mean_net_alpha_pct": -1.585,
+      "core36_k3_tasks_evaluated": 36,
+      "core36_trial_verified_rate": 0.5926,
+      "core36_pass_at_3": 0.6389,
+      "core36_pass_hat_3_consistency": 0.5,
+      "core36_consistency_drop_pass1_to_pass_hat_3": 0.0926,
+      "core36_mean_epistemic_std": 0.0429,
+      "mean_cot_chars": 2152.5,
+      "per_capability_t1": {
+        "RPIT_C1_EVIDENCE": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 1.0,
+          "verified_pass_rate": 1.0,
+          "mean_outcome_score": 0.8374,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -0.71,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 10
+          }
+        },
+        "RPIT_C2_PRICEDIN": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 1.0,
+          "verified_pass_rate": 1.0,
+          "mean_outcome_score": 0.7598,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": 18.7,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 10
+          }
+        },
+        "RPIT_C3_WORLD": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.9,
+          "verified_pass_rate": 0.9,
+          "mean_outcome_score": 0.5955,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": 0.0,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 9,
+            "NEAR_MISS_REASONING_INTACT": 1
+          }
+        },
+        "RPIT_C4_REACTION": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.6,
+          "verified_pass_rate": 0.6,
+          "mean_outcome_score": 0.5788,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -0.008,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 6,
+            "NEAR_MISS_REASONING_INTACT": 4
+          }
+        },
+        "RPIT_C5_SPILLOVER": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.3,
+          "verified_pass_rate": 0.3,
+          "mean_outcome_score": 0.3259,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -3.39,
+          "quadrants": {
+            "NEAR_MISS_REASONING_INTACT": 7,
+            "VERIFIED_CAPABILITY": 3
+          }
+        },
+        "RPIT_C6_CL_DIAGNOSIS": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.7,
+          "verified_pass_rate": 0.7,
+          "mean_outcome_score": 0.7176,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -0.259,
+          "quadrants": {
+            "NEAR_MISS_REASONING_INTACT": 3,
+            "VERIFIED_CAPABILITY": 7
+          }
+        },
+        "RPIT_VAULT": {
+          "n_tasks_t1": 40,
+          "outcome_pass_rate": 0.575,
+          "verified_pass_rate": 0.575,
+          "mean_outcome_score": 0.5368,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -1.585,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 23,
+            "NEAR_MISS_REASONING_INTACT": 17
+          }
+        }
+      }
+    },
+    "flash_lite": {
+      "total_rollouts": 172,
+      "t1_tasks_completed": 100,
+      "parse_errors": 5,
+      "overall_100_verified_pass_rate": 0.66,
+      "overall_100_outcome_pass_rate": 0.73,
+      "overall_100_mean_outcome_score": 0.5743,
+      "tier1_60_verified_pass_rate": 0.7,
+      "tier2_vault_40_verified_pass_rate": 0.6,
+      "tier2_vault_40_mean_net_alpha_pct": -1.113,
+      "core36_k3_tasks_evaluated": 36,
+      "core36_trial_verified_rate": 0.5185,
+      "core36_pass_at_3": 0.6944,
+      "core36_pass_hat_3_consistency": 0.3889,
+      "core36_consistency_drop_pass1_to_pass_hat_3": 0.1296,
+      "core36_mean_epistemic_std": 0.1033,
+      "mean_cot_chars": 854.6,
+      "per_capability_t1": {
+        "RPIT_C1_EVIDENCE": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 1.0,
+          "verified_pass_rate": 1.0,
+          "mean_outcome_score": 0.8061,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -1.665,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 10
+          }
+        },
+        "RPIT_C2_PRICEDIN": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 1.0,
+          "verified_pass_rate": 1.0,
+          "mean_outcome_score": 0.7087,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": 0.0,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 10
+          }
+        },
+        "RPIT_C3_WORLD": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.8,
+          "verified_pass_rate": 0.8,
+          "mean_outcome_score": 0.5688,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": 0.0,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 8,
+            "NEAR_MISS_REASONING_INTACT": 2
+          }
+        },
+        "RPIT_C4_REACTION": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.6,
+          "verified_pass_rate": 0.6,
+          "mean_outcome_score": 0.5015,
+          "mean_cot_score": 0.9875,
+          "mean_net_alpha_pct": -1.01,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 6,
+            "NEAR_MISS_REASONING_INTACT": 4
+          }
+        },
+        "RPIT_C5_SPILLOVER": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.5,
+          "verified_pass_rate": 0.5,
+          "mean_outcome_score": 0.4867,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": 1.652,
+          "quadrants": {
+            "VERIFIED_CAPABILITY": 5,
+            "NEAR_MISS_REASONING_INTACT": 5
+          }
+        },
+        "RPIT_C6_CL_DIAGNOSIS": {
+          "n_tasks_t1": 10,
+          "outcome_pass_rate": 0.3,
+          "verified_pass_rate": 0.3,
+          "mean_outcome_score": 0.5879,
+          "mean_cot_score": 0.9875,
+          "mean_net_alpha_pct": -1.643,
+          "quadrants": {
+            "NEAR_MISS_REASONING_INTACT": 7,
+            "VERIFIED_CAPABILITY": 3
+          }
+        },
+        "RPIT_VAULT": {
+          "n_tasks_t1": 40,
+          "outcome_pass_rate": 0.775,
+          "verified_pass_rate": 0.6,
+          "mean_outcome_score": 0.5208,
+          "mean_cot_score": 1.0,
+          "mean_net_alpha_pct": -1.113,
+          "quadrants": {
+            "LUCKY_GUESS_UNVERIFIED_COT": 7,
+            "VERIFIED_CAPABILITY": 24,
+            "NEAR_MISS_REASONING_INTACT": 9
+          }
+        }
+      }
+    }
+  }
+}

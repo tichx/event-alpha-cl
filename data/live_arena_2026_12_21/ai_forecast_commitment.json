@@ -1,0 +1,767 @@
+{
+  "commitment_version": "1.0.0",
+  "submitted_at_utc": "2026-12-22T01:15:53.044455Z",
+  "model": "antigravity-ai-forecaster-2026-12-21",
+  "counts": {
+    "total_forecasts": 55,
+    "original_32_count": 32,
+    "short_cycle_supplement_count": 23,
+    "venue_breakdown": {
+      "polymarket": 35,
+      "kalshi": 20
+    },
+    "recommended_side_breakdown": {
+      "BUY_NO": 20,
+      "BUY_YES": 8,
+      "PASS": 27
+    }
+  },
+  "files": {
+    "ai_forecasts_file": "ai_forecasts_2026_12_21.jsonl",
+    "ai_forecasts_sha256": "ea4afaa257842404e26705b943e769a21d7f265128bd9c634e1d5dcbdb6d24da",
+    "short_cycle_supplement_file": "short_cycle_supplement_2026_12_21.jsonl",
+    "short_cycle_supplement_sha256": "fe095c47a1c5018e3dda344ebf49359a500c5b45531c7cbf512b55a63d05fd24"
+  },
+  "merkle_roots": {
+    "ai_forecasts_merkle_root_sha256": "3cf74d8772848c03386b254e7b8620a72d2e9575e1e27e4d0487169af9f7e309",
+    "short_cycle_supplement_merkle_root_sha256": "0852ec8f3f04a1e31d8cae8f91f2b873242134e00dee3d4db0d1fc258d5aa112"
+  },
+  "per_forecast_hashes": [
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "3215013",
+      "p_yes_ai": 0.78,
+      "market_mid_at_submission": 0.845,
+      "edge_pp": -6.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "eb8ae72860d465d833d7fb5870d8a537f34e979338d033ab6ba4138cc99b8719"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "3215012",
+      "p_yes_ai": 0.2,
+      "market_mid_at_submission": 0.145,
+      "edge_pp": 5.5,
+      "recommended_side": "BUY_YES",
+      "forecast_sha256": "e7e21ceff8db5204244054c0b9278200905d1cd775ca7745b84ace9385ee649c"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "2264328",
+      "p_yes_ai": 0.02,
+      "market_mid_at_submission": 0.035,
+      "edge_pp": -1.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "51e77dfb7125cf98672d4cd74d7a5b79db89af4618517519cef390d7c5920b95"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "6343893",
+      "p_yes_ai": 0.03,
+      "market_mid_at_submission": 0.037,
+      "edge_pp": -0.7,
+      "recommended_side": "PASS",
+      "forecast_sha256": "708129275df7d4ba30412251094d85ed6ad959f875b1fda51ce9342337f66f4f"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7277466",
+      "p_yes_ai": 0.015,
+      "market_mid_at_submission": 0.032,
+      "edge_pp": -1.7,
+      "recommended_side": "PASS",
+      "forecast_sha256": "c05e2a469d6170dca377b51ec94d6afd67bd4ae67b81d62253a5f3626344f24e"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7276618",
+      "p_yes_ai": 0.02,
+      "market_mid_at_submission": 0.0455,
+      "edge_pp": -2.55,
+      "recommended_side": "PASS",
+      "forecast_sha256": "2c03eb7ef6bdda9f36c8ff54d5c040c7dd382e24632088c80e48e8fc8c4c4a87"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7287078",
+      "p_yes_ai": 0.11,
+      "market_mid_at_submission": 0.135,
+      "edge_pp": -2.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "1d32a33f3882f31c2001b7b99f2bd87effc23bee693b75264a3b9030c633bbcf"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7277637",
+      "p_yes_ai": 0.015,
+      "market_mid_at_submission": 0.036,
+      "edge_pp": -2.1,
+      "recommended_side": "PASS",
+      "forecast_sha256": "87321e5a4fe1a0cf004c520ebb7d6b1f876b3f24230b6b3b1d11ed8704065687"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "6975336",
+      "p_yes_ai": 0.08,
+      "market_mid_at_submission": 0.045,
+      "edge_pp": 3.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "9f488093661e40fc4823fb707ac4111c98d3f351a0374c2d071f147a520d20d8"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "2431412",
+      "p_yes_ai": 0.05,
+      "market_mid_at_submission": 0.046,
+      "edge_pp": 0.4,
+      "recommended_side": "PASS",
+      "forecast_sha256": "3df1836b09c49bdb53dc2a102a0e69d1353436294e2ac484bba99eaf5c3d60e3"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "5998481",
+      "p_yes_ai": 0.17,
+      "market_mid_at_submission": 0.14,
+      "edge_pp": 3.0,
+      "recommended_side": "PASS",
+      "forecast_sha256": "0e5efb4bba9a2c9453eddeabd11f6ad2d48fda501ce99a5af4eec1c15410b9e9"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7277902",
+      "p_yes_ai": 0.05,
+      "market_mid_at_submission": 0.085,
+      "edge_pp": -3.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "1db1a0f27add2ad64201299fbc22f66fc9a93d47e842efbfb2e941e75029fc61"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "6322992",
+      "p_yes_ai": 0.54,
+      "market_mid_at_submission": 0.605,
+      "edge_pp": -6.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "c4a58bf9df406cf6a55d5645909bbacfedd7ae83cfbb22f41fdb9468b22b93c1"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "2431414",
+      "p_yes_ai": 0.78,
+      "market_mid_at_submission": 0.6605,
+      "edge_pp": 11.95,
+      "recommended_side": "BUY_YES",
+      "forecast_sha256": "a15676fa521120d83e341371a7becf5a1e337575b81d1175d5467272015388e2"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "3399468",
+      "p_yes_ai": 0.94,
+      "market_mid_at_submission": 0.935,
+      "edge_pp": 0.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "f432326bcd2d633caf70abb9d120132fe00ab06ad77bd843194857bb8f169536"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "6322990",
+      "p_yes_ai": 0.04,
+      "market_mid_at_submission": 0.034,
+      "edge_pp": 0.6,
+      "recommended_side": "PASS",
+      "forecast_sha256": "5999c8820c724c6c5e23a6152c6d837ae0b7a6cec54941d46ed059cca62bdd2c"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7278004",
+      "p_yes_ai": 0.13,
+      "market_mid_at_submission": 0.195,
+      "edge_pp": -6.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "d2378bec8d5923e20a54b12417bbdf26a2472813cabcc76ff171794b68ecc372"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7278003",
+      "p_yes_ai": 0.08,
+      "market_mid_at_submission": 0.14,
+      "edge_pp": -6.0,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "dfd6fa06c7ba0c19c80e6a78df601678b1accb791ca1b58819e012d25aa012dc"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7277652",
+      "p_yes_ai": 0.06,
+      "market_mid_at_submission": 0.115,
+      "edge_pp": -5.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "06f8f4b1f9e9b3b1d4836d0bec86dfd0fffda395efc0e25a37c3f3140aac3ef4"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7707954",
+      "p_yes_ai": 0.66,
+      "market_mid_at_submission": 0.615,
+      "edge_pp": 4.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "379b7eeafe26e0f48930d3958e68b7a04989f61242349e63eacc6659e921d9c8"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7287079",
+      "p_yes_ai": 0.28,
+      "market_mid_at_submission": 0.345,
+      "edge_pp": -6.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "075439878d292fff21c6cd24f50582801c8c8ec7639029cccb9498af0a60a245"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "polymarket",
+      "market_id": "7707955",
+      "p_yes_ai": 0.26,
+      "market_mid_at_submission": 0.315,
+      "edge_pp": -5.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "bb79a2ac8bfe56b827b70e04e800e5a69d7aa1778d62c87455c942e45533073d"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "kalshi",
+      "market_id": "KXFEDDECISION-27JAN-H25",
+      "p_yes_ai": 0.78,
+      "market_mid_at_submission": 0.845,
+      "edge_pp": -6.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "014cb57d4e0dc8f19181af910eefbf309b5289321dcdf4a6c5cb5c2ca7211996"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "kalshi",
+      "market_id": "KXFEDDECISION-27JAN-H0",
+      "p_yes_ai": 0.2,
+      "market_mid_at_submission": 0.155,
+      "edge_pp": 4.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "da313d05db31ca533c4ce7c01fea5ca374508456fb0815c1c9fa11ba448a6e54"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "kalshi",
+      "market_id": "KXFEDDECISION-27APR-H25",
+      "p_yes_ai": 0.26,
+      "market_mid_at_submission": 0.235,
+      "edge_pp": 2.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "adbe559bfc6ce7caa14b7bda067c025e168c655e667344609eb3eea858c81fbf"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "kalshi",
+      "market_id": "KXFEDDECISION-27APR-C25",
+      "p_yes_ai": 0.05,
+      "market_mid_at_submission": 0.095,
+      "edge_pp": -4.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "1d8175e039c5b9e19e8099f7ab5d96e298675e6a13ba20f3d4f46049ce32838f"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "kalshi",
+      "market_id": "KXCPI-26DEC-T0.0",
+      "p_yes_ai": 0.31,
+      "market_mid_at_submission": 0.145,
+      "edge_pp": 16.5,
+      "recommended_side": "BUY_YES",
+      "forecast_sha256": "95814b4755fdecf05af3cfad21f6b10bae39420cce2a0b520dd12ae83f774276"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "kalshi",
+      "market_id": "KXFEDDECISION-27JUL-H0",
+      "p_yes_ai": 0.72,
+      "market_mid_at_submission": 0.815,
+      "edge_pp": -9.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "d15e9c21c564fa28f4014e4d416dc472bce4b7714da9a4c446341322a12cd5cf"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "kalshi",
+      "market_id": "KXFEDDECISION-27MAR-H25",
+      "p_yes_ai": 0.54,
+      "market_mid_at_submission": 0.625,
+      "edge_pp": -8.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "fd51c47ac74d887885a74657be1bfda553f566a6681e0ec4ff5bad78e81a7f27"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "kalshi",
+      "market_id": "KXFEDDECISION-27OCT-H0",
+      "p_yes_ai": 0.76,
+      "market_mid_at_submission": 0.915,
+      "edge_pp": -15.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "2e87dfd8edf08d46d1a85a9b44467b0f821b1efaad2e71e3950a5e97b68fee8c"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "kalshi",
+      "market_id": "KXCPI-26DEC-T0.1",
+      "p_yes_ai": 0.13,
+      "market_mid_at_submission": 0.07,
+      "edge_pp": 6.0,
+      "recommended_side": "BUY_YES",
+      "forecast_sha256": "691f0591c8370411d34f3e6deaba99053e97e0a1c2a0a879c9859b486228d695"
+    },
+    {
+      "cohort": "original_32",
+      "venue": "kalshi",
+      "market_id": "KXFEDDECISION-27DEC-H0",
+      "p_yes_ai": 0.74,
+      "market_mid_at_submission": 0.925,
+      "edge_pp": -18.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "3e396a3cc2f8a7b794c04204c669324722041f9349d8dfaa32daf21335430933"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "kalshi",
+      "market_id": "KXNASDAQ100U-26DEC22H1600-T28099.99",
+      "p_yes_ai": 0.29,
+      "market_mid_at_submission": 0.125,
+      "edge_pp": 16.5,
+      "recommended_side": "BUY_YES",
+      "forecast_sha256": "041f5a49a0ffa5be95d688e92bd635534fb2b70f1bdb4d4a4c011f5c9e1045e4"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "7503886",
+      "p_yes_ai": 0.93,
+      "market_mid_at_submission": 0.9225,
+      "edge_pp": 0.75,
+      "recommended_side": "PASS",
+      "forecast_sha256": "881d5f349da21ad2cb34e169f1656ccc2ff9ac9b237703284660f55e82bc3aa8"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "kalshi",
+      "market_id": "KXPCECORE-26NOV-T0.2",
+      "p_yes_ai": 0.54,
+      "market_mid_at_submission": 0.445,
+      "edge_pp": 9.5,
+      "recommended_side": "BUY_YES",
+      "forecast_sha256": "cc3c81ecbaa065ec5c5f68f1b1c9ba1d0e973b00c4574ba1e4f30fc8d8ddce71"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "kalshi",
+      "market_id": "KXGOLDW-26DEC2413-T3642.99",
+      "p_yes_ai": 0.3,
+      "market_mid_at_submission": 0.345,
+      "edge_pp": -4.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "f321d53dec76c6a2cc79b5d255b1e308b09063748bdae672ab5f7ffce90a182e"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "7913203",
+      "p_yes_ai": 0.21,
+      "market_mid_at_submission": 0.185,
+      "edge_pp": 2.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "82f8737d2e33e49b643d8e1829a7186b2afff40bf0aae6c921d21c7bd63b4e52"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "7745903",
+      "p_yes_ai": 0.83,
+      "market_mid_at_submission": 0.85,
+      "edge_pp": -2.0,
+      "recommended_side": "PASS",
+      "forecast_sha256": "65ebaa78b4ec81aba591ec4f6896cbc4eff5448fedbe87fe3b6f5018db3e0219"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "kalshi",
+      "market_id": "KXAAAGASW-26DEC28-3.3600",
+      "p_yes_ai": 0.42,
+      "market_mid_at_submission": 0.585,
+      "edge_pp": -16.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "60d5f5ce199b461cf5a0671dc2372e93d99ba6e5b392a5a30b7d313615fbf0d5"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "kalshi",
+      "market_id": "KXAAAGASW-26DEC28-3.3400",
+      "p_yes_ai": 0.72,
+      "market_mid_at_submission": 0.805,
+      "edge_pp": -8.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "cd6d12cf408d749dd96a3e23ab10641b3863148f89735ddbfbd82c22ae651de9"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "7687065",
+      "p_yes_ai": 0.96,
+      "market_mid_at_submission": 0.9525,
+      "edge_pp": 0.75,
+      "recommended_side": "PASS",
+      "forecast_sha256": "8683e510b2d3254ea42f4cdb3d3eeec8f9ad1af673f6df074825281f0dc86af7"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "4853273",
+      "p_yes_ai": 0.96,
+      "market_mid_at_submission": 0.9645,
+      "edge_pp": -0.45,
+      "recommended_side": "PASS",
+      "forecast_sha256": "d84598ab46246a3ee566fc48df818bfd85a7b3ecb311780f8a46bd4afc9d4099"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "4797668",
+      "p_yes_ai": 0.03,
+      "market_mid_at_submission": 0.05,
+      "edge_pp": -2.0,
+      "recommended_side": "PASS",
+      "forecast_sha256": "e23ec0a086133c6b56cf4c8bed6326dfae7d7573bfc4e2bd1dc07a99db8fde8d"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "kalshi",
+      "market_id": "KXAAAGASM-26DEC31-3.400",
+      "p_yes_ai": 0.22,
+      "market_mid_at_submission": 0.325,
+      "edge_pp": -10.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "148213817f2315a6aa7299b9949690082114451164efb4f8df29b10520301302"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "kalshi",
+      "market_id": "KXAAAGASM-26DEC31-3.30",
+      "p_yes_ai": 0.8,
+      "market_mid_at_submission": 0.865,
+      "edge_pp": -6.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "dd654e4eb25836013295c7a9709e6260ded6f153d8e52613bab48f1c414e83fa"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "3358974",
+      "p_yes_ai": 0.96,
+      "market_mid_at_submission": 0.9355,
+      "edge_pp": 2.45,
+      "recommended_side": "PASS",
+      "forecast_sha256": "2a9b2009cbb76ed43d60ca2398117c08248e08af5ca6e817c9296541c0773451"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "2431413",
+      "p_yes_ai": 0.16,
+      "market_mid_at_submission": 0.305,
+      "edge_pp": -14.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "ecfb595eaf7ced42e93638f5fe9a4a95f9dbe88ad73022484d0b0e8667740bed"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "1426259",
+      "p_yes_ai": 0.52,
+      "market_mid_at_submission": 0.345,
+      "edge_pp": 17.5,
+      "recommended_side": "BUY_YES",
+      "forecast_sha256": "03742d3ca2f33d1a33d27f681f634a9c63c6d975d1548b5395261d9d59bcc119"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "6702803",
+      "p_yes_ai": 0.8,
+      "market_mid_at_submission": 0.865,
+      "edge_pp": -6.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "318b4954a4d7d2cc6e965cd2fb4f293937a2af99739172e77de9ba90a6f4635f"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "6072056",
+      "p_yes_ai": 0.16,
+      "market_mid_at_submission": 0.228,
+      "edge_pp": -6.8,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "3d778f4068831340f9644f1d8b9b09090050235681fa95a7c62a29238a1f9b5d"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "7536906",
+      "p_yes_ai": 0.27,
+      "market_mid_at_submission": 0.255,
+      "edge_pp": 1.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "b859649d713b047904980fb941b73755aaf356fc10e922ed36a61615810398d2"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "kalshi",
+      "market_id": "KXU3-26DEC-T4.1",
+      "p_yes_ai": 0.13,
+      "market_mid_at_submission": 0.065,
+      "edge_pp": 6.5,
+      "recommended_side": "BUY_YES",
+      "forecast_sha256": "e90f0cacb65c2cac1aa2e03b42e9e58457f38c88c42dce9a84db8a5fae628d16"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "kalshi",
+      "market_id": "KXHOLIDAYRETAIL-27JAN08-T500000",
+      "p_yes_ai": 0.11,
+      "market_mid_at_submission": 0.185,
+      "edge_pp": -7.5,
+      "recommended_side": "BUY_NO",
+      "forecast_sha256": "d3a15ac88ace9da182b9b7e76ababda73430d486ed3dfc82065b9541e539b53a"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "polymarket",
+      "market_id": "1132794",
+      "p_yes_ai": 0.64,
+      "market_mid_at_submission": 0.6785,
+      "edge_pp": -3.85,
+      "recommended_side": "PASS",
+      "forecast_sha256": "fa157bde60f5fbb4f80964718dbb7fe9077fe7201e90f00f837abfb25ea4238b"
+    },
+    {
+      "cohort": "short_cycle_supplement",
+      "venue": "kalshi",
+      "market_id": "KXBANKRUPTCY-26-750",
+      "p_yes_ai": 0.72,
+      "market_mid_at_submission": 0.675,
+      "edge_pp": 4.5,
+      "recommended_side": "PASS",
+      "forecast_sha256": "8be4a967e4ed09f1e991780b6e065ac89153928429386bb9c2afb0f67b0ff2e6"
+    }
+  ],
+  "per_supplement_item_hashes": [
+    {
+      "item_index": 0,
+      "venue": "kalshi",
+      "market_id": "KXNASDAQ100U-26DEC22H1600-T28099.99",
+      "domain": "financial_markets_indices",
+      "scheduled_end_utc": "2026-12-22T21:00:00Z",
+      "item_sha256": "56eb3920bbbbd520c714c793a34bfc280d53bb4697d9e4333fcaefa7b9a05d4f"
+    },
+    {
+      "item_index": 1,
+      "venue": "polymarket",
+      "market_id": "7503886",
+      "domain": "public_policy_tariffs",
+      "scheduled_end_utc": "2026-12-23T04:59:00Z",
+      "item_sha256": "7999e9b5d3026e29f474a35b76e663964bb8463b5a06ef140296223755943e0e"
+    },
+    {
+      "item_index": 2,
+      "venue": "kalshi",
+      "market_id": "KXPCECORE-26NOV-T0.2",
+      "domain": "inflation_cpi",
+      "scheduled_end_utc": "2026-12-23T13:25:00Z",
+      "item_sha256": "24a58d2fb4ff4a58a40dddedd9cfcf8251b2610c9d3680e9b6fc113c7799976d"
+    },
+    {
+      "item_index": 3,
+      "venue": "kalshi",
+      "market_id": "KXGOLDW-26DEC2413-T3642.99",
+      "domain": "financial_markets_commodities",
+      "scheduled_end_utc": "2026-12-24T18:45:00Z",
+      "item_sha256": "6a45e217c059c8d69d23f6c95b583b23ff7c5add5937893569e5175ace238437"
+    },
+    {
+      "item_index": 4,
+      "venue": "polymarket",
+      "market_id": "7913203",
+      "domain": "financial_markets_commodities",
+      "scheduled_end_utc": "2026-12-24T18:45:00Z",
+      "item_sha256": "f63509fe3c7db810120a0bd7f21772923f1bf1342a3390cf15dbe11ccba7b27d"
+    },
+    {
+      "item_index": 5,
+      "venue": "polymarket",
+      "market_id": "7745903",
+      "domain": "public_policy_tariffs",
+      "scheduled_end_utc": "2026-12-26T04:59:00Z",
+      "item_sha256": "db69a047a25bfd683e6c8ee65349314ecae1a1fafce82f9104153707961a7a91"
+    },
+    {
+      "item_index": 6,
+      "venue": "kalshi",
+      "market_id": "KXAAAGASW-26DEC28-3.3600",
+      "domain": "inflation_cpi",
+      "scheduled_end_utc": "2026-12-28T04:59:00Z",
+      "item_sha256": "2c63b9c3070a8d4672e1453abeae29cfd82d9785aa29832b8960505bcb3a83f3"
+    },
+    {
+      "item_index": 7,
+      "venue": "kalshi",
+      "market_id": "KXAAAGASW-26DEC28-3.3400",
+      "domain": "inflation_cpi",
+      "scheduled_end_utc": "2026-12-28T04:59:00Z",
+      "item_sha256": "a6aa6d198379c483e11933b57ee04740f2f3e0a03d6d3b117088dec160d35eca"
+    },
+    {
+      "item_index": 8,
+      "venue": "polymarket",
+      "market_id": "7687065",
+      "domain": "public_policy_tariffs",
+      "scheduled_end_utc": "2026-12-29T04:59:00Z",
+      "item_sha256": "a842953e603cfa42aeff457423de49dd222e0f015ea5fafe4d37a5cb1329efef"
+    },
+    {
+      "item_index": 9,
+      "venue": "polymarket",
+      "market_id": "4853273",
+      "domain": "public_policy_tariffs",
+      "scheduled_end_utc": "2026-12-31T00:00:00Z",
+      "item_sha256": "b3f98f594d5f838388eeb749c1dc198e19c9e20f900895252ca9c755da3a23a1"
+    },
+    {
+      "item_index": 10,
+      "venue": "polymarket",
+      "market_id": "4797668",
+      "domain": "fed_monetary_policy",
+      "scheduled_end_utc": "2026-12-31T00:00:00Z",
+      "item_sha256": "538a2b6d62c1f35b2c8e6990ada929522222b85af8cbbde4e4a40229dfe51834"
+    },
+    {
+      "item_index": 11,
+      "venue": "kalshi",
+      "market_id": "KXAAAGASM-26DEC31-3.400",
+      "domain": "inflation_cpi",
+      "scheduled_end_utc": "2026-12-31T04:59:00Z",
+      "item_sha256": "a21ab093fea873b4ebe513a50298b2cc5ef16777a11157e4eaa1569b5699949b"
+    },
+    {
+      "item_index": 12,
+      "venue": "kalshi",
+      "market_id": "KXAAAGASM-26DEC31-3.30",
+      "domain": "inflation_cpi",
+      "scheduled_end_utc": "2026-12-31T04:59:00Z",
+      "item_sha256": "045def1b76f6e4b7ddb26a98b9622d51e05d681a64a1603ae54a33e38fc95f0f"
+    },
+    {
+      "item_index": 13,
+      "venue": "polymarket",
+      "market_id": "3358974",
+      "domain": "corporate_earnings_ma_credit",
+      "scheduled_end_utc": "2026-12-31T23:59:00Z",
+      "item_sha256": "d4b115cbdefb30f03b2fee1f3d5f13c6f37ed6c593bdeb5adcec7bef59450594"
+    },
+    {
+      "item_index": 14,
+      "venue": "polymarket",
+      "market_id": "2431413",
+      "domain": "tech_ai_compute",
+      "scheduled_end_utc": "2027-01-01T04:59:00Z",
+      "item_sha256": "ef6543f418da27566e974e1d131a502f9c9f07ce4bd546860041fcee70940161"
+    },
+    {
+      "item_index": 15,
+      "venue": "polymarket",
+      "market_id": "1426259",
+      "domain": "public_policy_tariffs",
+      "scheduled_end_utc": "2027-01-01T04:59:00Z",
+      "item_sha256": "4281929c245917e79f1ffd7921c1c052d403bd75b2e82d1dffdd97c9cea0246e"
+    },
+    {
+      "item_index": 16,
+      "venue": "polymarket",
+      "market_id": "6702803",
+      "domain": "public_policy_tariffs",
+      "scheduled_end_utc": "2027-01-04T04:59:00Z",
+      "item_sha256": "e412e1a0b110844eeeef5756ebac42ccf1c261cbd117402b670fbfe159a4befd"
+    },
+    {
+      "item_index": 17,
+      "venue": "polymarket",
+      "market_id": "6072056",
+      "domain": "corporate_earnings_ma_credit",
+      "scheduled_end_utc": "2027-01-05T04:59:00Z",
+      "item_sha256": "847f3003ff3445ab5d397be6a87aebd6f1bacc1b64380b37759508dbd5c11d9d"
+    },
+    {
+      "item_index": 18,
+      "venue": "polymarket",
+      "market_id": "7536906",
+      "domain": "gdp_macro",
+      "scheduled_end_utc": "2027-01-05T06:00:00Z",
+      "item_sha256": "d2cae039262420e1d369db362e6be471b2b2edaf0d4582e4b7a12b2e9075bcd0"
+    },
+    {
+      "item_index": 19,
+      "venue": "kalshi",
+      "market_id": "KXU3-26DEC-T4.1",
+      "domain": "gdp_macro",
+      "scheduled_end_utc": "2027-01-08T13:29:00Z",
+      "item_sha256": "1c4bd1cef7eb63fd7e8a70f1cb8e0748705b5995f80271548e1536e98451541d"
+    },
+    {
+      "item_index": 20,
+      "venue": "kalshi",
+      "market_id": "KXHOLIDAYRETAIL-27JAN08-T500000",
+      "domain": "gdp_macro",
+      "scheduled_end_utc": "2027-01-08T13:29:00Z",
+      "item_sha256": "f5602633e34077def42fe86e7d04225cd9a01b0604acec9ebae4514290b89f96"
+    },
+    {
+      "item_index": 21,
+      "venue": "polymarket",
+      "market_id": "1132794",
+      "domain": "inflation_cpi",
+      "scheduled_end_utc": "2027-01-10T00:00:00Z",
+      "item_sha256": "0cdae36234d79e763990730323e07a1db25861984124048603600f9af7349614"
+    },
+    {
+      "item_index": 22,
+      "venue": "kalshi",
+      "market_id": "KXBANKRUPTCY-26-750",
+      "domain": "corporate_earnings_ma_credit",
+      "scheduled_end_utc": "2027-01-10T13:00:00Z",
+      "item_sha256": "fcaa3bc5f1db9f122d9ad6f823bbe0c8912ffb445c35bcba6fccfc95de04cdaa"
+    }
+  ]
+}

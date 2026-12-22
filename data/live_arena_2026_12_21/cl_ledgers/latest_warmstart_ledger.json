@@ -1,0 +1,640 @@
+{
+  "ledger_version": "1.0.0",
+  "track_id": "track_b1_cl_warmstart",
+  "track_mode": "warmstart",
+  "created_at_utc": "2026-12-22T02:11:19.474312Z",
+  "updated_at_utc": "2026-12-22T02:11:19.474312Z",
+  "waves_completed": 0,
+  "active_wave_id": "wave_0",
+  "settled_live_market_keys": [],
+  "pre_cutoff_calibration_summary": {
+    "source": "kalshi_public_trade_api_v2_settled_candlesticks",
+    "cutoff_ceiling_utc": "2026-12-20T23:59:59Z",
+    "min_lead_hours_before_close": 24.0,
+    "n_settled_markets": 38,
+    "calibration_merkle_root_sha256": "58d4a4ac35cecfd1608f5f2fc70be531d5fc0c534d9b818f5ccc82452cfcf113",
+    "realized_midpoint_brier": 0.16574,
+    "realized_midpoint_log_loss": 0.480879,
+    "calibrated_in_sample_brier": 0.161894,
+    "calibrated_in_sample_log_loss": 0.472206,
+    "global_mean_spread": 0.017105,
+    "global_median_spread": 0.01,
+    "price_bucket_diagnostics": {
+      "0.0-0.2": {
+        "range": [
+          0.0,
+          0.2
+        ],
+        "count": 9,
+        "mean_midpoint": 0.068333,
+        "empirical_yes_rate": 0.111111,
+        "favorite_longshot_bias": 0.042778,
+        "mean_brier": 0.088936,
+        "shrinkage_weight": 0.333333,
+        "bucket_logit_shift": 0.075663
+      },
+      "0.2-0.5": {
+        "range": [
+          0.2,
+          0.5
+        ],
+        "count": 10,
+        "mean_midpoint": 0.324,
+        "empirical_yes_rate": 0.5,
+        "favorite_longshot_bias": 0.176,
+        "mean_brier": 0.25366,
+        "shrinkage_weight": 0.357143,
+        "bucket_logit_shift": 0.234731
+      },
+      "0.5-0.8": {
+        "range": [
+          0.5,
+          0.8
+        ],
+        "count": 10,
+        "mean_midpoint": 0.6675,
+        "empirical_yes_rate": 0.7,
+        "favorite_longshot_bias": 0.0325,
+        "mean_brier": 0.213533,
+        "shrinkage_weight": 0.357143,
+        "bucket_logit_shift": 0.086321
+      },
+      "0.8-1.0": {
+        "range": [
+          0.8,
+          1.0
+        ],
+        "count": 9,
+        "mean_midpoint": 0.952778,
+        "empirical_yes_rate": 0.888889,
+        "favorite_longshot_bias": -0.063889,
+        "mean_brier": 0.091753,
+        "shrinkage_weight": 0.333333,
+        "bucket_logit_shift": -0.211116
+      }
+    },
+    "spread_drag_by_domain": {
+      "fed_monetary_policy": {
+        "n_pre_cutoff_markets": 7,
+        "mean_spread": 0.01,
+        "mean_half_spread": 0.005,
+        "median_spread": 0.01,
+        "mean_spread_bp": 100.0,
+        "source": "empirical_kalshi_pre_cutoff"
+      },
+      "inflation_cpi": {
+        "n_pre_cutoff_markets": 16,
+        "mean_spread": 0.016875,
+        "mean_half_spread": 0.008438,
+        "median_spread": 0.01,
+        "mean_spread_bp": 168.75,
+        "source": "empirical_kalshi_pre_cutoff"
+      },
+      "gdp_macro": {
+        "n_pre_cutoff_markets": 10,
+        "mean_spread": 0.022,
+        "mean_half_spread": 0.011,
+        "median_spread": 0.015,
+        "mean_spread_bp": 220.0,
+        "source": "empirical_kalshi_pre_cutoff"
+      },
+      "corporate_earnings_ma_credit": {
+        "n_pre_cutoff_markets": 0,
+        "mean_spread": 0.017105,
+        "mean_half_spread": 0.008553,
+        "median_spread": 0.01,
+        "mean_spread_bp": 171.05,
+        "source": "global_macro_prior_fallback"
+      },
+      "tech_ai_compute": {
+        "n_pre_cutoff_markets": 0,
+        "mean_spread": 0.017105,
+        "mean_half_spread": 0.008553,
+        "median_spread": 0.01,
+        "mean_spread_bp": 171.05,
+        "source": "global_macro_prior_fallback"
+      },
+      "public_policy_tariffs": {
+        "n_pre_cutoff_markets": 0,
+        "mean_spread": 0.017105,
+        "mean_half_spread": 0.008553,
+        "median_spread": 0.01,
+        "mean_spread_bp": 171.05,
+        "source": "global_macro_prior_fallback"
+      },
+      "financial_markets_commodities": {
+        "n_pre_cutoff_markets": 5,
+        "mean_spread": 0.018,
+        "mean_half_spread": 0.009,
+        "median_spread": 0.01,
+        "mean_spread_bp": 180.0,
+        "source": "empirical_kalshi_pre_cutoff"
+      },
+      "financial_markets_indices": {
+        "n_pre_cutoff_markets": 0,
+        "mean_spread": 0.017105,
+        "mean_half_spread": 0.008553,
+        "median_spread": 0.01,
+        "mean_spread_bp": 171.05,
+        "source": "global_macro_prior_fallback"
+      }
+    },
+    "tau_edge_grid_diagnostics": [
+      {
+        "tau_edge": 0.01,
+        "trades_count": 26,
+        "total_net_pnl_usd": 16.41391,
+        "mean_net_pnl_per_trade_usd": 0.631304,
+        "spread_cost_paid": 0.21,
+        "risk_adjusted_objective": 1.321757
+      },
+      {
+        "tau_edge": 0.015,
+        "trades_count": 24,
+        "total_net_pnl_usd": 13.868455,
+        "mean_net_pnl_per_trade_usd": 0.577852,
+        "spread_cost_paid": 0.18,
+        "risk_adjusted_objective": 1.127153
+      },
+      {
+        "tau_edge": 0.02,
+        "trades_count": 23,
+        "total_net_pnl_usd": 12.429431,
+        "mean_net_pnl_per_trade_usd": 0.54041,
+        "spread_cost_paid": 0.175,
+        "risk_adjusted_objective": 1.019041
+      },
+      {
+        "tau_edge": 0.025,
+        "trades_count": 22,
+        "total_net_pnl_usd": 11.675045,
+        "mean_net_pnl_per_trade_usd": 0.530684,
+        "spread_cost_paid": 0.17,
+        "risk_adjusted_objective": 0.965147
+      },
+      {
+        "tau_edge": 0.03,
+        "trades_count": 21,
+        "total_net_pnl_usd": 12.675045,
+        "mean_net_pnl_per_trade_usd": 0.603574,
+        "spread_cost_paid": 0.15,
+        "risk_adjusted_objective": 1.066807
+      },
+      {
+        "tau_edge": 0.035,
+        "trades_count": 20,
+        "total_net_pnl_usd": 13.675045,
+        "mean_net_pnl_per_trade_usd": 0.683752,
+        "spread_cost_paid": 0.145,
+        "risk_adjusted_objective": 1.151268
+      },
+      {
+        "tau_edge": 0.04,
+        "trades_count": 15,
+        "total_net_pnl_usd": 16.920659,
+        "mean_net_pnl_per_trade_usd": 1.128044,
+        "spread_cost_paid": 0.12,
+        "risk_adjusted_objective": 1.48854
+      },
+      {
+        "tau_edge": 0.045,
+        "trades_count": 12,
+        "total_net_pnl_usd": 3.686892,
+        "mean_net_pnl_per_trade_usd": 0.307241,
+        "spread_cost_paid": 0.09,
+        "risk_adjusted_objective": 0.602225
+      },
+      {
+        "tau_edge": 0.05,
+        "trades_count": 11,
+        "total_net_pnl_usd": 4.686892,
+        "mean_net_pnl_per_trade_usd": 0.426081,
+        "spread_cost_paid": 0.08,
+        "risk_adjusted_objective": 0.785489
+      }
+    ],
+    "optimal_global_tau_edge": 0.04
+  },
+  "world_calibration_module": {
+    "prior_slope": 0.854181,
+    "prior_intercept": 0.0,
+    "temperature_slope": 0.854181,
+    "intercept_bias": 0.0,
+    "bucket_blend_weight": 0.18,
+    "bucket_logit_shifts": {
+      "0.0-0.2": 0.075663,
+      "0.2-0.5": 0.234731,
+      "0.5-0.8": 0.086321,
+      "0.8-1.0": -0.211116
+    },
+    "prior_pseudo_count": 10.0,
+    "n_observations_used": 38,
+    "observations": [
+      {
+        "market_key": "kalshi_pre_cutoff:KXFED-26OCT-T4.00",
+        "domain": "fed_monetary_policy",
+        "p_pred": 0.065,
+        "p_mkt": 0.065,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXFEDDECISION-26OCT-H0",
+        "domain": "fed_monetary_policy",
+        "p_pred": 0.935,
+        "p_mkt": 0.935,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXFEDDECISION-26OCT-H25",
+        "domain": "fed_monetary_policy",
+        "p_pred": 0.065,
+        "p_mkt": 0.065,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXPCECORE-26SEP-T0.3",
+        "domain": "inflation_cpi",
+        "p_pred": 0.29,
+        "p_mkt": 0.29,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXGDP-26OCT30-T2.5",
+        "domain": "gdp_macro",
+        "p_pred": 0.73,
+        "p_mkt": 0.73,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXGDP-26OCT30-T3.0",
+        "domain": "gdp_macro",
+        "p_pred": 0.54,
+        "p_mkt": 0.54,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXGDP-26OCT30-T3.5",
+        "domain": "gdp_macro",
+        "p_pred": 0.245,
+        "p_mkt": 0.245,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXPAYROLLS-26OCT-T30000",
+        "domain": "gdp_macro",
+        "p_pred": 0.75,
+        "p_mkt": 0.75,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXPAYROLLS-26OCT-T50000",
+        "domain": "gdp_macro",
+        "p_pred": 0.565,
+        "p_mkt": 0.565,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXPAYROLLS-26OCT-T70000",
+        "domain": "gdp_macro",
+        "p_pred": 0.465,
+        "p_mkt": 0.465,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXU3-26OCT-T4.1",
+        "domain": "gdp_macro",
+        "p_pred": 0.68,
+        "p_mkt": 0.68,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXU3-26OCT-T4.2",
+        "domain": "gdp_macro",
+        "p_pred": 0.245,
+        "p_mkt": 0.245,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXCPICORE-26OCT-T0.2",
+        "domain": "inflation_cpi",
+        "p_pred": 0.43,
+        "p_mkt": 0.43,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXCPI-26OCT-T0.1",
+        "domain": "inflation_cpi",
+        "p_pred": 0.95,
+        "p_mkt": 0.95,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXCPI-26OCT-T0.2",
+        "domain": "inflation_cpi",
+        "p_pred": 0.64,
+        "p_mkt": 0.64,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXCPI-26OCT-T0.3",
+        "domain": "inflation_cpi",
+        "p_pred": 0.135,
+        "p_mkt": 0.135,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXAAAGASW-26NOV23-3.6300",
+        "domain": "inflation_cpi",
+        "p_pred": 0.985,
+        "p_mkt": 0.985,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXPCECORE-26OCT-T0.2",
+        "domain": "inflation_cpi",
+        "p_pred": 0.87,
+        "p_mkt": 0.87,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXAAAGASW-26NOV30-3.5000",
+        "domain": "inflation_cpi",
+        "p_pred": 0.985,
+        "p_mkt": 0.985,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXAAAGASW-26NOV30-3.5200",
+        "domain": "inflation_cpi",
+        "p_pred": 0.015,
+        "p_mkt": 0.015,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXPAYROLLS-26NOV-T10000",
+        "domain": "gdp_macro",
+        "p_pred": 0.895,
+        "p_mkt": 0.895,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXU3-26NOV-T4.0",
+        "domain": "gdp_macro",
+        "p_pred": 0.675,
+        "p_mkt": 0.675,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXGOLDW-26DEC0417-T3784.99",
+        "domain": "financial_markets_commodities",
+        "p_pred": 0.215,
+        "p_mkt": 0.215,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXAAAGASW-26DEC07-3.4600",
+        "domain": "inflation_cpi",
+        "p_pred": 0.985,
+        "p_mkt": 0.985,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXAAAGASW-26DEC07-3.4800",
+        "domain": "inflation_cpi",
+        "p_pred": 0.165,
+        "p_mkt": 0.165,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXFED-26DEC-T4.00",
+        "domain": "fed_monetary_policy",
+        "p_pred": 0.985,
+        "p_mkt": 0.985,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXFED-26DEC-T4.25",
+        "domain": "fed_monetary_policy",
+        "p_pred": 0.015,
+        "p_mkt": 0.015,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXFEDDECISION-26DEC-H0",
+        "domain": "fed_monetary_policy",
+        "p_pred": 0.015,
+        "p_mkt": 0.015,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXFEDDECISION-26DEC-H25",
+        "domain": "fed_monetary_policy",
+        "p_pred": 0.985,
+        "p_mkt": 0.985,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXCPICORE-26NOV-T0.2",
+        "domain": "inflation_cpi",
+        "p_pred": 0.435,
+        "p_mkt": 0.435,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXCPI-26NOV-T-0.1",
+        "domain": "inflation_cpi",
+        "p_pred": 0.225,
+        "p_mkt": 0.225,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXCPI-26NOV-T-0.2",
+        "domain": "inflation_cpi",
+        "p_pred": 0.695,
+        "p_mkt": 0.695,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXCPI-26NOV-T0.1",
+        "domain": "inflation_cpi",
+        "p_pred": 0.015,
+        "p_mkt": 0.015,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXGOLDW-26DEC1117-T3703.99",
+        "domain": "financial_markets_commodities",
+        "p_pred": 0.405,
+        "p_mkt": 0.405,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXGOLDW-26DEC1117-T3723.99",
+        "domain": "financial_markets_commodities",
+        "p_pred": 0.285,
+        "p_mkt": 0.285,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXAAAGASW-26DEC14-3.4200",
+        "domain": "inflation_cpi",
+        "p_pred": 0.125,
+        "p_mkt": 0.125,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXGOLDW-26DEC1817-T3654.99",
+        "domain": "financial_markets_commodities",
+        "p_pred": 0.765,
+        "p_mkt": 0.765,
+        "y_realized": 1.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      },
+      {
+        "market_key": "kalshi_pre_cutoff:KXGOLDW-26DEC1817-T3674.99",
+        "domain": "financial_markets_commodities",
+        "p_pred": 0.635,
+        "p_mkt": 0.635,
+        "y_realized": 0.0,
+        "wave_id": "pre_cutoff_kalshi_2026"
+      }
+    ]
+  },
+  "market_execution_module": {
+    "execution_rule": "spread_aware_net_edge",
+    "use_spread_aware_execution": true,
+    "global_min_net_edge": 0.04,
+    "domains": {
+      "fed_monetary_policy": {
+        "tau_domain": 0.035737,
+        "initial_tau_domain": 0.035737,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.035737
+        ]
+      },
+      "inflation_cpi": {
+        "tau_domain": 0.039862,
+        "initial_tau_domain": 0.039862,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.039862
+        ]
+      },
+      "gdp_macro": {
+        "tau_domain": 0.042937,
+        "initial_tau_domain": 0.042937,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.042937
+        ]
+      },
+      "corporate_earnings_ma_credit": {
+        "tau_domain": 0.04,
+        "initial_tau_domain": 0.04,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.04
+        ]
+      },
+      "tech_ai_compute": {
+        "tau_domain": 0.04,
+        "initial_tau_domain": 0.04,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.04
+        ]
+      },
+      "public_policy_tariffs": {
+        "tau_domain": 0.04,
+        "initial_tau_domain": 0.04,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.04
+        ]
+      },
+      "financial_markets_commodities": {
+        "tau_domain": 0.040537,
+        "initial_tau_domain": 0.040537,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.040537
+        ]
+      },
+      "financial_markets_indices": {
+        "tau_domain": 0.04,
+        "initial_tau_domain": 0.04,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.04
+        ]
+      }
+    }
+  },
+  "outlier_quarantine": {
+    "sigma_threshold": 2.5,
+    "quarantined_count": 0,
+    "quarantined_events": []
+  },
+  "ledger_sha256": "5d1a96497536b467570f1fef217c0d7712612574e95f8d531d6664297e9e7875"
+}

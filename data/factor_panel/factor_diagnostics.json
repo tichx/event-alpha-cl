@@ -1,0 +1,307 @@
+{
+  "schema_version": "event_alpha_factor_diagnostics_v1.0",
+  "n_events": 380,
+  "n_unique_tickers": 48,
+  "n_sector_groups": 6,
+  "n_factor_etfs": 13,
+  "date_range": {
+    "min_event_date": "2025-01-15",
+    "max_event_date": "2026-11-25",
+    "max_pead_exit_date": "2026-12-04"
+  },
+  "model_specification": {
+    "estimation_window_trading_days": 126,
+    "pre_event_embargo_trading_days": 5,
+    "ridge_lambda": 0.0001,
+    "dependent_variable": "r_stock - r_SPY",
+    "regressors": [
+      "1",
+      "r_SPY",
+      "r_SectorETF - r_SPY",
+      "r_IWM - r_SPY",
+      "r_MTUM - r_SPY",
+      "r_VLUE - r_SPY"
+    ],
+    "auxiliary_cached_etfs": [
+      "QUAL"
+    ],
+    "pead_window": "exit (T+1 close) -> T+6 close (5 trading days post-reaction)"
+  },
+  "v0_panel_reconciliation": {
+    "max_abs_diff_raw_ret_vs_v0_stock": 4.2e-07,
+    "max_abs_diff_spy_excess_vs_v0_r": 5.31e-07
+  },
+  "pre_event_126d_estimation_fit": {
+    "mean_r2_beyond_spy_capm": 0.4358,
+    "mean_daily_idiosyncratic_vol_bp": 143.3,
+    "mean_adv_20d_usd_m": 4246.78,
+    "mean_factor_betas_by_group": {
+      "platform": {
+        "spy": 1.1911,
+        "sector": 1.08,
+        "smb": -0.1245,
+        "mom": -0.0722,
+        "hml": -0.4871
+      },
+      "chips": {
+        "spy": 1.1073,
+        "sector": 0.9739,
+        "smb": -0.1143,
+        "mom": -0.0216,
+        "hml": 0.5297
+      },
+      "finance": {
+        "spy": 1.215,
+        "sector": 1.1193,
+        "smb": 0.0488,
+        "mom": 0.1874,
+        "hml": -0.0215
+      },
+      "health": {
+        "spy": 0.981,
+        "sector": 1.1159,
+        "smb": -0.0251,
+        "mom": -0.025,
+        "hml": 0.0495
+      },
+      "consumer": {
+        "spy": 0.5627,
+        "sector": 0.4706,
+        "smb": 0.1545,
+        "mom": -0.2787,
+        "hml": 0.3861
+      },
+      "energy_industry": {
+        "spy": 1.1122,
+        "sector": 1.0614,
+        "smb": 0.0376,
+        "mom": -0.0502,
+        "hml": -0.0135
+      }
+    }
+  },
+  "earnings_reaction_window_T_minus_1_to_T_plus_1": {
+    "raw": {
+      "field": "raw_ret",
+      "mean_bp": -34.218,
+      "std_bp": 663.769,
+      "variance": 0.00440589,
+      "variance_reduction_vs_raw_pct": 0.0,
+      "variance_reduction_vs_spy_excess_pct": -3.58,
+      "concurrent_event_pairwise_icc": -0.0337,
+      "concurrent_event_pairs": 389,
+      "concurrent_same_sector_pairwise_icc": 0.0473,
+      "concurrent_same_sector_pairs": 96,
+      "twoway_clustered_se_bp": 37.724,
+      "effective_sample_size_n_eff": 309.6
+    },
+    "spy_hedged": {
+      "field": "spy_excess",
+      "mean_bp": -46.442,
+      "std_bp": 652.184,
+      "variance": 0.00425344,
+      "variance_reduction_vs_raw_pct": 3.46,
+      "variance_reduction_vs_spy_excess_pct": 0.0,
+      "concurrent_event_pairwise_icc": -0.0786,
+      "concurrent_event_pairs": 389,
+      "concurrent_same_sector_pairwise_icc": 0.0526,
+      "concurrent_same_sector_pairs": 96,
+      "twoway_clustered_se_bp": 32.093,
+      "effective_sample_size_n_eff": 380.0
+    },
+    "sector_hedged": {
+      "field": "sector_excess",
+      "mean_bp": -42.63,
+      "std_bp": 590.299,
+      "variance": 0.00348453,
+      "variance_reduction_vs_raw_pct": 20.91,
+      "variance_reduction_vs_spy_excess_pct": 18.08,
+      "concurrent_event_pairwise_icc": -0.0625,
+      "concurrent_event_pairs": 389,
+      "concurrent_same_sector_pairwise_icc": -0.0848,
+      "concurrent_same_sector_pairs": 96,
+      "twoway_clustered_se_bp": 26.722,
+      "effective_sample_size_n_eff": 380.0
+    },
+    "ex_ante_5factor_neutral": {
+      "field": "factor_neutral_alpha",
+      "mean_bp": -43.919,
+      "std_bp": 553.264,
+      "variance": 0.00306101,
+      "variance_reduction_vs_raw_pct": 30.52,
+      "variance_reduction_vs_spy_excess_pct": 28.03,
+      "concurrent_event_pairwise_icc": -0.0855,
+      "concurrent_event_pairs": 389,
+      "concurrent_same_sector_pairwise_icc": -0.115,
+      "concurrent_same_sector_pairs": 96,
+      "twoway_clustered_se_bp": 24.516,
+      "effective_sample_size_n_eff": 380.0
+    }
+  },
+  "pead_5d_window_T_plus_1_to_T_plus_6": {
+    "raw": {
+      "field": "pead_5d_raw",
+      "mean_bp": 73.436,
+      "std_bp": 506.931,
+      "variance": 0.00256979,
+      "variance_reduction_vs_raw_pct": 0.0,
+      "variance_reduction_vs_spy_excess_pct": -15.56,
+      "concurrent_event_pairwise_icc": 0.0137,
+      "concurrent_event_pairs": 2430,
+      "concurrent_same_sector_pairwise_icc": 0.1457,
+      "concurrent_same_sector_pairs": 391,
+      "twoway_clustered_se_bp": 24.618,
+      "effective_sample_size_n_eff": 380.0
+    },
+    "spy_hedged": {
+      "field": "pead_5d_spy_excess",
+      "mean_bp": 17.881,
+      "std_bp": 471.563,
+      "variance": 0.00222372,
+      "variance_reduction_vs_raw_pct": 13.47,
+      "variance_reduction_vs_spy_excess_pct": 0.0,
+      "concurrent_event_pairwise_icc": 0.0033,
+      "concurrent_event_pairs": 2430,
+      "concurrent_same_sector_pairwise_icc": 0.1769,
+      "concurrent_same_sector_pairs": 391,
+      "twoway_clustered_se_bp": 19.143,
+      "effective_sample_size_n_eff": 380.0
+    },
+    "sector_hedged": {
+      "field": "pead_5d_sector_excess",
+      "mean_bp": 12.74,
+      "std_bp": 408.081,
+      "variance": 0.0016653,
+      "variance_reduction_vs_raw_pct": 35.2,
+      "variance_reduction_vs_spy_excess_pct": 25.11,
+      "concurrent_event_pairwise_icc": -0.0233,
+      "concurrent_event_pairs": 2430,
+      "concurrent_same_sector_pairwise_icc": 0.0051,
+      "concurrent_same_sector_pairs": 391,
+      "twoway_clustered_se_bp": 18.234,
+      "effective_sample_size_n_eff": 380.0
+    },
+    "ex_ante_5factor_neutral": {
+      "field": "pead_5d_factor_alpha",
+      "mean_bp": 17.442,
+      "std_bp": 354.988,
+      "variance": 0.00126016,
+      "variance_reduction_vs_raw_pct": 50.96,
+      "variance_reduction_vs_spy_excess_pct": 43.33,
+      "concurrent_event_pairwise_icc": -0.0156,
+      "concurrent_event_pairs": 2430,
+      "concurrent_same_sector_pairwise_icc": 0.01,
+      "concurrent_same_sector_pairs": 391,
+      "twoway_clustered_se_bp": 25.484,
+      "effective_sample_size_n_eff": 194.04
+    }
+  },
+  "out_of_sample_2025_2026_daily_48_stock_cross_section": {
+    "n_eval_days": 479,
+    "n_tickers": 48,
+    "raw": {
+      "mean_daily_variance": 0.00057988,
+      "mean_daily_vol_bp": 240.81,
+      "variance_reduction_vs_raw_pct": 0.0,
+      "variance_reduction_vs_spy_excess_pct": null,
+      "mean_pairwise_corr_all_1128_pairs": 0.2248,
+      "mean_abs_pairwise_corr_all_1128_pairs": 0.2338,
+      "mean_pairwise_corr_within_group": 0.43,
+      "mean_pairwise_corr_within_sector_etf": 0.442
+    },
+    "spy_excess": {
+      "mean_daily_variance": 0.00046255,
+      "mean_daily_vol_bp": 215.07,
+      "variance_reduction_vs_raw_pct": 20.23,
+      "variance_reduction_vs_spy_excess_pct": 0.0,
+      "mean_pairwise_corr_all_1128_pairs": 0.026,
+      "mean_abs_pairwise_corr_all_1128_pairs": 0.1867,
+      "mean_pairwise_corr_within_group": 0.2949,
+      "mean_pairwise_corr_within_sector_etf": 0.3075
+    },
+    "sector_excess": {
+      "mean_daily_variance": 0.00032109,
+      "mean_daily_vol_bp": 179.19,
+      "variance_reduction_vs_raw_pct": 44.63,
+      "variance_reduction_vs_spy_excess_pct": 30.58,
+      "mean_pairwise_corr_all_1128_pairs": -0.0005,
+      "mean_abs_pairwise_corr_all_1128_pairs": 0.123,
+      "mean_pairwise_corr_within_group": 0.0514,
+      "mean_pairwise_corr_within_sector_etf": 0.0172
+    },
+    "factor_neutral": {
+      "mean_daily_variance": 0.00026995,
+      "mean_daily_vol_bp": 164.3,
+      "variance_reduction_vs_raw_pct": 53.45,
+      "variance_reduction_vs_spy_excess_pct": 41.64,
+      "mean_pairwise_corr_all_1128_pairs": -0.0,
+      "mean_abs_pairwise_corr_all_1128_pairs": 0.0741,
+      "mean_pairwise_corr_within_group": 0.0179,
+      "mean_pairwise_corr_within_sector_etf": -0.0086
+    }
+  },
+  "raw_price_cache_sha256_count": 61,
+  "raw_price_cache_sha256": {
+    "AAPL": "c8079c2795bc7bf0710feb63515d96cd1fe41418508186619abdcbd639c05aae",
+    "MSFT": "f96c186abbddb6c80bf517d1aac8061a0c475762f6b32fc71b71729f1001fedc",
+    "GOOGL": "d34d5d72af1892c8eea83bb826f995c3aaf62bfbefb52ee58e9bcc88196ab2bc",
+    "META": "badd8e7e78cbbbaffd3aead93200546db1c40c85476c79822d9c831c8c2603ea",
+    "AMZN": "eea664c97aff2d1d8e5b94309fd4ae24d3f68934187643443662b8426dd9eed3",
+    "NFLX": "fc9dbf297a0901f189c53a300e2465ebdb33fb00d67793e20b439f4d38068790",
+    "TSLA": "d1bba6de20eb7190e7a8b2f72bea5cd65d03a343e97873c904a3c6492bd9df64",
+    "UBER": "d92904528444dde96ddce0fdc7cba458a0ee094683443fb5343e444f10f457f0",
+    "NVDA": "c232edec3fa19f5547cee95bf75364c3d19f0575c859ecfd91f614195b1f44a7",
+    "AMD": "c188923c8e4375d34c6e61ca12d80911cb80ed90fb4d2829bb3ae2bfd5b75e29",
+    "AVGO": "6f866ec0eebdc0e7fc118ddf49e9f49dbac76b263875366a5127ea9fa082a913",
+    "INTC": "1630d7a5446eea85752d3350886f9c3f458d1220f14b9a9730aea7be1e86da00",
+    "QCOM": "5826ce336eb2a30998466be2a5edf85895c3d2c6380ab7fd189c6c79d7ede267",
+    "MU": "4e4fa01d5779702c78939412ae0020487c5bc550e4cc73fef5485a502b1e0484",
+    "TXN": "708e59f1e1700be361175933c8629cbc046c1176d782cdcdaead80d6400c9fb7",
+    "AMAT": "47996e20c2dbc7480ddec9d0f05854879a14a80a6a05e540a1824992db62f299",
+    "JPM": "d9fe46485fc1718366c86b0e77f5678352cf7008341b8538ce50a4a99ad65c96",
+    "BAC": "8076934cdc58ef35c279f3782194fafa851260f24c7c4c7793352ec33f81e79a",
+    "C": "da966da1683f6c619aec7fd604562e5afa09893a9922acf21494ec7fecab11c3",
+    "GS": "a372da32b931dae9016c003e65b68ffb41a6a066157abd5e030682f7e0236c64",
+    "MS": "1ff23fe5bbfc9804f073db82c2cb519e883f6017f32d382bb7ce648453bf6844",
+    "WFC": "ce9396fac1d3b348fa87f56cfc2baf05e17532204bce9fb2ab9f4de47d5beede",
+    "V": "02465ef8ab435c3d995a0f51c60494f3205610b209fbf5ecbf60d1dbdd1dbdc0",
+    "MA": "fe9f1330afd5131402fb0a072e9546f9469b60d6591a9e7fc5df1650a2dd8dab",
+    "LLY": "2db45a93ad8378ce0508672238cfc4f7b4a22a6c24452986538e138431ed6cc5",
+    "PFE": "dc6016ad735e4d90996d16d14c978d4e5a4175052a0c36000c08cc65ff88c0eb",
+    "JNJ": "7b0fcd2f7af0955da198a3899c9f6bf1ee7ebafe535f12cfd15326ae4682008f",
+    "UNH": "ae455b12e1a99d6ffa87607d0a0c95958bcaf7500e345868cd124adf78627323",
+    "ABBV": "b31f20b6dffb4d0cde29142448f12e0aac055679d585ac6529e5ad55384d855e",
+    "MRK": "3592350b3433c1fa3027702e824dbc5fbbd82966ea7d8b886601bec399fda741",
+    "AMGN": "dd5338cc5af59859fef24a22d460755717c3fdbeb23fd5869f8b1182739e5610",
+    "GILD": "a204ee4d9efd94281dfbf3b477bf5e19f95356f75b252893b104ad2c2aaaf44f",
+    "WMT": "f4860cc68e7a40b01480296e94e77c4ea40aca9e2f8e418f7af73215349526f9",
+    "COST": "4d42aeb00754912109dc8df28f062f5a9c74b786a4fb792cfceae3f9be5c1e2c",
+    "TGT": "f6c9cfe6a5d3a45773de59d1c792e671256708c71ca5d24fa70823be01c727ac",
+    "HD": "3112566399963407404ff2996276d89a40c139829ee55d6f88c6b50d800e3abe",
+    "LOW": "0b461c72205562b5318e251eaec8cc414b17cb1541f9566f6f1fc4d67da80b6d",
+    "MCD": "4cfe35434dd0a242c1c97835024867046597050eb70179bb004895587b53e0a0",
+    "SBUX": "f0b415f3c782fd7c3c0bf44852b9e412f00fb25c00f0839592a395e66adbafab",
+    "NKE": "8a67267ad05e553e7fb4da791502689be2d4d7e5e6b8d9df04102c6fae36460c",
+    "XOM": "160c2fb23fa283d2c554f8f33a3b0624a8a050535ed7be0dd74eccb604284105",
+    "CVX": "1403b59a2d6bc23a44c25ac64773db5ccac5d9b7533e8b4f8ae3e37a2913423e",
+    "COP": "54a486b0dfc17d5ec2682f283a950ec5633e3addc8124d12ae5daca86d99853a",
+    "SLB": "f71ea4c4850848372d83604ea6fa303f1a3ea8b0571bd4f6e6554a4b1cbf6655",
+    "CAT": "f2fe70e0349fc5f1af603584c77690cf790113ca6bf6419b9984d40256a140f9",
+    "DE": "a2ea42ed4c084672dd01bfec02cd377496ce5c37162aa5b4ae13a58bf3c18776",
+    "GE": "3cda84f9c907905172a7ee3067315891d91a05917445596b130ef870dc9642ca",
+    "BA": "d3fdf4cb538fdf3597584f28a46dc7c41d9aa59c3ac232cd0c726d991ebd6e57",
+    "SPY": "d15222ed57aeb369187593050e60e9884a19201a4f4b7f600a0b234b32b6d031",
+    "IWM": "2ed0e618616ea37d1b9ec28064c600dcb7bd954efbdaefb5329a32bcb832a421",
+    "MTUM": "ca81edc2df82e5d5bd3c51f1f7d312577fa588891ac534d2853b59412b75c0c8",
+    "VLUE": "f7c70966afbf249d6a30bbd12bed1d995f9f10214d75faca0bfc9de0ca394fa9",
+    "QUAL": "9820e1670b74e49556d7626c6c1536e3b6a1f1f83b367564753f7fa91559ba11",
+    "XLK": "6fc8f5c96349c17432a41f6c283899f8322af3e083503e189cabc26a39864e90",
+    "SMH": "ce23226b6e75e0aa703a009568b5ee95a603fd48c66d4748afa8770f8b0616e0",
+    "XLF": "1d132589d11b9a6e2b3c00e8a8781f067a4fef0c7dc5a9322da777f37520a260",
+    "XLV": "685f1d2d896db9f5615347b600ed98eb0c47cb24774d8574085ecf1873dd2938",
+    "XLY": "4d8794dac603734c1cbf4a90f761817a328d27f31de42988407318814659eb9d",
+    "XLE": "dcc22950b3e87b249683a6b9058487e77d5a3331d551e46aad007f00f315ed56",
+    "XLI": "6d3f699c2c83af8a1c36363081294e27058a2d595acb861ccf827b371cd2bcb1",
+    "XLC": "3a87dff5fa50c81d1af7878a9d679746af0a72e4707313135beae3a1bc62a29a"
+  }
+}

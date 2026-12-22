@@ -1,0 +1,63 @@
+{
+  "n_train": 192,
+  "n_test": 188,
+  "avg_abs_excess_move_pct": 5.407,
+  "median_abs_excess_move_pct": 3.567,
+  "breakeven_direction_accuracy": 0.5092,
+  "direction_accuracy_for_33bp": 0.5403,
+  "strategy_ladder": {
+    "always_long_every_event": {
+      "n": 188,
+      "mean_bp": -16.75,
+      "sd_bp": 735.4,
+      "t": -0.312,
+      "hit_rate": 0.4681
+    },
+    "oracle_EPS_beat_only_long": {
+      "n": 170,
+      "mean_bp": 22.59,
+      "sd_bp": 735.53,
+      "t": 0.401,
+      "hit_rate": 0.4941
+    },
+    "oracle_reaction_direction_perfect": {
+      "n": 188,
+      "mean_bp": 530.69,
+      "sd_bp": 496.95,
+      "t": 14.642,
+      "hit_rate": 0.9947
+    },
+    "direction_accuracy_52pct_expected": {
+      "expected_mean_bp_per_trade": 11.6
+    },
+    "direction_accuracy_55pct_expected": {
+      "expected_mean_bp_per_trade": 44.1
+    },
+    "direction_accuracy_60pct_expected": {
+      "expected_mean_bp_per_trade": 98.1
+    },
+    "direction_accuracy_65pct_expected": {
+      "expected_mean_bp_per_trade": 152.2
+    },
+    "direction_accuracy_70pct_expected": {
+      "expected_mean_bp_per_trade": 206.3
+    }
+  },
+  "spy_2026_jan_nov_total_return_pct": 8.12,
+  "spy_avg_2day_return_bp": 7.18,
+  "spy_trading_days": 229,
+  "annualisation": {
+    "events_in_test": 188,
+    "distinct_entry_days": 89,
+    "max_same_day_entries": 8,
+    "capital_fully_rotated_equal_split_simple_return_pct": 29.93,
+    "capital_fixed_1_over_peak_concurrency_return_pct": 7.9,
+    "fraction_of_days_capital_in_use": 0.777,
+    "note": "Market-neutral: this return is ON TOP OF cash yield and has ~zero SPY beta; it is not the same as 'beating SPY' in a long-only sense."
+  },
+  "oracle_beat_ex_top5_mean_bp": -39.35,
+  "pead_5d_avg_abs_pct": 3.812,
+  "pead_continuation_rate": 0.5053,
+  "normal_day_2d_idio_move_pct": 2.124,
+  "earnings_move_multiple_of_normal": 2.55
+}

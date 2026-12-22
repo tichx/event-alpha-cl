@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+*.env
+.DS_Store
+
+# Raw execution scratch & bulk intermediate rollout caches
+runs/
+data/v3_sda/raw_cache/
+data/v4_sda/raw_cache/
+data/real_pit_v2/raw_cache/

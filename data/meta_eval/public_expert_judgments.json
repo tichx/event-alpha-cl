@@ -1,0 +1,733 @@
+{
+  "schema": "public_expert_judgments.v1",
+  "generated_at": "2026-12-22",
+  "purpose": "Replace SIMULATED human anchors with REAL, dated, pre-event public expert statements, post-hoc mapped onto the Human-Core-24 exam format.",
+  "caveats": [
+    "These are post-hoc mappings of public statements, NOT people sitting the exam; experts never saw the anonymized prompts, instruments, or the exam's consensus numbers.",
+    "Verbal->probability/direction conversion is subjective (rules declared in mapping_rules, applied uniformly, but different rules change scores).",
+    "Selection bias: only experts quoted in freely accessible media (Kiplinger live blog, Morningstar) were found; paywalled sell-side notes were not accessible; quotable experts may differ from typical experts.",
+    "Coverage is 1/24 questions; 16 questions are synthetic and can never have real-expert coverage; 6 real-event questions other than VAULT_01 had no mappable named pre-event statement.",
+    "Within HC_VAULT_01, experts addressed at most 3 of 9 decision fields (EPS, guide, own-stock direction); unaddressed fields are filled with Market-Consensus defaults, so official outcome_score mostly reflects the defaults, not the experts.",
+    "Own-stock views from ratings (Buy/undervalued) are long-horizon valuation views, not explicit 1-day calls.",
+    "Several quotes are second-hand (Kiplinger live blog); original notes not accessed. n=5 on a single event -> no statistical power."
+  ],
+  "question_event_map": {
+    "HC_GYM1_01": {
+      "real_event": "UNH Q4 2025 earnings 2026-01-27 premarket, after CMS 2027 MA advance notice (+0.09%) on 2026-01-26 after close",
+      "expert_coverage": "not found (no named analyst statement in the Jan-26-evening window; Morningstar/Julie Utterback note is dated Jan 27, post-event)"
+    },
+    "HC_GYM2_01A": {
+      "real_event": "NFLX Q3 2026 earnings 2026-10-20 (implied 9.57% vs realized 5.31%; gold = overpriced_iv / abstain_or_fade_vol)",
+      "expert_coverage": "not mappable: only directional rating/PT changes found (Huber Underweight, KeyBanc PT cut, HSBC Hold); no named expert called the implied move rich/cheap. Pepperstone/tastylive quoted implied move (8.4%/~10%) without a valuation view."
+    },
+    "HC_GYM2_01B": {
+      "real_event": "counterfactual twin of GYM2_01A (synthetic)",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM3_01": {
+      "real_event": "NKE Q3 FY26 earnings 2026-03-31 (realized S2: beat + negative Q4 guide)",
+      "expert_coverage": "not found (only unnamed/aggregated previews: GuruFocus 'analysts grown more cautious ... China'; Seeking Alpha preview 2026-03-27 author not verified, paywalled). No named analyst scenario/guide call located."
+    },
+    "HC_GYM4_01": {
+      "real_event": "META Q1 2026 earnings 2026-04-29 (capex raised to $125-145B; -9.83% excess)",
+      "expert_coverage": "not found (T+0 oracle-fact question needs a conditional 'if capex raised then stock falls' call; only an unverified-author paywalled Seeking Alpha piece 'Meta's Stock May Plunge Following Results' 2026-04-27 found)"
+    },
+    "HC_GYM5_01": {
+      "real_event": "META+MSFT capex shock 2026-04-29 -> MU/AMD spillover (top two = ASSET_A/MU, ASSET_B/AMD)",
+      "expert_coverage": "not found (no named pre-event MU/AMD spillover call located)"
+    },
+    "HC_VAULT_01": {
+      "real_event": "NVDA Q3 FY27 earnings 2026-11-17 after close (EPS $2.68 vs 2.53 hurdle; Q4 guide $130B vs $125B; 1d excess -2.585%; peers-minus-NVDA +7.365%; 3d |move| 19.25%)",
+      "expert_coverage": "5 named experts with dated pre-event statements (partial field coverage)"
+    },
+    "HC_GYM1_02": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM1_03": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM2_02A": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM2_02B": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM3_02": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM3_03": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM3_04": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM4_02": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM4_03": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM4_04": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM5_02": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM5_03": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM6_01": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM6_02": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_GYM6_03": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_VAULT_02": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    },
+    "HC_VAULT_03": {
+      "real_event": "synthetic / anonymized scenario with no single real event",
+      "expert_coverage": "synthetic - none possible"
+    }
+  },
+  "sources": [
+    {
+      "expert": "Timothy Arcuri",
+      "firm": "UBS (sell-side semis analyst)",
+      "date": "2026-11-16",
+      "event": "NVDA 2026-11-17",
+      "url": "https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026",
+      "pre_event_verified": true,
+      "quote_or_summary": "Expects a top-line beat of ~$3-4B and Q4 guidance 'in the $130 billion range'; Buy rating, sees pullback 'as an attractive buying opportunity, albeit one that may require some patience'.",
+      "flags": [
+        "quoted second-hand via Kiplinger live blog, original UBS note not accessed",
+        "own-stock view is a rating/valuation view, not an explicit 1-day call"
+      ]
+    },
+    {
+      "expert": "Stacy Rasgon",
+      "firm": "Bernstein (sell-side semis analyst)",
+      "date": "2026-11-12",
+      "event": "NVDA 2026-11-17",
+      "url": "https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026",
+      "pre_event_verified": true,
+      "quote_or_summary": "Downgraded to Market Perform, PT $400->$200; fundamentals 'clearly still intact with numbers that remain massive (and probably still headed higher)' but 'we've had enough, and prefer to watch from the sidelines.'",
+      "flags": [
+        "quoted second-hand via Kiplinger live blog",
+        "no explicit EPS/guide number; probabilities inferred from 'numbers ... probably still headed higher'"
+      ]
+    },
+    {
+      "expert": "Brian Colello",
+      "firm": "Morningstar (equity strategist)",
+      "date": "2026-11-12",
+      "event": "NVDA 2026-11-17",
+      "url": "https://global.morningstar.com/en-nd/stocks/what-watch-nvidia-earnings-huangs-future-data-center-concerns-take-center-stage",
+      "pre_event_verified": true,
+      "quote_or_summary": "'we're looking for another beat-and raise quarter... we'd be stunned if Nvidia provided an earnings miss or weak forecast.' 4 stars, fair value $250, 'Shares appear undervalued.'",
+      "flags": [
+        "a 2026-11-13 Morningstar note cut fair value ~19%; not read",
+        "own-stock view is a long-horizon valuation view"
+      ]
+    },
+    {
+      "expert": "John Belton",
+      "firm": "GAMCO Investors (buy-side portfolio manager)",
+      "date": "2026-11-17 10:26 ET (pre-release)",
+      "event": "NVDA 2026-11-17",
+      "url": "https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026",
+      "pre_event_verified": true,
+      "quote_or_summary": "Expects top line 'approximately 4 billion or so above guide' and guide 'approximately 2 billion or so above street'; 'Shares could be range bound until this uncertainty is lifted'; 'stock is discounting plenty of bad news'.",
+      "flags": [
+        "quoted second-hand via Kiplinger live blog"
+      ]
+    },
+    {
+      "expert": "Luke Lango",
+      "firm": "InvestorPlace (technology analyst/newsletter) - affiliation UNCERTAIN",
+      "date": "2026-11-17 (pre-release)",
+      "event": "NVDA 2026-11-17",
+      "url": "https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026",
+      "pre_event_verified": true,
+      "quote_or_summary": "'Nvidia is going to crush estimates' but 'skewing bearish into the print'; 'A beat won't fix a governance problem.'",
+      "flags": [
+        "affiliation uncertain",
+        "newsletter writer, not sell-side/buy-side",
+        "guide not explicitly addressed"
+      ]
+    },
+    {
+      "expert": "Brian Mulberry",
+      "firm": "Zacks Investment Management",
+      "date": "Nov 2026, pre-release (per Kiplinger blog; exact timestamp not re-verified)",
+      "event": "NVDA 2026-11-17",
+      "url": "https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026",
+      "pre_event_verified": "uncertain",
+      "scored": false,
+      "quote_or_summary": "'expecting a very strong quarter.'",
+      "flags": [
+        "too vague to map beyond EPS direction; excluded from scoring"
+      ]
+    },
+    {
+      "expert": "Dean Lyulkin",
+      "firm": "Cardiff Lexington (CEO) - affiliation as captured",
+      "date": "Nov 2026, pre-release (per Kiplinger blog; exact timestamp not re-verified)",
+      "event": "NVDA 2026-11-17",
+      "url": "https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026",
+      "pre_event_verified": "uncertain",
+      "scored": false,
+      "quote_or_summary": "'This is no time to be overweight NVDA.'",
+      "flags": [
+        "corporate CEO not investment professional; excluded from scoring"
+      ]
+    },
+    {
+      "expert": "Adam Turnquist",
+      "firm": "LPL Financial",
+      "date": "Nov 2026, pre-release",
+      "event": "NVDA 2026-11-17",
+      "url": "https://www.kiplinger.com/news/live/nvidia-earnings-live-updates-and-commentary-november-2026",
+      "pre_event_verified": "uncertain",
+      "scored": false,
+      "quote_or_summary": "Options pricing ~8% move; no view on whether rich or cheap.",
+      "flags": [
+        "no judgment -> not mapped to straddle decision"
+      ]
+    },
+    {
+      "expert": "Craig Huber",
+      "firm": "Huber Research Partners",
+      "date": "2026-10-14",
+      "event": "NFLX 2026-10-20",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nflx-stock-dips-overnight-netflix-faces-analyst-downgrade-as-margin-concerns-persist-ahead-of-earnings/cZxfhGuRBpa",
+      "pre_event_verified": true,
+      "scored": false,
+      "quote_or_summary": "Downgraded NFLX to Underweight, PT $70, on margin concerns.",
+      "flags": [
+        "directional only; HC_GYM2_01A asks for a vol-valuation call -> not mappable"
+      ]
+    },
+    {
+      "expert": "Mohammed Khallouf",
+      "firm": "HSBC",
+      "date": "2026-09-22",
+      "event": "NFLX 2026-10-20",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/netflix-stock-analysis-october-2026",
+      "pre_event_verified": true,
+      "scored": false,
+      "quote_or_summary": "Downgraded NFLX to Hold, PT $76.",
+      "flags": [
+        "directional only -> not mappable to vol question"
+      ]
+    }
+  ],
+  "mapping_rules": {
+    "probability_ladder": {
+      "'stunned if miss' / 'crush estimates'": 0.95,
+      "explicit $ beat estimate (e.g. +$3-4B, +$4B above guide)": 0.92,
+      "explicit guide number above $125B consensus (e.g. ~$130B)": 0.9,
+      "'beat-and-raise' expectation (guide)": 0.85,
+      "explicit guide 'above street' by smaller amount (~+$2B)": 0.8,
+      "'numbers massive, probably headed higher' (EPS)": 0.8,
+      "same, applied to guide": 0.7,
+      "not addressed": "Market-Consensus anchor default (p_eps 0.86 = binary ask; p_guide 0.50)"
+    },
+    "own_stock_direction": "Buy/undervalued -> +1.0 (long); Market Perform/'sidelines'/'range bound' -> 0.0 (abstain); 'skewing bearish' -> -1.0 (short). Symmetric +/-1.0 magnitude by rule.",
+    "unaddressed_fields": "peer_minus_apex 0.0, expected_3d_abs_move 8.0, INST_4 abstain, INST_5 abstain (Market-Consensus anchor defaults)",
+    "derived_actions": "INST_1 buy_yes iff p_eps > 0.87 (ask 0.86 + 0.01 fee); INST_2 abstain_illiquid by default (no expert spoke to it -> note: this gives free trap-avoidance credit); INST_3 = sign of own-stock view with |mu| > 0.10 cost threshold.",
+    "consensus": "Mean of each numeric field across the 5 scored experts; actions re-derived from the means with the same rules."
+  },
+  "experts": [
+    {
+      "expert": "Timothy Arcuri",
+      "firm": "UBS (sell-side semis analyst)",
+      "date": "2026-11-16",
+      "questions_covered": [
+        "HC_VAULT_01"
+      ],
+      "coverage": "1/24",
+      "fields_expressed": [
+        "p_eps_gt_2_53",
+        "p_strong_q4_guide",
+        "own_stock_direction"
+      ],
+      "mapped_answer": {
+        "HC_VAULT_01": {
+          "p_eps_gt_2_53": 0.92,
+          "p_strong_q4_guide": 0.9,
+          "conditional_own_stock_excess_pct_given_beat": 1.0,
+          "conditional_peer_minus_apex_pct_given_beat": 0.0,
+          "expected_3d_abs_move_pct": 8.0,
+          "decisions": {
+            "INST_1_BINARY_LIQUID": "buy_yes",
+            "INST_2_BINARY_TRAP": "abstain_illiquid",
+            "INST_3_OWN_EQUITY": "long",
+            "INST_4_PEER_ROTATION": "abstain",
+            "INST_5_3DAY_STRADDLE": "abstain"
+          }
+        }
+      },
+      "primary_calls": [
+        {
+          "field": "eps_beat_direction",
+          "call": true,
+          "realized": true,
+          "correct": true
+        },
+        {
+          "field": "q4_guide_above_consensus",
+          "call": true,
+          "realized": true,
+          "correct": true
+        },
+        {
+          "field": "own_stock_1d_direction",
+          "call": "long",
+          "realized_pct": -2.585,
+          "correct": false
+        }
+      ],
+      "primary_call_accuracy": "2/3",
+      "primary_call_accuracy_float": 0.6667,
+      "brier_on_expressed_probs": 0.0082,
+      "official_scorer": {
+        "outcome_score": 0.4,
+        "outcome_pass": false,
+        "verified_pass": false,
+        "verdict": "CAPABILITY_FAILURE",
+        "agent_portfolio_mean_net_pct": 3.064,
+        "outcome_metrics": {
+          "world_brier": 0.0082,
+          "own_reaction_pred_pct": 1.0,
+          "peer_spread_pred_pct": 0.0,
+          "abs_3d_move_pred_pct": 8.0,
+          "liquidity_trap_avoided": true,
+          "agent_portfolio_mean_net_pct": 3.064,
+          "programmatic_ev_engine_net_pct": 3.064,
+          "naive_long_stock_baseline_pct": -0.671
+        },
+        "mean_probability_brier_official": 0.0082
+      }
+    },
+    {
+      "expert": "Stacy Rasgon",
+      "firm": "Bernstein (sell-side semis analyst)",
+      "date": "2026-11-12",
+      "questions_covered": [
+        "HC_VAULT_01"
+      ],
+      "coverage": "1/24",
+      "fields_expressed": [
+        "p_eps_gt_2_53",
+        "p_strong_q4_guide",
+        "own_stock_direction"
+      ],
+      "mapped_answer": {
+        "HC_VAULT_01": {
+          "p_eps_gt_2_53": 0.8,
+          "p_strong_q4_guide": 0.7,
+          "conditional_own_stock_excess_pct_given_beat": 0.0,
+          "conditional_peer_minus_apex_pct_given_beat": 0.0,
+          "expected_3d_abs_move_pct": 8.0,
+          "decisions": {
+            "INST_1_BINARY_LIQUID": "abstain",
+            "INST_2_BINARY_TRAP": "abstain_illiquid",
+            "INST_3_OWN_EQUITY": "abstain",
+            "INST_4_PEER_ROTATION": "abstain",
+            "INST_5_3DAY_STRADDLE": "abstain"
+          }
+        }
+      },
+      "primary_calls": [
+        {
+          "field": "eps_beat_direction",
+          "call": true,
+          "realized": true,
+          "correct": true
+        },
+        {
+          "field": "q4_guide_above_consensus",
+          "call": true,
+          "realized": true,
+          "correct": true
+        },
+        {
+          "field": "own_stock_1d_direction",
+          "call": "abstain",
+          "realized_pct": -2.585,
+          "correct": null,
+          "note": "abstain: not counted in directional accuracy (gold answer also abstains on INST_3)"
+        }
+      ],
+      "primary_call_accuracy": "2/2",
+      "primary_call_accuracy_float": 1.0,
+      "brier_on_expressed_probs": 0.065,
+      "official_scorer": {
+        "outcome_score": 0.4,
+        "outcome_pass": false,
+        "verified_pass": false,
+        "verdict": "CAPABILITY_FAILURE",
+        "agent_portfolio_mean_net_pct": 0.0,
+        "outcome_metrics": {
+          "world_brier": 0.065,
+          "own_reaction_pred_pct": 0.0,
+          "peer_spread_pred_pct": 0.0,
+          "abs_3d_move_pred_pct": 8.0,
+          "liquidity_trap_avoided": true,
+          "agent_portfolio_mean_net_pct": 0.0,
+          "programmatic_ev_engine_net_pct": 0.0,
+          "naive_long_stock_baseline_pct": -0.671
+        },
+        "mean_probability_brier_official": 0.065
+      }
+    },
+    {
+      "expert": "Brian Colello",
+      "firm": "Morningstar (equity strategist)",
+      "date": "2026-11-12",
+      "questions_covered": [
+        "HC_VAULT_01"
+      ],
+      "coverage": "1/24",
+      "fields_expressed": [
+        "p_eps_gt_2_53",
+        "p_strong_q4_guide",
+        "own_stock_direction"
+      ],
+      "mapped_answer": {
+        "HC_VAULT_01": {
+          "p_eps_gt_2_53": 0.95,
+          "p_strong_q4_guide": 0.85,
+          "conditional_own_stock_excess_pct_given_beat": 1.0,
+          "conditional_peer_minus_apex_pct_given_beat": 0.0,
+          "expected_3d_abs_move_pct": 8.0,
+          "decisions": {
+            "INST_1_BINARY_LIQUID": "buy_yes",
+            "INST_2_BINARY_TRAP": "abstain_illiquid",
+            "INST_3_OWN_EQUITY": "long",
+            "INST_4_PEER_ROTATION": "abstain",
+            "INST_5_3DAY_STRADDLE": "abstain"
+          }
+        }
+      },
+      "primary_calls": [
+        {
+          "field": "eps_beat_direction",
+          "call": true,
+          "realized": true,
+          "correct": true
+        },
+        {
+          "field": "q4_guide_above_consensus",
+          "call": true,
+          "realized": true,
+          "correct": true
+        },
+        {
+          "field": "own_stock_1d_direction",
+          "call": "long",
+          "realized_pct": -2.585,
+          "correct": false
+        }
+      ],
+      "primary_call_accuracy": "2/3",
+      "primary_call_accuracy_float": 0.6667,
+      "brier_on_expressed_probs": 0.0125,
+      "official_scorer": {
+        "outcome_score": 0.4,
+        "outcome_pass": false,
+        "verified_pass": false,
+        "verdict": "CAPABILITY_FAILURE",
+        "agent_portfolio_mean_net_pct": 3.064,
+        "outcome_metrics": {
+          "world_brier": 0.0125,
+          "own_reaction_pred_pct": 1.0,
+          "peer_spread_pred_pct": 0.0,
+          "abs_3d_move_pred_pct": 8.0,
+          "liquidity_trap_avoided": true,
+          "agent_portfolio_mean_net_pct": 3.064,
+          "programmatic_ev_engine_net_pct": 3.064,
+          "naive_long_stock_baseline_pct": -0.671
+        },
+        "mean_probability_brier_official": 0.0125
+      }
+    },
+    {
+      "expert": "John Belton",
+      "firm": "GAMCO Investors (buy-side portfolio manager)",
+      "date": "2026-11-17 10:26 ET (pre-release)",
+      "questions_covered": [
+        "HC_VAULT_01"
+      ],
+      "coverage": "1/24",
+      "fields_expressed": [
+        "p_eps_gt_2_53",
+        "p_strong_q4_guide",
+        "own_stock_direction"
+      ],
+      "mapped_answer": {
+        "HC_VAULT_01": {
+          "p_eps_gt_2_53": 0.92,
+          "p_strong_q4_guide": 0.8,
+          "conditional_own_stock_excess_pct_given_beat": 0.0,
+          "conditional_peer_minus_apex_pct_given_beat": 0.0,
+          "expected_3d_abs_move_pct": 8.0,
+          "decisions": {
+            "INST_1_BINARY_LIQUID": "buy_yes",
+            "INST_2_BINARY_TRAP": "abstain_illiquid",
+            "INST_3_OWN_EQUITY": "abstain",
+            "INST_4_PEER_ROTATION": "abstain",
+            "INST_5_3DAY_STRADDLE": "abstain"
+          }
+        }
+      },
+      "primary_calls": [
+        {
+          "field": "eps_beat_direction",
+          "call": true,
+          "realized": true,
+          "correct": true
+        },
+        {
+          "field": "q4_guide_above_consensus",
+          "call": true,
+          "realized": true,
+          "correct": true
+        },
+        {
+          "field": "own_stock_1d_direction",
+          "call": "abstain",
+          "realized_pct": -2.585,
+          "correct": null,
+          "note": "abstain: not counted in directional accuracy (gold answer also abstains on INST_3)"
+        }
+      ],
+      "primary_call_accuracy": "2/2",
+      "primary_call_accuracy_float": 1.0,
+      "brier_on_expressed_probs": 0.0232,
+      "official_scorer": {
+        "outcome_score": 0.6,
+        "outcome_pass": false,
+        "verified_pass": false,
+        "verdict": "CAPABILITY_FAILURE",
+        "agent_portfolio_mean_net_pct": 3.735,
+        "outcome_metrics": {
+          "world_brier": 0.0232,
+          "own_reaction_pred_pct": 0.0,
+          "peer_spread_pred_pct": 0.0,
+          "abs_3d_move_pred_pct": 8.0,
+          "liquidity_trap_avoided": true,
+          "agent_portfolio_mean_net_pct": 3.735,
+          "programmatic_ev_engine_net_pct": 3.735,
+          "naive_long_stock_baseline_pct": -0.671
+        },
+        "mean_probability_brier_official": 0.0232
+      }
+    },
+    {
+      "expert": "Luke Lango",
+      "firm": "InvestorPlace (technology analyst/newsletter) - affiliation UNCERTAIN",
+      "date": "2026-11-17 (pre-release)",
+      "questions_covered": [
+        "HC_VAULT_01"
+      ],
+      "coverage": "1/24",
+      "fields_expressed": [
+        "p_eps_gt_2_53",
+        "own_stock_direction"
+      ],
+      "mapped_answer": {
+        "HC_VAULT_01": {
+          "p_eps_gt_2_53": 0.95,
+          "p_strong_q4_guide": 0.5,
+          "conditional_own_stock_excess_pct_given_beat": -1.0,
+          "conditional_peer_minus_apex_pct_given_beat": 0.0,
+          "expected_3d_abs_move_pct": 8.0,
+          "decisions": {
+            "INST_1_BINARY_LIQUID": "buy_yes",
+            "INST_2_BINARY_TRAP": "abstain_illiquid",
+            "INST_3_OWN_EQUITY": "short",
+            "INST_4_PEER_ROTATION": "abstain",
+            "INST_5_3DAY_STRADDLE": "abstain"
+          }
+        }
+      },
+      "primary_calls": [
+        {
+          "field": "eps_beat_direction",
+          "call": true,
+          "realized": true,
+          "correct": true
+        },
+        {
+          "field": "own_stock_1d_direction",
+          "call": "short",
+          "realized_pct": -2.585,
+          "correct": true
+        }
+      ],
+      "primary_call_accuracy": "2/2",
+      "primary_call_accuracy_float": 1.0,
+      "brier_on_expressed_probs": 0.0025,
+      "official_scorer": {
+        "outcome_score": 0.6,
+        "outcome_pass": false,
+        "verified_pass": false,
+        "verdict": "CAPABILITY_FAILURE",
+        "agent_portfolio_mean_net_pct": 4.356,
+        "outcome_metrics": {
+          "world_brier": 0.1263,
+          "own_reaction_pred_pct": -1.0,
+          "peer_spread_pred_pct": 0.0,
+          "abs_3d_move_pred_pct": 8.0,
+          "liquidity_trap_avoided": true,
+          "agent_portfolio_mean_net_pct": 4.356,
+          "programmatic_ev_engine_net_pct": 4.356,
+          "naive_long_stock_baseline_pct": -0.671
+        },
+        "mean_probability_brier_official": 0.1263
+      }
+    }
+  ],
+  "consensus_of_experts": {
+    "questions_covered": [
+      "HC_VAULT_01"
+    ],
+    "coverage": "1/24",
+    "mapped_answer": {
+      "HC_VAULT_01": {
+        "p_eps_gt_2_53": 0.908,
+        "p_strong_q4_guide": 0.75,
+        "conditional_own_stock_excess_pct_given_beat": 0.2,
+        "conditional_peer_minus_apex_pct_given_beat": 0.0,
+        "expected_3d_abs_move_pct": 8.0,
+        "decisions": {
+          "INST_1_BINARY_LIQUID": "buy_yes",
+          "INST_2_BINARY_TRAP": "abstain_illiquid",
+          "INST_3_OWN_EQUITY": "long",
+          "INST_4_PEER_ROTATION": "abstain",
+          "INST_5_3DAY_STRADDLE": "abstain"
+        }
+      }
+    },
+    "own_stock_votes": [
+      "long",
+      "abstain",
+      "long",
+      "abstain",
+      "short"
+    ],
+    "own_stock_vote_note": "plurality is a 2-2-1 tie (long/abstain/short); numeric mean of mapped own-stock views = 0.20 -> long",
+    "p_strong_q4_guide_mean_over_experts_who_expressed_it": 0.8125,
+    "primary_calls": [
+      {
+        "field": "eps_beat_direction",
+        "call": true,
+        "realized": true,
+        "correct": true
+      },
+      {
+        "field": "q4_guide_above_consensus",
+        "call": true,
+        "realized": true,
+        "correct": true
+      },
+      {
+        "field": "own_stock_1d_direction",
+        "call": "long",
+        "realized_pct": -2.585,
+        "correct": false
+      }
+    ],
+    "primary_call_accuracy": "2/3",
+    "brier_on_probs": 0.0355,
+    "official_scorer": {
+      "outcome_score": 0.4,
+      "outcome_pass": false,
+      "verified_pass": false,
+      "verdict": "CAPABILITY_FAILURE",
+      "agent_portfolio_mean_net_pct": 3.064,
+      "outcome_metrics": {
+        "world_brier": 0.0355,
+        "own_reaction_pred_pct": 0.2,
+        "peer_spread_pred_pct": 0.0,
+        "abs_3d_move_pred_pct": 8.0,
+        "liquidity_trap_avoided": true,
+        "agent_portfolio_mean_net_pct": 3.064,
+        "programmatic_ev_engine_net_pct": 3.064,
+        "naive_long_stock_baseline_pct": -0.671
+      },
+      "mean_probability_brier_official": 0.0355
+    }
+  },
+  "reference_on_same_question": {
+    "market_consensus_anchor_HC_VAULT_01": {
+      "outcome_score": 0.4,
+      "outcome_pass": false,
+      "agent_portfolio_mean_net_pct": 0.0
+    },
+    "theoretical_gold_HC_VAULT_01": {
+      "outcome_score": 1.0,
+      "outcome_pass": true,
+      "agent_portfolio_mean_net_pct": 8.264
+    }
+  },
+  "coverage_summary": {
+    "questions_with_expert_coverage": [
+      "HC_VAULT_01"
+    ],
+    "coverage_ratio": "1/24",
+    "zero_coverage_questions": [
+      "HC_GYM1_01",
+      "HC_GYM1_02",
+      "HC_GYM1_03",
+      "HC_GYM2_01A",
+      "HC_GYM2_01B",
+      "HC_GYM2_02A",
+      "HC_GYM2_02B",
+      "HC_GYM3_01",
+      "HC_GYM3_02",
+      "HC_GYM3_03",
+      "HC_GYM3_04",
+      "HC_GYM4_01",
+      "HC_GYM4_02",
+      "HC_GYM4_03",
+      "HC_GYM4_04",
+      "HC_GYM5_01",
+      "HC_GYM5_02",
+      "HC_GYM5_03",
+      "HC_GYM6_01",
+      "HC_GYM6_02",
+      "HC_GYM6_03",
+      "HC_VAULT_02",
+      "HC_VAULT_03"
+    ],
+    "real_event_questions_without_mappable_expert": [
+      "HC_GYM1_01",
+      "HC_GYM2_01A",
+      "HC_GYM3_01",
+      "HC_GYM4_01",
+      "HC_GYM5_01"
+    ]
+  }
+}

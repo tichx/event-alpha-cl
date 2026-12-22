@@ -1,0 +1,295 @@
+{
+  "experiment": "exp2_cross_sector_transfer",
+  "sectors": [
+    "platform",
+    "chips",
+    "finance",
+    "health",
+    "consumer",
+    "energy_industry"
+  ],
+  "frozen_2025_factor_baseline_by_sector_bp": {
+    "platform": -31.09,
+    "chips": -46.05,
+    "finance": -27.31,
+    "health": 31.48,
+    "consumer": -55.98,
+    "energy_industry": -2.08
+  },
+  "transfer_matrix_net_alpha_gain_bp": {
+    "platform": {
+      "platform": 31.09,
+      "chips": 55.33,
+      "finance": 27.31,
+      "health": -31.48,
+      "consumer": 55.98,
+      "energy_industry": 2.08
+    },
+    "chips": {
+      "platform": -9.11,
+      "chips": 73.26,
+      "finance": 29.71,
+      "health": -26.17,
+      "consumer": 55.98,
+      "energy_industry": 2.08
+    },
+    "finance": {
+      "platform": 31.09,
+      "chips": 30.05,
+      "finance": -9.71,
+      "health": -31.48,
+      "consumer": 55.98,
+      "energy_industry": 2.08
+    },
+    "health": {
+      "platform": 31.09,
+      "chips": 30.05,
+      "finance": 27.31,
+      "health": 55.21,
+      "consumer": 55.98,
+      "energy_industry": 2.08
+    },
+    "consumer": {
+      "platform": 31.09,
+      "chips": 30.05,
+      "finance": 27.31,
+      "health": -31.48,
+      "consumer": 10.4,
+      "energy_industry": 2.08
+    },
+    "energy_industry": {
+      "platform": 31.09,
+      "chips": 120.11,
+      "finance": 27.31,
+      "health": -31.48,
+      "consumer": 55.98,
+      "energy_industry": 18.98
+    }
+  },
+  "transfer_matrix_world_brier_skill_gain_pct": {
+    "platform": {
+      "platform": -10.81,
+      "chips": 19.45,
+      "finance": 8.47,
+      "health": 29.72,
+      "consumer": 22.39,
+      "energy_industry": 0.93
+    },
+    "chips": {
+      "platform": -3.91,
+      "chips": 24.58,
+      "finance": 6.09,
+      "health": 48.88,
+      "consumer": 41.07,
+      "energy_industry": -14.55
+    },
+    "finance": {
+      "platform": -0.0,
+      "chips": 24.09,
+      "finance": -4.33,
+      "health": 49.06,
+      "consumer": 40.11,
+      "energy_industry": -5.09
+    },
+    "health": {
+      "platform": -7.35,
+      "chips": 34.74,
+      "finance": -5.44,
+      "health": 53.13,
+      "consumer": 47.89,
+      "energy_industry": -13.89
+    },
+    "consumer": {
+      "platform": -0.23,
+      "chips": 33.61,
+      "finance": -7.29,
+      "health": 51.23,
+      "consumer": 39.63,
+      "energy_industry": -5.81
+    },
+    "energy_industry": {
+      "platform": -9.21,
+      "chips": 18.52,
+      "finance": 17.03,
+      "health": 35.23,
+      "consumer": 31.57,
+      "energy_industry": -8.88
+    }
+  },
+  "transfer_matrix_reaction_rmse_reduction_pct": {
+    "platform": {
+      "platform": -5.53,
+      "chips": 6.81,
+      "finance": 1.3,
+      "health": 4.4,
+      "consumer": 6.47,
+      "energy_industry": 5.93
+    },
+    "chips": {
+      "platform": -5.2,
+      "chips": 4.73,
+      "finance": 1.5,
+      "health": 4.19,
+      "consumer": 6.03,
+      "energy_industry": 5.88
+    },
+    "finance": {
+      "platform": -5.04,
+      "chips": 6.79,
+      "finance": 0.43,
+      "health": 4.39,
+      "consumer": 6.43,
+      "energy_industry": 6.02
+    },
+    "health": {
+      "platform": -5.08,
+      "chips": 6.77,
+      "finance": 1.16,
+      "health": 1.38,
+      "consumer": 6.57,
+      "energy_industry": 6.05
+    },
+    "consumer": {
+      "platform": -5.09,
+      "chips": 6.99,
+      "finance": 1.17,
+      "health": 4.43,
+      "consumer": 5.63,
+      "energy_industry": 5.99
+    },
+    "energy_industry": {
+      "platform": -5.09,
+      "chips": 7.21,
+      "finance": 1.18,
+      "health": 4.46,
+      "consumer": 6.59,
+      "energy_industry": 5.46
+    }
+  },
+  "summary_transfer_metrics": {
+    "p6_within_sector_diagonal_mean_gain_bp": 29.87,
+    "p6_cross_sector_off_diagonal_mean_gain_bp": 21.93,
+    "p6_cross_sector_positive_or_neutral_pairs": 24,
+    "p6_cross_sector_strictly_positive_pairs": 24,
+    "p6_cross_sector_total_off_diagonal_pairs": 30,
+    "p6_cross_sector_world_skill_gain_pct": 16.24,
+    "p6_cross_sector_reaction_rmse_reduction_pct": 3.31,
+    "p3_naive_baserate_off_diagonal_mean_gain_bp": 21.77
+  },
+  "backward_transfer_and_anti_forgetting": {
+    "task_sequence": [
+      "platform",
+      "chips",
+      "finance",
+      "consumer",
+      "energy_industry",
+      "health"
+    ],
+    "p6_performance_matrix_bp": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -67.27,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -67.27,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -67.27,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -110.4,
+        62.38,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -110.4,
+        62.38,
+        0.0,
+        0.0,
+        0.0,
+        62.53
+      ]
+    ],
+    "naive_overwrite_performance_matrix_bp": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -282.0,
+        -234.79,
+        -22.79,
+        102.3,
+        71.18,
+        149.52
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        -282.0,
+        -234.79,
+        -22.79,
+        102.3,
+        71.18,
+        149.52
+      ]
+    ],
+    "p6_backward_transfer_bwt_bp": -9.6,
+    "naive_overwrite_backward_transfer_bwt_bp": -26.26,
+    "p6_max_sector_forgetting_bp": 110.4,
+    "naive_overwrite_max_sector_forgetting_bp": 282.0,
+    "p6_anti_forgetting_score": 0.7225,
+    "naive_overwrite_anti_forgetting_score": 0.4877
+  }
+}

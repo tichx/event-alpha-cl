@@ -1,0 +1,79 @@
+{
+  "benchmark_name": "EventAlpha Real-PIT-100 (V2)",
+  "compiled_at_utc": "2026-12-22T02:19:53Z",
+  "total_tasks": 100,
+  "tier1_tasks": 60,
+  "tier2_vault_tasks": 40,
+  "counts_by_family": {
+    "RPIT_C1_EVIDENCE": 10,
+    "RPIT_C2_PRICEDIN": 10,
+    "RPIT_C3_WORLD": 10,
+    "RPIT_C4_REACTION": 10,
+    "RPIT_C5_SPILLOVER": 10,
+    "RPIT_C6_CL_DIAGNOSIS": 10,
+    "RPIT_VAULT": 40
+  },
+  "vault_h2_alpha_split": {
+    "positive_factor_neutral_alpha": 20,
+    "non_positive_factor_neutral_alpha": 20,
+    "by_sector": {
+      "finance": 6,
+      "health": 6,
+      "energy_industry": 6,
+      "platform": 8,
+      "consumer": 6,
+      "chips": 8
+    }
+  },
+  "core_36_count": 36,
+  "chronological_cl_stream_count": 36,
+  "chronological_cl_waves": [
+    {
+      "wave_id": 1,
+      "count": 6,
+      "min_entry": "2026-01-13",
+      "max_exit": "2026-01-30"
+    },
+    {
+      "wave_id": 2,
+      "count": 6,
+      "min_entry": "2026-02-02",
+      "max_exit": "2026-02-11"
+    },
+    {
+      "wave_id": 3,
+      "count": 6,
+      "min_entry": "2026-04-10",
+      "max_exit": "2026-04-29"
+    },
+    {
+      "wave_id": 4,
+      "count": 6,
+      "min_entry": "2026-05-04",
+      "max_exit": "2026-05-21"
+    },
+    {
+      "wave_id": 5,
+      "count": 6,
+      "min_entry": "2026-07-13",
+      "max_exit": "2026-07-27"
+    },
+    {
+      "wave_id": 6,
+      "count": 6,
+      "min_entry": "2026-10-12",
+      "max_exit": "2026-10-22"
+    }
+  ],
+  "raw_cache_stats": {
+    "epochal_cached_responses": 119,
+    "epochal_live_calls_this_run": 118,
+    "sec_edgar_cached_issuers": 48,
+    "kalshi_cached_files": 213
+  },
+  "files": {
+    "real_pit_100": "/home/antigravity/event_alpha_bench/data/real_pit_v2/real_pit_100.jsonl",
+    "real_pit_core_36_ids": "/home/antigravity/event_alpha_bench/data/real_pit_v2/real_pit_core_36_ids.json",
+    "chronological_cl_stream_36": "/home/antigravity/event_alpha_bench/data/real_pit_v2/chronological_cl_stream_36.jsonl"
+  }
+}

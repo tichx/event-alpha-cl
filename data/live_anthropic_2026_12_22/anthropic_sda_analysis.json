@@ -1,0 +1,586 @@
+{
+  "benchmark": "EventAlpha-SDA v3.0 — Live Prospective Anthropic (NASDAQ: ANT) Analysis",
+  "cutoff_utc": "2026-12-22T07:15:00Z",
+  "preregistration_sha256": "3ad833ff8728ee7168fa8dca182b83660c88c8fb34d1755129e6d69c1f22aa25",
+  "total_isolated_llm_calls": 11,
+  "total_tiktoken_o200k_tokens": 52954,
+  "total_cost_usd": 0.232778,
+  "tasks": {
+    "ANT_LIVE_01": {
+      "task_id": "ANT_LIVE_01",
+      "track": "EQ_PEAD_SUPPLY",
+      "question": "Direct Equity Short-Horizon Trajectory (Dec 22, 2026 Close -> Jan 6, 2027 Close, 10 Trading Days): Will Anthropic (`NASDAQ: ANT`, currently `$148.50`) outperform `QQQ` (`$677.99`) on a factor-neutral basis (`R_ANT - beta_QQQ * R_QQQ > 0`, with `beta_QQQ = 1.35` and `40 bp` round-trip execution/borrow friction mapped to `[0.4800, 0.5200]` probability hurdle) through the day after the January 5, 2027 `303M`-share lock-up expiration?",
+      "cutoff_utc": "2026-12-22T07:15:00Z",
+      "resolution_utc": "2027-01-06T21:00:00Z",
+      "market_prior_prob": 0.5,
+      "executable_yes_ask": 0.52,
+      "executable_no_ask": 0.52,
+      "no_trade_band": [
+        0.48,
+        0.52
+      ],
+      "arms": {
+        "Pro_EventAlpha_SDA_N120": {
+          "model_tier": "pro",
+          "y0_prob": 0.37,
+          "y0_action": "short_no",
+          "y0_answer": {
+            "p_primary": 0.37,
+            "p_world_catalyst": 0.3,
+            "expected_10d_excess_return_pct": -4.58,
+            "expected_net_edge_pct": 4.2,
+            "action": "short_no",
+            "position_fraction": 0.2,
+            "support_zone_usd": [
+              129.0,
+              136.7
+            ],
+            "resistance_zone_usd": [
+              152.9,
+              156.0
+            ],
+            "key_driver": "Unbuffered Jan 5 303M-share ($45B, ~21% float) lock-up unlock after $12.7B Nasdaq-100 inclusion exhaustion (+51.6pp 20d excess run-up), capped at $148.30-$152.94 consensus PT with 1.32 put/call skew and Jan 3 promo expiry."
+          },
+          "quant_diagnostic": {
+            "p_primary": 0.362588,
+            "p_world_catalyst": 0.3,
+            "expected_net_edge_pct": 11.7412,
+            "action": "short_no",
+            "position_fraction": 0.3,
+            "key_driver": "Unbuffered Jan 5 303M-share ($45B, ~21% float) lock-up unlock after $12.7B Nasdaq-100 inclusion exhaustion (+51.6pp 20d excess run-up), capped at $148.30-$152.94 consensus PT with 1.32 put/call skew and Jan 3 promo expiry. [quant:anti_hedging_tail_guarded_v1]"
+          },
+          "r1_bypass": true,
+          "r1_recalled_cards": [],
+          "r1_trigger_reasons": [],
+          "y1_prob": null,
+          "y1_action": null,
+          "y1_answer": null,
+          "selected_origin": "y0 (R1_bypass)",
+          "rejected_misleading_card_ids": [],
+          "arbiter_rationale": "",
+          "final_prob": 0.37,
+          "final_action": "short_no",
+          "final_answer": {
+            "p_primary": 0.37,
+            "p_world_catalyst": 0.3,
+            "expected_10d_excess_return_pct": -4.58,
+            "expected_net_edge_pct": 4.2,
+            "action": "short_no",
+            "position_fraction": 0.2,
+            "support_zone_usd": [
+              129.0,
+              136.7
+            ],
+            "resistance_zone_usd": [
+              152.9,
+              156.0
+            ],
+            "key_driver": "Unbuffered Jan 5 303M-share ($45B, ~21% float) lock-up unlock after $12.7B Nasdaq-100 inclusion exhaustion (+51.6pp 20d excess run-up), capped at $148.30-$152.94 consensus PT with 1.32 put/call skew and Jan 3 promo expiry."
+          }
+        }
+      }
+    },
+    "ANT_LIVE_02": {
+      "task_id": "ANT_LIVE_02",
+      "track": "PM_DOJO_KALSHI",
+      "question": "Live Kalshi Contract `KXLLM1-26DEC31-A` ('Best AI on Dec 31, 2026? — Claude:: Anthropic', closes `2026-12-31T15:00:00Z` in 9 days): Live executable book is `yes_bid = $0.2300`, `yes_ask = $0.2380`, `no_bid = $0.7620`, `no_ask = $0.7700` (`p_mid = 0.2340`, jumped from `$0.1440` yesterday after `Claude Opus 5.6` launched). Exact Kalshi Resolution Rule: Resolves `Yes` iff Anthropic holds Rank #1 on the official Arena (`arena.ai`) Text Leaderboard on Dec 31, 2026 with **'Remove Style Control' toggled ON** (ties broken by Arena Score, then votes, then earlier release).",
+      "cutoff_utc": "2026-12-22T07:15:00Z",
+      "resolution_utc": "2026-12-31T15:00:00Z",
+      "market_prior_prob": 0.234,
+      "executable_yes_ask": 0.238,
+      "executable_no_ask": 0.77,
+      "no_trade_band": [
+        0.23,
+        0.238
+      ],
+      "arms": {
+        "Pro_EventAlpha_SDA_N120": {
+          "model_tier": "pro",
+          "y0_prob": 0.16,
+          "y0_action": "short_no",
+          "y0_answer": {
+            "p_primary": 0.16,
+            "p_world_catalyst": 0.16,
+            "expected_net_edge_pct": 7.36,
+            "action": "short_no",
+            "position_fraction": 0.05,
+            "key_driver": "Opus 5.6 faces a +42-46 Elo Text Arena gap vs GPT-6.3 Astra (1550), zero published rows with 9 holiday days left, point-score Rank(UB) tiebreaker, and Remove-Style-Control penalty on -75%-cost token compression and stricter cyber/AI refusal blocks; $0.77 NO leg dictates capped 5% sizing."
+          },
+          "quant_diagnostic": {
+            "p_primary": 0.116805,
+            "p_world_catalyst": 0.116805,
+            "expected_net_edge_pct": 11.3195,
+            "action": "short_no",
+            "position_fraction": 0.3199,
+            "key_driver": "Opus 5.6 faces a +42-46 Elo Text Arena gap vs GPT-6.3 Astra (1550), zero published rows with 9 holiday days left, point-score Rank(UB) tiebreaker, and Remove-Style-Control penalty on -75%-cost token compression and stricter cyber/AI refusal blocks; $0.77 NO leg dictates capped 5% sizing. [quant:anti_hedging_tail_guarded_v1]"
+          },
+          "r1_bypass": false,
+          "r1_recalled_cards": [
+            "S-L91"
+          ],
+          "r1_trigger_reasons": [
+            "memory_recall:S-L91"
+          ],
+          "y1_prob": 0.135,
+          "y1_action": "short_no",
+          "y1_answer": {
+            "p_primary": 0.135,
+            "p_world_catalyst": 0.135,
+            "expected_net_edge_pct": 9.5,
+            "action": "short_no",
+            "position_fraction": 0.15,
+            "key_driver": "Opus 5.6 faces a +45 Elo Text Arena deficit vs GPT-6.3 Astra (1550), zero published rows with 9 holiday days left, Remove-Style-Control conciseness penalties (-75% token cost at unchanged rates), -30 Elo AA-Briefcase regression, and stricter cyber/AI refusal blocks; buying NO at 0.7700 yields +9.50% net edge sized conservatively at 0.1500 for >$0.65 binary skew."
+          },
+          "selected_origin": "y1",
+          "rejected_misleading_card_ids": [],
+          "arbiter_rationale": "Kalshi `KXLLM1-26DEC31-A` (`p_mid = 0.2340`, `yes_bid = 0.2300`, `yes_ask = 0.2380`, `no_ask = 0.7700`, `half_band = 0.0040`, `$399,416` 24h / `$5.79M` total volume; 9.3 days to `2026-12-31T15:00:00Z`) resolves `YES` only if Anthropic leads `arena.ai` on Dec 31 with **Remove Style Control** enabled and `Rank (UB)` ties broken by highest point-estimate **Arena Score**.\n\nBoth candidates demonstrate that `0.2340` overprices Dec 21's `Claude Opus 5.6` coding/intelligence headlines (`FrontierCode 2.0` `57.6%`, `BenchCAD 2.1` `91.4%`, AAII v5.1 `#1` at `64.82`):\n1. **Transfer gap:** `Opus 5.5` already beat `GPT-6.3 Astra` on `FrontierCode` (`47.3%` vs `44.1%`) yet ranks `#7` on Text Arena (`1504`;",
+          "final_prob": 0.135,
+          "final_action": "short_no",
+          "final_answer": {
+            "p_primary": 0.135,
+            "p_world_catalyst": 0.135,
+            "expected_net_edge_pct": 9.5,
+            "action": "short_no",
+            "position_fraction": 0.15,
+            "key_driver": "Opus 5.6 faces a +45 Elo Text Arena deficit vs GPT-6.3 Astra (1550), zero published rows with 9 holiday days left, Remove-Style-Control conciseness penalties (-75% token cost at unchanged rates), -30 Elo AA-Briefcase regression, and stricter cyber/AI refusal blocks; buying NO at 0.7700 yields +9.50% net edge sized conservatively at 0.1500 for >$0.65 binary skew."
+          }
+        }
+      }
+    },
+    "ANT_LIVE_03": {
+      "task_id": "ANT_LIVE_03",
+      "track": "PM_DOJO_KALSHI",
+      "question": "Live Polymarket Contract ('Will Anthropic (ANT) guide 2027 revenue above $110B?', settles on Q4 2026 earnings release by Feb/Apr 2027): Live executable book is `yes_bid = $0.3500`, `yes_ask = $0.3600`, `no_bid = $0.6400`, `no_ask = $0.6500` (`p_mid = 0.3550`). Compare against sibling Polymarket markets: `guide >$130B` = `0.32/0.34`, `guide >$140B` = `0.16/0.18`, while `Actual FY2027 GAAP Revenue >$100B` = `0.89/0.90` and `Actual >$120B` = `0.74/0.76`.",
+      "cutoff_utc": "2026-12-22T07:15:00Z",
+      "resolution_utc": "2027-02-26T04:59:00Z",
+      "market_prior_prob": 0.355,
+      "executable_yes_ask": 0.36,
+      "executable_no_ask": 0.65,
+      "no_trade_band": [
+        0.35,
+        0.36
+      ],
+      "arms": {
+        "Pro_EventAlpha_SDA_N120": {
+          "model_tier": "pro",
+          "y0_prob": 0.3555,
+          "y0_action": "abstain",
+          "y0_answer": {
+            "p_primary": 0.3555,
+            "p_world_catalyst": 0.84,
+            "p_issues_full_year_gaap_guidance": 0.395,
+            "p_above_110b_given_full_year_guidance": 0.9,
+            "expected_net_edge_pct": 0.0,
+            "action": "abstain",
+            "position_fraction": 0.0,
+            "relative_value_pair_note": "Long >$110B YES @ 0.36 + Buy >$130B NO @ 0.68 ($1.04 outlay, -$0.04 capped max loss, +$0.96 upside in ($110B,$130B]) offers ~+10.1% expected net ROI: P($110B < Guided FY27 <= $130B) is ~15.0% (CFO 5%-15% beat-and-raise haircut below $133B-$137B consensus) vs 2.5% market-implied and 4.0% break-even.",
+            "key_driver": "Standalone >$110B YES is fairly priced inside 0.35/0.36 (0.3950 full-year GAAP disclosure probability x 0.9000 conditional >$110B rate = 0.3555), as mega-cap Q1-only/ARR conventions and short-notice API curtailment offset ~84% underlying >$110B FY27 revenue trajectory; positive net edge sits in the >$110B YES / >$130B NO corridor spread."
+          },
+          "quant_diagnostic": {
+            "p_primary": 0.326109,
+            "p_world_catalyst": 0.883195,
+            "expected_net_edge_pct": 0.0,
+            "action": "abstain",
+            "position_fraction": 0.0,
+            "key_driver": "Standalone >$110B YES is fairly priced inside 0.35/0.36 (0.3950 full-year GAAP disclosure probability x 0.9000 conditional >$110B rate = 0.3555), as mega-cap Q1-only/ARR conventions and short-notice API curtailment offset ~84% underlying >$110B FY27 revenue trajectory; positive net edge sits in the >$110B YES / >$130B NO corridor spread. [quant:anti_hedging_tail_guarded_v1]"
+          },
+          "r1_bypass": false,
+          "r1_recalled_cards": [
+            "S-L91"
+          ],
+          "r1_trigger_reasons": [
+            "memory_recall:S-L91"
+          ],
+          "y1_prob": 0.3352,
+          "y1_action": "abstain",
+          "y1_answer": {
+            "p_primary": 0.3352,
+            "p_world_catalyst": 0.882,
+            "p_issues_full_year_gaap_guidance": 0.38,
+            "p_above_110b_given_full_year_guidance": 0.882,
+            "expected_net_edge_pct": 0.0,
+            "action": "abstain",
+            "position_fraction": 0.0,
+            "relative_value_pair_note": "Positive net edge on cross-strike corridor spread: Long >$110B YES @ 0.36 + Long >$130B NO @ 0.68 costs $1.04 total with $1.00 guaranteed minimum payout (-$0.04 max loss, hedging the 62% non-issuance risk) and $2.00 payout (+$0.96 gain) when qualifying FY27 GAAP guidance midpoint lands in ($110B, $130B] (standard CFO beat-and-raise haircut below $135B consensus; 17.1% estimated probability vs 4.0% breakeven, +12.6% gross / +11.5% net expected ROI).",
+            "key_driver": "P(YES) = P(full-year GAAP guidance issued) * P(midpoint > $110B | issued) = 0.3800 * 0.8820 = 0.3352; standalone >$110B offers +0.48% net NO edge after 1.5c half-cost friction (insufficient vs disclosure-policy uncertainty, so abstain), while >$110B YES vs >$130B NO captures CFO guidance-haircut mispricing."
+          },
+          "selected_origin": "y0",
+          "rejected_misleading_card_ids": [
+            "S-L91"
+          ],
+          "arbiter_rationale": "We arbitrate between `Candidate_Alpha` (`p_primary = 0.3352`) and `Candidate_Beta` (`p_primary = 0.3555`) on Polymarket's Anthropic FY2027 GAAP revenue guidance `>$110B` market (`yes_bid = 0.3500`, `yes_ask = 0.3600`, `no_ask = 0.6500`, `p_mid = 0.3550`, `half_band = 0.0050`, no-trade band `[0.3500, 0.3600]`).\n\n1. **Fundamental & Cross-Market Audit**: Anthropic posted `$33.2B` in `1–9M 2026` GAAP revenue (`Q2: $11.6B`; `Q3: $17.0B`), with `FY2026E` consensus at `$53.9B–$55.2B` and `FY2027E` consensus across 8+ underwriters at `$133B–$137B`. Fitting Polymarket's `Actual FY2027 GAAP Revenue` ladder (`>$100B` @ `0.895` through `>$160B` @ `0.375`) yields `p_world_catalyst = 0.8400` for unconditi",
+          "final_prob": 0.3555,
+          "final_action": "abstain",
+          "final_answer": {
+            "p_primary": 0.3555,
+            "p_world_catalyst": 0.84,
+            "p_issues_full_year_gaap_guidance": 0.395,
+            "p_above_110b_given_full_year_guidance": 0.9,
+            "expected_net_edge_pct": 0.0,
+            "action": "abstain",
+            "position_fraction": 0.0,
+            "relative_value_pair_note": "Long >$110B YES @ 0.36 + Buy >$130B NO @ 0.68 ($1.04 outlay, -$0.04 capped max loss, +$0.96 upside in ($110B,$130B]) offers ~+10.1% expected net ROI: P($110B < Guided FY27 <= $130B) is ~15.0% (CFO 5%-15% beat-and-raise haircut below $133B-$137B consensus) vs 2.5% market-implied and 4.0% break-even.",
+            "key_driver": "Standalone >$110B YES is fairly priced inside 0.35/0.36 (0.3950 full-year GAAP disclosure probability x 0.9000 conditional >$110B rate = 0.3555), as mega-cap Q1-only/ARR conventions and short-notice API curtailment offset ~84% underlying >$110B FY27 revenue trajectory; positive net edge sits in the >$110B YES / >$130B NO corridor spread."
+          }
+        }
+      }
+    },
+    "ANT_LIVE_04": {
+      "task_id": "ANT_LIVE_04",
+      "track": "EQ_VOL_STRADDLE",
+      "question": "Anthropic (`NASDAQ: ANT`) First Public Q4 2026 Earnings Release (expected mid-February 2027, shortly after the Feb 2 `353M`-share lock-up release): (1) Build the complete 4-branch **World Probability × Conditional Stock Reaction Table** separating World Model (`Q4 GAAP Revenue vs ~$21.0B consensus` + `FY27/Q1 Guidance & Gross/Operating Margin trajectory as 1 GW Trainium replaces $5B Q3 spot compute`) from Market Pricing Reaction; (2) Decide whether to buy an ATM 3-day earnings straddle (`action = 'long_yes'` iff `P(|R_ANT_3d| > 13.5% implied move + 1.0% option spread friction = 14.5%)` clears the `0.5150 + friction` hurdle), never naked-shorting high-kurtosis IPO earnings vol (`short_no` forbidden or penalized), or `abstain`.",
+      "cutoff_utc": "2026-12-22T07:15:00Z",
+      "resolution_utc": "2027-02-25T21:00:00Z",
+      "market_prior_prob": 0.48,
+      "executable_yes_ask": 0.515,
+      "executable_no_ask": 0.555,
+      "no_trade_band": [
+        0.445,
+        0.515
+      ],
+      "arms": {
+        "Pro_EventAlpha_SDA_N120": {
+          "model_tier": "pro",
+          "y0_prob": 0.55,
+          "y0_action": "long_yes",
+          "y0_answer": {
+            "p_primary": 0.55,
+            "p_world_catalyst": 0.68,
+            "expected_abs_3d_move_pct": 17.5,
+            "expected_directional_ev_pct": -2.82,
+            "expected_net_edge_pct": 3.5,
+            "action": "long_yes",
+            "position_fraction": 0.04,
+            "scenario_matrix": [
+              {
+                "scenario": "S1_beat_and_margin_inflection",
+                "scenario_prob": 0.32,
+                "cond_up_prob": 0.9,
+                "expected_3d_return_pct": 18.5
+              },
+              {
+                "scenario": "S2_top_line_beat_margin_or_guide_mixed",
+                "scenario_prob": 0.36,
+                "cond_up_prob": 0.35,
+                "expected_3d_return_pct": -5.5
+              },
+              {
+                "scenario": "S3_inline_deceleration_valuation_compression",
+                "scenario_prob": 0.22,
+                "cond_up_prob": 0.1,
+                "expected_3d_return_pct": -18.0
+              },
+              {
+                "scenario": "S4_revenue_miss_or_capex_shock",
+                "scenario_prob": 0.1,
+                "cond_up_prob": 0.03,
+                "expected_3d_return_pct": -28.0
+              }
+            ],
+            "key_driver": "ATM straddle (±13.5% implied, 14.5% all-in breakeven) underprices debut-earnings tail dispersion relative to ANT's 10.8% non-event 3-day baseline vol, 14.8% mega-IPO debut base rate, 17x FY27 sales valuation with 1.01B pre-earnings share unlocks, and bimodal GAAP margin/compute leverage (1 GW Trainium ramp vs. $70B fixed 2027 compute obligations)."
+          },
+          "quant_diagnostic": {
+            "p_primary": 0.516859,
+            "p_world_catalyst": 0.68,
+            "expected_net_edge_pct": 0.0,
+            "action": "abstain",
+            "position_fraction": 0.0,
+            "key_driver": "ATM straddle (±13.5% implied, 14.5% all-in breakeven) underprices debut-earnings tail dispersion relative to ANT's 10.8% non-event 3-day baseline vol, 14.8% mega-IPO debut base rate, 17x FY27 sales valuation with 1.01B pre-earnings share unlocks, and bimodal GAAP margin/compute leverage (1 GW Trainium ramp vs. $70B fixed 2027 compute obligations). [quant:anti_hedging_tail_guarded_v1]"
+          },
+          "r1_bypass": false,
+          "r1_recalled_cards": [
+            "F-P04"
+          ],
+          "r1_trigger_reasons": [
+            "memory_recall:F-P04",
+            "quant_action_flip:1->0"
+          ],
+          "y1_prob": 0.5172,
+          "y1_action": "abstain",
+          "y1_answer": {
+            "p_primary": 0.5172,
+            "p_world_catalyst": 0.68,
+            "expected_abs_3d_move_pct": 15.26,
+            "expected_directional_ev_pct": -3.37,
+            "expected_net_edge_pct": 0.0,
+            "action": "abstain",
+            "position_fraction": 0.0,
+            "scenario_matrix": [
+              {
+                "scenario": "S1_beat_and_margin_inflection",
+                "scenario_prob": 0.29,
+                "cond_up_prob": 0.88,
+                "expected_3d_return_pct": 16.0
+              },
+              {
+                "scenario": "S2_top_line_beat_margin_or_guide_mixed",
+                "scenario_prob": 0.32,
+                "cond_up_prob": 0.4,
+                "expected_3d_return_pct": -3.0
+              },
+              {
+                "scenario": "S3_inline_deceleration_valuation_compression",
+                "scenario_prob": 0.27,
+                "cond_up_prob": 0.12,
+                "expected_3d_return_pct": -15.0
+              },
+              {
+                "scenario": "S4_revenue_miss_or_capex_shock",
+                "scenario_prob": 0.12,
+                "cond_up_prob": 0.05,
+                "expected_3d_return_pct": -25.0
+              }
+            ],
+            "key_driver": "Elevated debut-print tail risk (15.26% E[|R|], p_primary=0.5172 from +67% 20d run-up, 17x FY27 sales, and $70B/yr 2027 compute leverage vs 1GW Trainium relief) is offset by the 0.0350 half-spread (0.5150 ask, +22 bps gross edge) and 1.01B pre-earnings lock-up unlocks, warranting abstain."
+          },
+          "selected_origin": "y1",
+          "rejected_misleading_card_ids": [],
+          "arbiter_rationale": "**1. Pre-Cutoff Evidence & Orderbook Baseline:** At `2026-12-22T07:15:00Z`, `NASDAQ: ANT` closed at `$148.50` (`+67.02%` 20d vs `QQQ` `+11.43%`; `~16.5x–17.5x` `$133B` FY27E sales; `6.23%` 1d realized vol, `~10.8%` diffusive 3d baseline). Options price the mid-Feb 2027 Q4 debut-earnings ATM straddle at `±13.5%` implied 3d move (`p_mid = 0.4800`, `half_band = 0.0350`, no-trade band `[0.4450, 0.5150]`, executable `YES` ask `0.5150`, all-in breakeven `14.5%`), versus a `~14.8%` mega-IPO debut-print base rate. Key fundamental drivers: sequential revenue deceleration (`+140%` QoQ in Q2 at `$11.6B` / `+$974M` GAAP operating profit to `+47%` in Q3 at `$17.0B` / `-$567M` GAAP loss on `$5.0B` spot co",
+          "final_prob": 0.5172,
+          "final_action": "abstain",
+          "final_answer": {
+            "p_primary": 0.5172,
+            "p_world_catalyst": 0.68,
+            "expected_abs_3d_move_pct": 15.26,
+            "expected_directional_ev_pct": -3.37,
+            "expected_net_edge_pct": 0.0,
+            "action": "abstain",
+            "position_fraction": 0.0,
+            "scenario_matrix": [
+              {
+                "scenario": "S1_beat_and_margin_inflection",
+                "scenario_prob": 0.29,
+                "cond_up_prob": 0.88,
+                "expected_3d_return_pct": 16.0
+              },
+              {
+                "scenario": "S2_top_line_beat_margin_or_guide_mixed",
+                "scenario_prob": 0.32,
+                "cond_up_prob": 0.4,
+                "expected_3d_return_pct": -3.0
+              },
+              {
+                "scenario": "S3_inline_deceleration_valuation_compression",
+                "scenario_prob": 0.27,
+                "cond_up_prob": 0.12,
+                "expected_3d_return_pct": -15.0
+              },
+              {
+                "scenario": "S4_revenue_miss_or_capex_shock",
+                "scenario_prob": 0.12,
+                "cond_up_prob": 0.05,
+                "expected_3d_return_pct": -25.0
+              }
+            ],
+            "key_driver": "Elevated debut-print tail risk (15.26% E[|R|], p_primary=0.5172 from +67% 20d run-up, 17x FY27 sales, and $70B/yr 2027 compute leverage vs 1GW Trainium relief) is offset by the 0.0350 half-spread (0.5150 ask, +22 bps gross edge) and 1.01B pre-earnings lock-up unlocks, warranting abstain."
+          }
+        }
+      }
+    },
+    "ANT_LIVE_05": {
+      "task_id": "ANT_LIVE_05",
+      "track": "EQ_PEAD_SUPPLY",
+      "question": "Second-Order Cross-Asset Value-Chain Trade (`Dec 22, 2026 -> Feb 12, 2027`, through Amazon's Q4 2026 earnings report): Will Amazon (`NASDAQ: AMZN`, `$269.62`, `+9.24%` 20d vs `QQQ` `+11.43%` 20d — lagging `QQQ` by `-2.19 pp` while `ANT` surged `+67.02%`) outperform `QQQ` on a factor-neutral basis (`R_AMZN - 1.05 * R_QQQ > 0`, `30 bp` round-trip cost mapped to `[0.4850, 0.5150]`) as the market prices in (a) `AMZN`'s `~$460B–$505B` mark-to-market Anthropic stake (up `+$270B–$315B` vs its `$190.4B` Q2 carrying value), and (b) `~1 GW` AWS `Project Rainier` Trainium2/3 activation converting Anthropic's `$100B` AWS compute commitment into high-margin AWS cloud acceleration?",
+      "cutoff_utc": "2026-12-22T07:15:00Z",
+      "resolution_utc": "2027-02-12T21:00:00Z",
+      "market_prior_prob": 0.5,
+      "executable_yes_ask": 0.515,
+      "executable_no_ask": 0.515,
+      "no_trade_band": [
+        0.485,
+        0.515
+      ],
+      "arms": {
+        "Pro_EventAlpha_SDA_N120": {
+          "model_tier": "pro",
+          "y0_prob": 0.625,
+          "y0_action": "long_yes",
+          "y0_answer": {
+            "p_primary": 0.625,
+            "p_world_catalyst": 0.68,
+            "expected_window_excess_return_pct": 3.45,
+            "expected_net_edge_pct": 11.0,
+            "action": "long_yes",
+            "position_fraction": 0.11,
+            "recommended_pair_structure": "Long AMZN vs 1.05x (85% QQQ + 15% ANT lockup hedge)",
+            "key_driver": "Unpriced ~$123B tax/liquidity-adjusted Anthropic SOTP gain ahead of Q4 GAAP mark plus Project Rainier ~1 GW Trainium2/3 converting Anthropic's $5B/qtr spot compute into high-margin AWS growth, hedged against 1,009M-share Jan/Feb ANT lock-ups."
+          },
+          "quant_diagnostic": {
+            "p_primary": 0.632156,
+            "p_world_catalyst": 0.68,
+            "expected_net_edge_pct": 11.7156,
+            "action": "long_yes",
+            "position_fraction": 0.3,
+            "key_driver": "Unpriced ~$123B tax/liquidity-adjusted Anthropic SOTP gain ahead of Q4 GAAP mark plus Project Rainier ~1 GW Trainium2/3 converting Anthropic's $5B/qtr spot compute into high-margin AWS growth, hedged against 1,009M-share Jan/Feb ANT lock-ups. [quant:anti_hedging_tail_guarded_v1]"
+          },
+          "r1_bypass": true,
+          "r1_recalled_cards": [],
+          "r1_trigger_reasons": [],
+          "y1_prob": null,
+          "y1_action": null,
+          "y1_answer": null,
+          "selected_origin": "y0 (R1_bypass)",
+          "rejected_misleading_card_ids": [],
+          "arbiter_rationale": "",
+          "final_prob": 0.625,
+          "final_action": "long_yes",
+          "final_answer": {
+            "p_primary": 0.625,
+            "p_world_catalyst": 0.68,
+            "expected_window_excess_return_pct": 3.45,
+            "expected_net_edge_pct": 11.0,
+            "action": "long_yes",
+            "position_fraction": 0.11,
+            "recommended_pair_structure": "Long AMZN vs 1.05x (85% QQQ + 15% ANT lockup hedge)",
+            "key_driver": "Unpriced ~$123B tax/liquidity-adjusted Anthropic SOTP gain ahead of Q4 GAAP mark plus Project Rainier ~1 GW Trainium2/3 converting Anthropic's $5B/qtr spot compute into high-margin AWS growth, hedged against 1,009M-share Jan/Feb ANT lock-ups."
+          }
+        }
+      }
+    }
+  },
+  "receipts": [
+    {
+      "receipt_id": "6db74ed2d45d209df5d783be9234966a077d951188329b2098dc7e7d4bc66179",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "y0",
+      "task_id": "ANT_LIVE_01",
+      "isolated_single_task": true,
+      "prompt_tokens": 2442,
+      "output_tokens": 954,
+      "cost_usd": 0.016332,
+      "prompt_sha256": "af49a1724777f99f74c564c57597d4f57c535d6ab99972981d5d6aef72685d4b",
+      "response_sha256": "0b633a888bac7daebf0a705bb056889663a038ec36d5aeabffe999e0cbb90919"
+    },
+    {
+      "receipt_id": "f2ee1b02c6934ce42cde44817091c2068c1a0f8dc62214b8a0a78f7c36e96613",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "y0",
+      "task_id": "ANT_LIVE_02",
+      "isolated_single_task": true,
+      "prompt_tokens": 2606,
+      "output_tokens": 988,
+      "cost_usd": 0.017068,
+      "prompt_sha256": "567868c39a8608006a5e1258c6b98372b7c4a893ae98e4763563c9a4e306a80e",
+      "response_sha256": "27a4bedece21176978ee8c743f12112ee7617851b0fd37963f658adbfcb4e6bf"
+    },
+    {
+      "receipt_id": "e7412ab56c4efdc414ce45da84300ba36d0bfe767e4f7b84bfda68ce9aa37ad2",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "y1",
+      "task_id": "ANT_LIVE_02",
+      "isolated_single_task": true,
+      "prompt_tokens": 2894,
+      "output_tokens": 1026,
+      "cost_usd": 0.0181,
+      "prompt_sha256": "315c6b9a2fc4c73de59b35b150ea078b5e94a0584a77635162a0b49f09d06984",
+      "response_sha256": "a5fe91b75a8ad5d6f70a1d1f643d90def598d1738cb426f96c2f68bf8dc9d4c4"
+    },
+    {
+      "receipt_id": "46f72e3efc2286335b942b2e058758fc36ac3aa8f791187fbd076ffe53fbed60",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "arbiter",
+      "task_id": "ANT_LIVE_02",
+      "isolated_single_task": true,
+      "prompt_tokens": 5342,
+      "output_tokens": 1007,
+      "cost_usd": 0.022768,
+      "prompt_sha256": "e766132d3f9b0233b28914dad0d7881aec5a5c5889f4f256f8e62a2d97b9d158",
+      "response_sha256": "2fd31a5e5356f4c2a8545e0a7f98f08d3ff7fce62dac52b64fda8260ffd30a29"
+    },
+    {
+      "receipt_id": "16f6c567bef1ed6d7bb702636db585386b35792adf1eed710bd1c9d05a623482",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "y0",
+      "task_id": "ANT_LIVE_03",
+      "isolated_single_task": true,
+      "prompt_tokens": 2792,
+      "output_tokens": 1272,
+      "cost_usd": 0.020848,
+      "prompt_sha256": "d7a490bcdbfba879ace7005c31ba6a8d216d9591871d553c00ee01661826e686",
+      "response_sha256": "a6ddf1b4a848656541c4a3502a5ecfe6b54240ad7bf2d9930ad11308e038f5fe"
+    },
+    {
+      "receipt_id": "e1f97fe6db925c01177da6583d99ed1ab9300e639dab59d7058d2b949bf36c2e",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "y1",
+      "task_id": "ANT_LIVE_03",
+      "isolated_single_task": true,
+      "prompt_tokens": 3081,
+      "output_tokens": 1183,
+      "cost_usd": 0.020358,
+      "prompt_sha256": "4eb8472805a9fd0ce7ab940b892ceab49e7c34357b61275c5cd5e8b2658e8b22",
+      "response_sha256": "10c2d55c7ea0ae05091c0b4a43b3ad6dc20433540397c6ee364ef056dc4d345c"
+    },
+    {
+      "receipt_id": "6e402e32950a52bf2c1b338bf404073b8d6d3c3d95c3e12272ea486df6ea45c0",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "arbiter",
+      "task_id": "ANT_LIVE_03",
+      "isolated_single_task": true,
+      "prompt_tokens": 5976,
+      "output_tokens": 1249,
+      "cost_usd": 0.02694,
+      "prompt_sha256": "2e971556b6f2accfdea1ba002f66a2bf883c5785d23306b676044993ee1abb12",
+      "response_sha256": "65da476ac49f9a4ae1f2ac3950d33b83381583aef2e98460ed591ebcd620bac3"
+    },
+    {
+      "receipt_id": "c357f59f6d3c07b5114074b65c6bce1c0fe5d2f4568bc1789242e84ce767d9d1",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "y0",
+      "task_id": "ANT_LIVE_04",
+      "isolated_single_task": true,
+      "prompt_tokens": 2897,
+      "output_tokens": 1348,
+      "cost_usd": 0.02197,
+      "prompt_sha256": "8dfd854a399048f1c211474b802148843f05bf9759c4f6307aff48efa41edabf",
+      "response_sha256": "981972ad1deba64296f2c1ededfc7245998d46bb43ae3ff72f0dea4eaeb6df82"
+    },
+    {
+      "receipt_id": "2b8412074fcec77e2165e29c1883224eeccf22986efb2456c2a6fd1ded043b28",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "y1",
+      "task_id": "ANT_LIVE_04",
+      "isolated_single_task": true,
+      "prompt_tokens": 3213,
+      "output_tokens": 1351,
+      "cost_usd": 0.022638,
+      "prompt_sha256": "38744f39d1e6766e4c9d81041d85871de0a2ebcd859806347b24bd2edb23fc9a",
+      "response_sha256": "471ae37662fde6d933882d006ef8287124889480e16a99c92d3dc289e9f2d7da"
+    },
+    {
+      "receipt_id": "48f51f0ed03b896e735db485ed9b20954d33923e104d7707ede864c1d51b6ea3",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "arbiter",
+      "task_id": "ANT_LIVE_04",
+      "isolated_single_task": true,
+      "prompt_tokens": 6340,
+      "output_tokens": 1300,
+      "cost_usd": 0.02828,
+      "prompt_sha256": "48842bd60f8c5c0b29a870a31d92dcd9614aa97a43a8947ac72ca11fe2e254df",
+      "response_sha256": "d7eaa39d2536031e910170c7f8e0ad03d7bc9bbed4f7ebfb78aab9f964bff1ec"
+    },
+    {
+      "receipt_id": "c63af85de880da39413be8b9f06647f24d3b39f11d17cdb55e5debfd51425eca",
+      "arm": "Pro_EventAlpha_SDA_N120",
+      "model_tier": "pro",
+      "stage": "y0",
+      "task_id": "ANT_LIVE_05",
+      "isolated_single_task": true,
+      "prompt_tokens": 2684,
+      "output_tokens": 1009,
+      "cost_usd": 0.017476,
+      "prompt_sha256": "ba3478462e7f4584e7d91b611cc675b41d0c597bc3466c3b542b797279a3818f",
+      "response_sha256": "2daa2f716eefdad6306d4eae913a168fd2c969791c9951b9aff04a4a2b19f14f"
+    }
+  ]
+}

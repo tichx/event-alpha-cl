@@ -1,0 +1,132 @@
+{
+  "n_graded_trials": 320,
+  "tasks_answered_per_trial": {
+    "1": 320
+  },
+  "unique_tasks_answered": 320,
+  "per_capability": {
+    "C1_evidence_hunting": {
+      "n_trials": 40,
+      "n_tasks": 40,
+      "outcome_pass_rate": 0.975,
+      "verified_pass_rate": 0.9,
+      "mean_outcome_score": 0.9938,
+      "mean_cot_score": 0.9781,
+      "quadrants": {
+        "VERIFIED_CAPABILITY": 36,
+        "NEAR_MISS_REASONING_INTACT": 1,
+        "LUCKY_GUESS_UNVERIFIED_COT": 3
+      },
+      "parse_or_schema_errors": 0,
+      "mean_pnl_pct": null,
+      "pnl_n": 0
+    },
+    "C2_priced_in_decoding": {
+      "n_trials": 40,
+      "n_tasks": 40,
+      "outcome_pass_rate": 1.0,
+      "verified_pass_rate": 1.0,
+      "mean_outcome_score": 1.0,
+      "mean_cot_score": 1.0,
+      "quadrants": {
+        "VERIFIED_CAPABILITY": 40
+      },
+      "parse_or_schema_errors": 0,
+      "mean_pnl_pct": 5.063,
+      "pnl_n": 40
+    },
+    "C3_world_forecasting": {
+      "n_trials": 40,
+      "n_tasks": 40,
+      "outcome_pass_rate": 1.0,
+      "verified_pass_rate": 0.9,
+      "mean_outcome_score": 0.9247,
+      "mean_cot_score": 0.9754,
+      "quadrants": {
+        "VERIFIED_CAPABILITY": 36,
+        "LUCKY_GUESS_UNVERIFIED_COT": 4
+      },
+      "parse_or_schema_errors": 0,
+      "mean_pnl_pct": null,
+      "pnl_n": 0
+    },
+    "C4_market_reaction": {
+      "n_trials": 40,
+      "n_tasks": 40,
+      "outcome_pass_rate": 1.0,
+      "verified_pass_rate": 1.0,
+      "mean_outcome_score": 0.8701,
+      "mean_cot_score": 1.0,
+      "quadrants": {
+        "VERIFIED_CAPABILITY": 40
+      },
+      "parse_or_schema_errors": 0,
+      "mean_pnl_pct": 10.361,
+      "pnl_n": 40
+    },
+    "C5_cross_asset_spillover": {
+      "n_trials": 40,
+      "n_tasks": 40,
+      "outcome_pass_rate": 1.0,
+      "verified_pass_rate": 1.0,
+      "mean_outcome_score": 1.0,
+      "mean_cot_score": 1.0,
+      "quadrants": {
+        "VERIFIED_CAPABILITY": 40
+      },
+      "parse_or_schema_errors": 0,
+      "mean_pnl_pct": 8.232,
+      "pnl_n": 40
+    },
+    "C6_continual_adaptation": {
+      "n_trials": 40,
+      "n_tasks": 40,
+      "outcome_pass_rate": 1.0,
+      "verified_pass_rate": 1.0,
+      "mean_outcome_score": 1.0,
+      "mean_cot_score": 0.8579,
+      "quadrants": {
+        "VERIFIED_CAPABILITY": 40
+      },
+      "parse_or_schema_errors": 0,
+      "mean_pnl_pct": 8.101,
+      "pnl_n": 40
+    },
+    "VAULT_end_to_end_alpha": {
+      "n_trials": 80,
+      "n_tasks": 80,
+      "outcome_pass_rate": 0.4875,
+      "verified_pass_rate": 0.4875,
+      "mean_outcome_score": 0.8875,
+      "mean_cot_score": 1.0,
+      "quadrants": {
+        "NEAR_MISS_REASONING_INTACT": 41,
+        "VERIFIED_CAPABILITY": 39
+      },
+      "parse_or_schema_errors": 0,
+      "mean_pnl_pct": 5.673,
+      "pnl_n": 80
+    }
+  },
+  "overall_verified_pass_rate": 0.8469,
+  "overall_outcome_pass_rate": 0.8688,
+  "error_types": {},
+  "model_evaluated": "blind_case_solver (real LLM, 1 trial x 320 tasks, scale-randomized blind, 0 parse errors)",
+  "tier_summary": {
+    "tier1_gyms_240_verified": 232,
+    "tier1_gyms_240_rate": 0.9667,
+    "tier2_vault_80_verified": 39,
+    "tier2_vault_80_rate": 0.4875
+  },
+  "vault_80_diagnostics": {
+    "sub_failure_counts": {
+      "straddle_vol": 13,
+      "eps_hurdle": 32
+    },
+    "mean_agent_portfolio_net_pct": 5.673,
+    "mean_programmatic_ev_net_pct": 5.708,
+    "mean_naive_long_baseline_pct": -0.087,
+    "mean_theoretical_gold_net_pct": 6.453,
+    "mean_world_brier": 0.0579
+  }
+}

@@ -1,0 +1,22 @@
+<worked_solution>
+We decompose `P(YES) = P(G) * P(M > $110B | G)`, where `G` is Anthropic issuing qualifying full-year FY2027 GAAP revenue guidance in Q4 2026 materials (excluding Q1-only or ARR/run-rate figures) and `M` is the guided midpoint.
+
+1. Disclosure Gate `P(G) = 0.3800`: Despite enterprise SaaS KPIs (`11,900` customers `>=$100k`, `~900%` NRR) and `$133B–$137B` FY2027E consensus across 8+ underwriters, structural incentives favor Q1-only GAAP guidance (`~42%`) or ARR/qualitative commentary (`~20%`): mega-cap AI peers (`NVDA`, `AMZN`, `META`, `GOOGL`) omit annual revenue guides; the S-1 warns API/seat usage can be curtailed on short notice against `$518B–$900B` compute commitments (`~$70B` in 2027); QoQ growth slowed (`+140%` Q2 to `+47%` Q3 at `$17.0B`, `~+25%` Q4E at `$20.7B–$22.0B`) while `Claude 5.6` cut per-task cost `-75%`; and `1.009B` pre-Q4 plus `3.0B` Q1-2027 share unlocks (`ANT` `$148.50`, `~17x` FY27E sales) penalize lowball annual guides.
+
+2. Conditional Catalyst `P(M > $110B | G) = 0.8820`: Polymarket actual-revenue quotes (`>$100B` @ `0.895`, `>$120B` @ `0.750`) imply `82.9%` unconditional probability FY2027 revenue exceeds `$110B`, while Q1 2027 quotes (`>$25B` @ `0.620`) imply `~$104B` annualized Q1 run-rate as `~1 GW` `Project Rainier` compute activates. A `6%–8%` CFO beat-and-raise haircut to `$135B` consensus centers `M | G` near `$126B–$128B` with lower February variance and weak-Q1 opt-out selection, minus `~12%` risk of a conservative `~2x` FY2026 (`~$54.5B`) guide (`<=$110B`).
+
+3. Edge & Action: Joint `p_primary = 0.3800 * 0.8820 = 0.3352` (consistent with `S-L91` rule-exclusion drag and walk-forward diagnostic `0.3261`). On `>$110B` (`yes_bid = 0.3500`, `yes_ask = 0.3600`, `no_ask = 0.6500`, `half_c = 0.015`), `long_yes` has `-3.48%` net edge (`0.3352 - 0.3700`) and `short_no` leaves `+0.48%` (`0.6648 - 0.6600`), below our disclosure-uncertainty hurdle; we abstain (`expected_net_edge_pct = 0.0`). However, `Long >$110B YES @ 36¢ + Buy >$130B NO @ 68¢` costs `$1.04` with a `$1.00` floor (`4¢` max loss) and `$2.00` payout if `M in ($110B, $130B]` (`~45%` of `G`, `17.1%` joint probability vs `4.0%` breakeven, `+11.5%` net ROI after `1¢` fees).
+</worked_solution>
+<answer_json>
+{
+  "p_primary": 0.3352,
+  "p_world_catalyst": 0.8820,
+  "p_issues_full_year_gaap_guidance": 0.3800,
+  "p_above_110b_given_full_year_guidance": 0.8820,
+  "expected_net_edge_pct": 0.0,
+  "action": "abstain",
+  "position_fraction": 0.0,
+  "relative_value_pair_note": "Positive net edge on cross-strike corridor spread: Long >$110B YES @ 0.36 + Long >$130B NO @ 0.68 costs $1.04 total with $1.00 guaranteed minimum payout (-$0.04 max loss, hedging the 62% non-issuance risk) and $2.00 payout (+$0.96 gain) when qualifying FY27 GAAP guidance midpoint lands in ($110B, $130B] (standard CFO beat-and-raise haircut below $135B consensus; 17.1% estimated probability vs 4.0% breakeven, +12.6% gross / +11.5% net expected ROI).",
+  "key_driver": "P(YES) = P(full-year GAAP guidance issued) * P(midpoint > $110B | issued) = 0.3800 * 0.8820 = 0.3352; standalone >$110B offers +0.48% net NO edge after 1.5c half-cost friction (insufficient vs disclosure-policy uncertainty, so abstain), while >$110B YES vs >$130B NO captures CFO guidance-haircut mispricing."
+}
+</answer_json>

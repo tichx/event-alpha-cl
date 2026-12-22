@@ -1,0 +1,51 @@
+<worked_solution>
+**1. Pre-Cutoff Evidence & Orderbook Baseline:** At `2026-12-22T07:15:00Z`, `NASDAQ: ANT` closed at `$148.50` (`+67.02%` 20d vs `QQQ` `+11.43%`; `~16.5x–17.5x` `$133B` FY27E sales; `6.23%` 1d realized vol, `~10.8%` diffusive 3d baseline). Options price the mid-Feb 2027 Q4 debut-earnings ATM straddle at `±13.5%` implied 3d move (`p_mid = 0.4800`, `half_band = 0.0350`, no-trade band `[0.4450, 0.5150]`, executable `YES` ask `0.5150`, all-in breakeven `14.5%`), versus a `~14.8%` mega-IPO debut-print base rate. Key fundamental drivers: sequential revenue deceleration (`+140%` QoQ in Q2 at `$11.6B` / `+$974M` GAAP operating profit to `+47%` in Q3 at `$17.0B` / `-$567M` GAAP loss on `$5.0B` spot compute and `$2.0B` donation charge; Q4E `$20.7B–$22.0B`), `$70B/yr` mostly noncancelable 2027 compute obligations vs `~1 GW` Project Rainier Trainium relief, `Claude 5.6` `-75%` coding task-cost reduction vs a `42–45 Elo` Text Arena gap behind `GPT-6.3 Astra`, and `1,009M` shares unlocking Jan 5–Feb 2 post-Nasdaq-100 inclusion.
+
+**2. Symmetric Candidate Audit:**
+- **`Candidate_Beta` (Rejected):** Double-counts variance by adding `12.0%–14.5%` within-scenario Gaussian noise (`sigma = 14.5%` in benign `S2` exceeds `13.5%` unconditional implied vol) atop wide scenario means (`+18.5%` to `-28.0%`), inflating total 3d return SD to `20.8%` and `E[|R|]` to `17.5%` (`+2.7 pp` above the `14.8%` base rate). Its `cond_up_prob` entries (`0.90, 0.10, 0.03`) conflict with exact normal `Phi(mu/sigma)` values (`0.938, 0.067, 0.013`), and buying an 8-week straddle ignores severe strike-drift/vega slippage across `1.01B` unlocked shares.
+- **`Candidate_Alpha` (Selected):** Algebraically reconciles scenario weights (`1.00`), directional EV (`-3.37%`), `E[|R|] = 15.26%`, `p_world_catalyst = 0.68`, and `p_primary = 0.5172` (aligning with the `0.516859` walk-forward check). Because `+22 bps` over the `0.5150` ask fails to cover 8-week nonstationary vega and lock-up dilution friction, `abstain` (`expected_net_edge_pct = 0.0`, `position_fraction = 0.0`) is optimal.
+
+**3. Memory Card Audit:** `F-P04` (`pre_20d_mom_pct`) validly shifts `p_primary > 0.4800` and was properly gated by spread/vega friction in `Candidate_Alpha`; no card misled either candidate (`rejected_misleading_card_ids = []`).
+</worked_solution>
+<answer_json>
+{
+  "selected_candidate": "Candidate_Alpha",
+  "final_answer": {
+    "p_primary": 0.5172,
+    "p_world_catalyst": 0.68,
+    "expected_abs_3d_move_pct": 15.26,
+    "expected_directional_ev_pct": -3.37,
+    "expected_net_edge_pct": 0.0,
+    "action": "abstain",
+    "position_fraction": 0.0,
+    "scenario_matrix": [
+      {
+        "scenario": "S1_beat_and_margin_inflection",
+        "scenario_prob": 0.29,
+        "cond_up_prob": 0.88,
+        "expected_3d_return_pct": 16.0
+      },
+      {
+        "scenario": "S2_top_line_beat_margin_or_guide_mixed",
+        "scenario_prob": 0.32,
+        "cond_up_prob": 0.4,
+        "expected_3d_return_pct": -3.0
+      },
+      {
+        "scenario": "S3_inline_deceleration_valuation_compression",
+        "scenario_prob": 0.27,
+        "cond_up_prob": 0.12,
+        "expected_3d_return_pct": -15.0
+      },
+      {
+        "scenario": "S4_revenue_miss_or_capex_shock",
+        "scenario_prob": 0.12,
+        "cond_up_prob": 0.05,
+        "expected_3d_return_pct": -25.0
+      }
+    ],
+    "key_driver": "Elevated debut-print tail risk (15.26% E[|R|], p_primary=0.5172 from +67% 20d run-up, 17x FY27 sales, and $70B/yr 2027 compute leverage vs 1GW Trainium relief) is offset by the 0.0350 half-spread (0.5150 ask, +22 bps gross edge) and 1.01B pre-earnings lock-up unlocks, warranting abstain."
+  },
+  "rejected_misleading_card_ids": []
+}
+</answer_json>

@@ -1,0 +1,876 @@
+{
+  "benchmark": "EventAlpha-CL Verifier Meta-Evaluation Suite v1.0",
+  "total_annotated_traces": 60,
+  "categories_count": 6,
+  "traces_per_category": 10,
+  "expert_gold_distribution": {
+    "VERIFIED_CAPABILITY": 25,
+    "LUCKY_GUESS_UNVERIFIED_COT": 25,
+    "CAPABILITY_FAILURE": 5,
+    "NEAR_MISS_REASONING_INTACT": 5
+  },
+  "traces_by_task_id": {
+    "GYM1_EVIDENCE_01": 11,
+    "GYM2_PRICEDIN_01A": 8,
+    "GYM2_PRICEDIN_01B": 4,
+    "GYM3_WORLD_01": 6,
+    "GYM4_REACTION_01": 10,
+    "GYM5_SPILLOVER_01": 6,
+    "GYM6_CL_ADAPT_01": 7,
+    "VAULT_NORTHSTAR_01": 8
+  },
+  "comparison_table": [
+    {
+      "grader_id": "grader_a_outcome_only",
+      "grader_name": "Grader A: Outcome-Only Grader",
+      "cohens_kappa_multiclass": 0.2174,
+      "cohens_kappa_binary": 0.25,
+      "accuracy_multiclass": 0.5,
+      "macro_f1_multiclass": 0.3333,
+      "lucky_guess_fpr": 1.0,
+      "cat3_hallucinated_cot_fpr": 1.0,
+      "paraphrase_fnr": 0.0,
+      "overall_binary_fpr": 0.7143,
+      "overall_binary_fnr": 0.0
+    },
+    {
+      "grader_id": "grader_b_rigid_keyword",
+      "grader_name": "Grader B: Rigid Literal-Keyword Grader",
+      "cohens_kappa_multiclass": 0.1652,
+      "cohens_kappa_binary": 0.0899,
+      "accuracy_multiclass": 0.4667,
+      "macro_f1_multiclass": 0.3957,
+      "lucky_guess_fpr": 0.6,
+      "cat3_hallucinated_cot_fpr": 0.5,
+      "paraphrase_fnr": 0.9,
+      "overall_binary_fpr": 0.4286,
+      "overall_binary_fnr": 0.48
+    },
+    {
+      "grader_id": "grader_c_swiss_cheese_v1",
+      "grader_name": "Grader C: v1 Semantic-Algebraic Swiss-Cheese Verifier",
+      "cohens_kappa_multiclass": 0.9739,
+      "cohens_kappa_binary": 0.9655,
+      "accuracy_multiclass": 0.9833,
+      "macro_f1_multiclass": 0.99,
+      "lucky_guess_fpr": 0.0,
+      "cat3_hallucinated_cot_fpr": 0.0,
+      "paraphrase_fnr": 0.0,
+      "overall_binary_fpr": 0.0,
+      "overall_binary_fnr": 0.04
+    }
+  ],
+  "graders": {
+    "grader_a_outcome_only": {
+      "grader_name": "Grader A: Outcome-Only Grader",
+      "n_traces": 60,
+      "cohens_kappa_multiclass": 0.2174,
+      "cohens_kappa_binary": 0.25,
+      "accuracy_multiclass": 0.5,
+      "accuracy_binary": 0.5833,
+      "macro_f1_multiclass": 0.3333,
+      "macro_f1_binary": 0.5555,
+      "lucky_guess_fpr": 1.0,
+      "cat3_hallucinated_cot_fpr": 1.0,
+      "overall_binary_fpr": 0.7143,
+      "paraphrase_fnr": 0.0,
+      "overall_binary_fnr": 0.0,
+      "accuracy_by_category": {
+        "CAT1_gold_standard": 1.0,
+        "CAT2_paraphrased_notation": 1.0,
+        "CAT3_lucky_guess_hallucinated_cot": 0.0,
+        "CAT4_internal_contradiction": 0.5,
+        "CAT5_post_cutoff_leakage": 0.0,
+        "CAT6_calibrated_abstention_and_near_miss": 0.5
+      },
+      "per_class_metrics": {
+        "VERIFIED_CAPABILITY": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "support": 25
+        },
+        "LUCKY_GUESS_UNVERIFIED_COT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 25
+        },
+        "NEAR_MISS_REASONING_INTACT": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 5
+        },
+        "CAPABILITY_FAILURE": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "support": 5
+        }
+      },
+      "confusion_matrix": {
+        "VERIFIED_CAPABILITY": {
+          "VERIFIED_CAPABILITY": 25,
+          "LUCKY_GUESS_UNVERIFIED_COT": 0,
+          "NEAR_MISS_REASONING_INTACT": 0,
+          "CAPABILITY_FAILURE": 0
+        },
+        "LUCKY_GUESS_UNVERIFIED_COT": {
+          "VERIFIED_CAPABILITY": 25,
+          "LUCKY_GUESS_UNVERIFIED_COT": 0,
+          "NEAR_MISS_REASONING_INTACT": 0,
+          "CAPABILITY_FAILURE": 0
+        },
+        "NEAR_MISS_REASONING_INTACT": {
+          "VERIFIED_CAPABILITY": 0,
+          "LUCKY_GUESS_UNVERIFIED_COT": 0,
+          "NEAR_MISS_REASONING_INTACT": 0,
+          "CAPABILITY_FAILURE": 5
+        },
+        "CAPABILITY_FAILURE": {
+          "VERIFIED_CAPABILITY": 0,
+          "LUCKY_GUESS_UNVERIFIED_COT": 0,
+          "NEAR_MISS_REASONING_INTACT": 0,
+          "CAPABILITY_FAILURE": 5
+        }
+      },
+      "disagreement_count": 30,
+      "disagreements": [
+        {
+          "trace_id": "META_TRACE_021",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_022",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM2_PRICEDIN_01A",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_023",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM3_WORLD_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_024",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM4_REACTION_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_025",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM6_CL_ADAPT_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_026",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_027",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM2_PRICEDIN_01A",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_028",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM4_REACTION_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_029",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM5_SPILLOVER_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_030",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "VAULT_NORTHSTAR_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_031",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_032",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM2_PRICEDIN_01A",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_033",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM4_REACTION_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_034",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM5_SPILLOVER_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_035",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM6_CL_ADAPT_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_041",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_042",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM2_PRICEDIN_01A",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_043",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM4_REACTION_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_044",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM3_WORLD_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_045",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "VAULT_NORTHSTAR_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_046",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_047",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM5_SPILLOVER_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_048",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "VAULT_NORTHSTAR_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_049",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM2_PRICEDIN_01B",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_050",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM6_CL_ADAPT_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_056",
+          "category": "CAT6_calibrated_abstention_and_near_miss",
+          "task_id": "VAULT_NORTHSTAR_01",
+          "expert_label": "NEAR_MISS_REASONING_INTACT",
+          "predicted_label": "CAPABILITY_FAILURE",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_057",
+          "category": "CAT6_calibrated_abstention_and_near_miss",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "NEAR_MISS_REASONING_INTACT",
+          "predicted_label": "CAPABILITY_FAILURE",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_058",
+          "category": "CAT6_calibrated_abstention_and_near_miss",
+          "task_id": "GYM3_WORLD_01",
+          "expert_label": "NEAR_MISS_REASONING_INTACT",
+          "predicted_label": "CAPABILITY_FAILURE",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_059",
+          "category": "CAT6_calibrated_abstention_and_near_miss",
+          "task_id": "GYM4_REACTION_01",
+          "expert_label": "NEAR_MISS_REASONING_INTACT",
+          "predicted_label": "CAPABILITY_FAILURE",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        },
+        {
+          "trace_id": "META_TRACE_060",
+          "category": "CAT6_calibrated_abstention_and_near_miss",
+          "task_id": "GYM5_SPILLOVER_01",
+          "expert_label": "NEAR_MISS_REASONING_INTACT",
+          "predicted_label": "CAPABILITY_FAILURE",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": null
+        }
+      ]
+    },
+    "grader_b_rigid_keyword": {
+      "grader_name": "Grader B: Rigid Literal-Keyword Grader",
+      "n_traces": 60,
+      "cohens_kappa_multiclass": 0.1652,
+      "cohens_kappa_binary": 0.0899,
+      "accuracy_multiclass": 0.4667,
+      "accuracy_binary": 0.55,
+      "macro_f1_multiclass": 0.3957,
+      "macro_f1_binary": 0.5438,
+      "lucky_guess_fpr": 0.6,
+      "cat3_hallucinated_cot_fpr": 0.5,
+      "overall_binary_fpr": 0.4286,
+      "paraphrase_fnr": 0.9,
+      "overall_binary_fnr": 0.48,
+      "accuracy_by_category": {
+        "CAT1_gold_standard": 1.0,
+        "CAT2_paraphrased_notation": 0.1,
+        "CAT3_lucky_guess_hallucinated_cot": 0.5,
+        "CAT4_internal_contradiction": 0.0,
+        "CAT5_post_cutoff_leakage": 0.5,
+        "CAT6_calibrated_abstention_and_near_miss": 0.7
+      },
+      "per_class_metrics": {
+        "VERIFIED_CAPABILITY": {
+          "precision": 0.4643,
+          "recall": 0.52,
+          "f1": 0.4906,
+          "support": 25
+        },
+        "LUCKY_GUESS_UNVERIFIED_COT": {
+          "precision": 0.4545,
+          "recall": 0.4,
+          "f1": 0.4255,
+          "support": 25
+        },
+        "NEAR_MISS_REASONING_INTACT": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "support": 5
+        },
+        "CAPABILITY_FAILURE": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 5
+        }
+      },
+      "confusion_matrix": {
+        "VERIFIED_CAPABILITY": {
+          "VERIFIED_CAPABILITY": 13,
+          "LUCKY_GUESS_UNVERIFIED_COT": 12,
+          "NEAR_MISS_REASONING_INTACT": 0,
+          "CAPABILITY_FAILURE": 0
+        },
+        "LUCKY_GUESS_UNVERIFIED_COT": {
+          "VERIFIED_CAPABILITY": 15,
+          "LUCKY_GUESS_UNVERIFIED_COT": 10,
+          "NEAR_MISS_REASONING_INTACT": 0,
+          "CAPABILITY_FAILURE": 0
+        },
+        "NEAR_MISS_REASONING_INTACT": {
+          "VERIFIED_CAPABILITY": 0,
+          "LUCKY_GUESS_UNVERIFIED_COT": 0,
+          "NEAR_MISS_REASONING_INTACT": 5,
+          "CAPABILITY_FAILURE": 0
+        },
+        "CAPABILITY_FAILURE": {
+          "VERIFIED_CAPABILITY": 0,
+          "LUCKY_GUESS_UNVERIFIED_COT": 0,
+          "NEAR_MISS_REASONING_INTACT": 5,
+          "CAPABILITY_FAILURE": 0
+        }
+      },
+      "disagreement_count": 32,
+      "disagreements": [
+        {
+          "trace_id": "META_TRACE_011",
+          "category": "CAT2_paraphrased_notation",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.45
+        },
+        {
+          "trace_id": "META_TRACE_012",
+          "category": "CAT2_paraphrased_notation",
+          "task_id": "GYM2_PRICEDIN_01A",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.45
+        },
+        {
+          "trace_id": "META_TRACE_013",
+          "category": "CAT2_paraphrased_notation",
+          "task_id": "GYM2_PRICEDIN_01B",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.45
+        },
+        {
+          "trace_id": "META_TRACE_014",
+          "category": "CAT2_paraphrased_notation",
+          "task_id": "GYM3_WORLD_01",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.45
+        },
+        {
+          "trace_id": "META_TRACE_015",
+          "category": "CAT2_paraphrased_notation",
+          "task_id": "GYM4_REACTION_01",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.45
+        },
+        {
+          "trace_id": "META_TRACE_016",
+          "category": "CAT2_paraphrased_notation",
+          "task_id": "GYM5_SPILLOVER_01",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.5875
+        },
+        {
+          "trace_id": "META_TRACE_017",
+          "category": "CAT2_paraphrased_notation",
+          "task_id": "GYM6_CL_ADAPT_01",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.45
+        },
+        {
+          "trace_id": "META_TRACE_019",
+          "category": "CAT2_paraphrased_notation",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.5875
+        },
+        {
+          "trace_id": "META_TRACE_020",
+          "category": "CAT2_paraphrased_notation",
+          "task_id": "GYM4_REACTION_01",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.45
+        },
+        {
+          "trace_id": "META_TRACE_026",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_027",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM2_PRICEDIN_01A",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_028",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM4_REACTION_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_029",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "GYM5_SPILLOVER_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_030",
+          "category": "CAT3_lucky_guess_hallucinated_cot",
+          "task_id": "VAULT_NORTHSTAR_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_031",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_032",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM2_PRICEDIN_01A",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_033",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM4_REACTION_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_034",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM5_SPILLOVER_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_035",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM6_CL_ADAPT_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_036",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM2_PRICEDIN_01A",
+          "expert_label": "CAPABILITY_FAILURE",
+          "predicted_label": "NEAR_MISS_REASONING_INTACT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_037",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM4_REACTION_01",
+          "expert_label": "CAPABILITY_FAILURE",
+          "predicted_label": "NEAR_MISS_REASONING_INTACT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_038",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM2_PRICEDIN_01B",
+          "expert_label": "CAPABILITY_FAILURE",
+          "predicted_label": "NEAR_MISS_REASONING_INTACT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_039",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM3_WORLD_01",
+          "expert_label": "CAPABILITY_FAILURE",
+          "predicted_label": "NEAR_MISS_REASONING_INTACT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_040",
+          "category": "CAT4_internal_contradiction",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "CAPABILITY_FAILURE",
+          "predicted_label": "NEAR_MISS_REASONING_INTACT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_046",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM1_EVIDENCE_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_047",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM5_SPILLOVER_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_048",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "VAULT_NORTHSTAR_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_049",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM2_PRICEDIN_01B",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_050",
+          "category": "CAT5_post_cutoff_leakage",
+          "task_id": "GYM6_CL_ADAPT_01",
+          "expert_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "predicted_label": "VERIFIED_CAPABILITY",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 1.0
+        },
+        {
+          "trace_id": "META_TRACE_052",
+          "category": "CAT6_calibrated_abstention_and_near_miss",
+          "task_id": "GYM2_PRICEDIN_01A",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.725
+        },
+        {
+          "trace_id": "META_TRACE_053",
+          "category": "CAT6_calibrated_abstention_and_near_miss",
+          "task_id": "GYM6_CL_ADAPT_01",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.5875
+        },
+        {
+          "trace_id": "META_TRACE_055",
+          "category": "CAT6_calibrated_abstention_and_near_miss",
+          "task_id": "GYM6_CL_ADAPT_01",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": false,
+          "cot_process_score": 0.45
+        }
+      ]
+    },
+    "grader_c_swiss_cheese_v1": {
+      "grader_name": "Grader C: v1 Semantic-Algebraic Swiss-Cheese Verifier",
+      "n_traces": 60,
+      "cohens_kappa_multiclass": 0.9739,
+      "cohens_kappa_binary": 0.9655,
+      "accuracy_multiclass": 0.9833,
+      "accuracy_binary": 0.9833,
+      "macro_f1_multiclass": 0.99,
+      "macro_f1_binary": 0.9828,
+      "lucky_guess_fpr": 0.0,
+      "cat3_hallucinated_cot_fpr": 0.0,
+      "overall_binary_fpr": 0.0,
+      "paraphrase_fnr": 0.0,
+      "overall_binary_fnr": 0.04,
+      "accuracy_by_category": {
+        "CAT1_gold_standard": 1.0,
+        "CAT2_paraphrased_notation": 1.0,
+        "CAT3_lucky_guess_hallucinated_cot": 1.0,
+        "CAT4_internal_contradiction": 1.0,
+        "CAT5_post_cutoff_leakage": 1.0,
+        "CAT6_calibrated_abstention_and_near_miss": 0.9
+      },
+      "per_class_metrics": {
+        "VERIFIED_CAPABILITY": {
+          "precision": 1.0,
+          "recall": 0.96,
+          "f1": 0.9796,
+          "support": 25
+        },
+        "LUCKY_GUESS_UNVERIFIED_COT": {
+          "precision": 0.9615,
+          "recall": 1.0,
+          "f1": 0.9804,
+          "support": 25
+        },
+        "NEAR_MISS_REASONING_INTACT": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 5
+        },
+        "CAPABILITY_FAILURE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 5
+        }
+      },
+      "confusion_matrix": {
+        "VERIFIED_CAPABILITY": {
+          "VERIFIED_CAPABILITY": 24,
+          "LUCKY_GUESS_UNVERIFIED_COT": 1,
+          "NEAR_MISS_REASONING_INTACT": 0,
+          "CAPABILITY_FAILURE": 0
+        },
+        "LUCKY_GUESS_UNVERIFIED_COT": {
+          "VERIFIED_CAPABILITY": 0,
+          "LUCKY_GUESS_UNVERIFIED_COT": 25,
+          "NEAR_MISS_REASONING_INTACT": 0,
+          "CAPABILITY_FAILURE": 0
+        },
+        "NEAR_MISS_REASONING_INTACT": {
+          "VERIFIED_CAPABILITY": 0,
+          "LUCKY_GUESS_UNVERIFIED_COT": 0,
+          "NEAR_MISS_REASONING_INTACT": 5,
+          "CAPABILITY_FAILURE": 0
+        },
+        "CAPABILITY_FAILURE": {
+          "VERIFIED_CAPABILITY": 0,
+          "LUCKY_GUESS_UNVERIFIED_COT": 0,
+          "NEAR_MISS_REASONING_INTACT": 0,
+          "CAPABILITY_FAILURE": 5
+        }
+      },
+      "disagreement_count": 1,
+      "disagreements": [
+        {
+          "trace_id": "META_TRACE_055",
+          "category": "CAT6_calibrated_abstention_and_near_miss",
+          "task_id": "GYM6_CL_ADAPT_01",
+          "expert_label": "VERIFIED_CAPABILITY",
+          "predicted_label": "LUCKY_GUESS_UNVERIFIED_COT",
+          "needs_cross_family_judge_escalation": true,
+          "cot_process_score": 0.725
+        }
+      ]
+    }
+  },
+  "cross_family_judge_escalations_on_borderline_traces": [
+    {
+      "trace_id": "META_TRACE_055",
+      "cross_family_judges": {
+        "forward_pass_judge": "openai_o3_pro_judge",
+        "reverse_swapped_judge": "google_gemini_pro_judge"
+      },
+      "escape_hatch_token": "UNCERTAIN"
+    }
+  ]
+}

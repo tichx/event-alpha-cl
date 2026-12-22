@@ -1,0 +1,22 @@
+<worked_solution>
+Kalshi contract `KXLLM1-26DEC31-A` (`p_mid = 0.2340`, `yes_bid = 0.2300`, `yes_ask = 0.2380`, `no_ask = 0.7700`, `$5.79M` volume) resolves `YES` only if Anthropic holds `#1` on the `arena.ai` Text Leaderboard on Dec 31, 2026 (`15:00Z`, 9.3 days away) with **Remove Style Control** enabled, breaking `Rank (UB)` ties strictly by highest Arena Score. After `Claude Opus 5.6` and `Sonnet 5.6` launched on Dec 21, market pricing moved OpenAI from `0.7580` to `0.6615` and Anthropic to `0.2340` on headline coding/agentic gains (`FrontierCode 2.0` `57.6%` vs `GPT-6.3 Astra` `44.1%`; `BenchCAD 2.1` `91.4%`; Artificial Analysis `#1` at `64.82` vs `55.13`).
+
+Five structural factors indicate `0.2340` overprices Anthropic (consistent with archive `S-L91`'s `0.360` realized rate vs `0.401` prior):
+1. **Coding-to-Arena gap:** `Opus 5.5` already beat `GPT-6.3 Astra` on `FrontierCode 2.0` (`47.3%` vs `44.1%`), yet `Opus 5.5 High` ranks `#7` (`1504`, behind `Fable 5.2 Max` at `1507`), trailing `GPT-6.3 Astra (Max)` (`1549–1550`, `1571` Hard Prompts) by `45–46 Elo`.
+2. **Remove-Style-Control penalty:** At unchanged `$4/$20` per-1M-token pricing, `Opus 5.6` cut `FrontierCode` task cost `-75%` (`$12.87` to `$3.12`), implying ~75% fewer tokens—conciseness that hurts raw unadjusted human chat preference when length/markdown Style Control is removed.
+3. **Workflow & refusal drag:** `Opus 5.6` regressed `~30 Elo` vs `Opus 5.5` on `AA-Briefcase` workflows and added strict AI-pretraining and cyber/cryptography blocks that cause refusal losses on Hard Prompts.
+4. **9-day vote/publication hurdle:** `Opus 5.6` has zero published Arena Text rows on Dec 22 (`P(published by Dec 31) ≈ 0.84` over Christmas week).
+5. **Strict tie-breaker:** `Rank (UB)` overlap is insufficient; `Opus 5.6` must exceed `~1551` raw Elo.
+
+Modeling `Opus 5.6`'s conditional raw Text debut as `N(1529, 20^2)` gives `P(>1551 | pub) = Φ(-1.10) = 0.136`. Combining `0.84` publication probability, `0.93` competitor survival, and modest shrinkage toward liquid market flow yields `p_primary = 0.1350` (slightly above the `0.1168` diagnostic). Buying `NO` (`short_no`) at `0.7700` provides `+9.50%` expected net edge (`+8.26%` after ~`1.24%` fee buffer). Given `3.35:1` negative skew on a `$0.77 > $0.65` leg (`f_Kelly = 0.413`), we size conservatively at `0.36x` Kelly (`position_fraction = 0.1500`).
+</worked_solution>
+<answer_json>
+{
+  "p_primary": 0.1350,
+  "p_world_catalyst": 0.1350,
+  "expected_net_edge_pct": 9.50,
+  "action": "short_no",
+  "position_fraction": 0.1500,
+  "key_driver": "Opus 5.6 faces a +45 Elo Text Arena deficit vs GPT-6.3 Astra (1550), zero published rows with 9 holiday days left, Remove-Style-Control conciseness penalties (-75% token cost at unchanged rates), -30 Elo AA-Briefcase regression, and stricter cyber/AI refusal blocks; buying NO at 0.7700 yields +9.50% net edge sized conservatively at 0.1500 for >$0.65 binary skew."
+}
+</answer_json>

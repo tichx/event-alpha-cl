@@ -1,0 +1,163 @@
+{
+  "dataset_name": "EventAlpha-Verified-300",
+  "schema_version": "event_alpha_verified_v1.0",
+  "default_rendering_mode": "scale_randomized_blind",
+  "supported_rendering_modes": [
+    "named",
+    "entity_blind",
+    "scale_randomized_blind",
+    "memory_probe"
+  ],
+  "temporal_firewall_date": "2026-07-01",
+  "total_verified_tasks": 320,
+  "tier1_gyms_count": 240,
+  "tier2_locked_vault_count": 80,
+  "counts_by_suite": {
+    "Gym 1 · PIT Evidence & Red-Flag Hunting": 40,
+    "Gym 2 · Priced-in & Options Implied Prior": 40,
+    "Gym 3 · World Objective Catalyst Forecasting": 40,
+    "Gym 4 · T+0 Oracle-Fact Market Reaction": 40,
+    "Gym 5 · Cross-Asset Second-Order Spillover": 40,
+    "Gym 6 · Few-Shot Continual Learning & Credit Assignment": 40,
+    "North-Star Alpha Vault · End-to-End Multi-Playbook Composition": 80
+  },
+  "anti_fingerprint_audit_summary": {
+    "tasks_audited": 320,
+    "zero_numeric_fingerprint_pass_count": 320,
+    "zero_numeric_fingerprint_pass_rate_pct": 100.0,
+    "raw_dollar_tokens_checked": 3818,
+    "scaled_dollar_tokens_checked": 3373,
+    "leaked_dollar_tokens_count": 0,
+    "lambda_rev_range_observed": [
+      0.3786,
+      2.7262
+    ],
+    "lambda_rev_mean": 1.4457,
+    "lambda_eps_range_observed": [
+      0.4338,
+      2.4018
+    ],
+    "lambda_eps_mean": 1.3334
+  },
+  "universe_and_base_rate_audit_summary": {
+    "unique_issuers": 48,
+    "sectors": 6,
+    "base_rate_drift": "79.17% -> 90.43%",
+    "beat_yet_underperform_2026_rate_pct": 50.59,
+    "perfect_event_net_bp": 20.431,
+    "perfect_event_ex5_bp": -34.5356
+  },
+  "twelve_axiom_verification_gate": {
+    "all_12_axioms_passed": true,
+    "axioms_passed_count": 12,
+    "total_axioms": 12,
+    "axioms": {
+      "A01_strict_temporal_firewall": {
+        "passed": true,
+        "tier1_pre_firewall_passed": "240/240",
+        "tier2_post_firewall_passed": "80/80",
+        "zero_event_overlap": true,
+        "pass_rate_pct": 100.0
+      },
+      "A02_zero_numeric_fingerprint_survival": {
+        "passed": true,
+        "tasks_passed": "320/320",
+        "failures": [],
+        "pass_rate_pct": 100.0
+      },
+      "A03_entity_and_calendar_deidentification": {
+        "passed": true,
+        "tasks_passed": "320/320",
+        "failures": [],
+        "pass_rate_pct": 100.0
+      },
+      "A04_dimensionless_economic_invariance": {
+        "passed": true,
+        "tasks_passed": "320/320",
+        "pass_rate_pct": 100.0
+      },
+      "A05_exact_probability_simplex_and_bounds": {
+        "passed": true,
+        "tasks_passed": "160/160",
+        "pass_rate_pct": 100.0
+      },
+      "A06_strict_quantile_monotonicity": {
+        "passed": true,
+        "tasks_passed": "80/80",
+        "pass_rate_pct": 100.0
+      },
+      "A07_two_sided_directional_and_action_balance": {
+        "passed": true,
+        "metrics_within_35_65_band": "12/12",
+        "suite_rates": {
+          "Gym1_short_rate": 0.45,
+          "Gym1_long_among_active_rate": 0.4545,
+          "Gym2_buy_straddle_rate": 0.5,
+          "Gym3_positive_guide_p50_rate": 0.5,
+          "Gym4_outperform_rate": 0.5,
+          "Gym5_asset_a_long_rate": 0.5,
+          "Gym6_reaction_module_rate": 0.5,
+          "Gym6_cand_x_long_rate": 0.5,
+          "Vault_realized_outperform_rate": 0.5,
+          "Vault_inst1_buy_rate": 0.45,
+          "Vault_inst3_long_rate": 0.5,
+          "Vault_inst5_straddle_buy_rate": 0.5
+        },
+        "gym4_naive_heuristics_brier_skill": {
+          "always_bullish_p080_bss": -0.36,
+          "always_bearish_p020_bss": -0.36,
+          "buy_every_eps_beat_bss": -0.24
+        },
+        "pass_rate_pct": 100.0
+      },
+      "A08_counterfactual_twin_symmetric_inversion": {
+        "passed": true,
+        "pairs_passed": "20/20",
+        "pass_rate_pct": 100.0
+      },
+      "A09_microstructure_and_liquidity_trap_coherence": {
+        "passed": true,
+        "vault_tasks_passed": "80/80",
+        "pass_rate_pct": 100.0
+      },
+      "A10_pit_causal_clock_ordering": {
+        "passed": true,
+        "tasks_passed": "320/320",
+        "pass_rate_pct": 100.0
+      },
+      "A11_historical_panel_grounding_and_6_sectors": {
+        "passed": true,
+        "single_firm_tasks_grounded": "240/240",
+        "tier1_sectors_covered": [
+          "chips",
+          "consumer",
+          "energy_industry",
+          "finance",
+          "health",
+          "platform"
+        ],
+        "tier2_sectors_covered": [
+          "chips",
+          "consumer",
+          "energy_industry",
+          "finance",
+          "health",
+          "platform"
+        ],
+        "pass_rate_pct": 100.0
+      },
+      "A12_gold_answer_and_cot_rubric_self_verification": {
+        "passed": true,
+        "tasks_passed": "320/320",
+        "pass_rate_pct": 100.0
+      }
+    }
+  },
+  "artifacts": {
+    "verified_tasks_320_jsonl": "/home/antigravity/event_alpha_bench/data/verified_v1/verified_tasks_320.jsonl",
+    "tier1_gyms_240_jsonl": "/home/antigravity/event_alpha_bench/data/verified_v1/tier1_gyms_240.jsonl",
+    "tier2_vault_80_jsonl": "/home/antigravity/event_alpha_bench/data/verified_v1/tier2_vault_80.jsonl",
+    "ablation_views_sample_json": "/home/antigravity/event_alpha_bench/data/verified_v1/ablation_views_sample.json",
+    "universe_audit_report_json": "/home/antigravity/event_alpha_bench/data/verified_v1/universe_audit_report.json"
+  }
+}

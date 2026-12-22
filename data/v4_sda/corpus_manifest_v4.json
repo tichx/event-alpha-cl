@@ -1,0 +1,82 @@
+{
+  "version": "v4.0.0",
+  "benchmark": "EventAlpha-SDA v4.0 (2.0x Expanded 336-Task Dual-Pool Benchmark)",
+  "d_train_240_path": "/home/antigravity/event_alpha_bench/data/v4_sda/d_train_240.jsonl",
+  "d_eval_fixed_96_path": "/home/antigravity/event_alpha_bench/data/v4_sda/d_eval_fixed_96.jsonl",
+  "live_epochal_calls_used": 142,
+  "audit": {
+    "total_disjoint_tasks": 336,
+    "train_count": 240,
+    "eval_count": 96,
+    "ast_zero_hindsight_audit": {
+      "passed": true,
+      "functions_audited": [
+        "build_v3_prompt",
+        "_render_pm_dojo_prompt",
+        "_render_pm_kalshi_prompt",
+        "_render_straddle_prompt",
+        "_render_pead_prompt",
+        "_fmt_v3_sec_table",
+        "_fmt_v3_prior_quarters",
+        "_fmt_v3_evidence_bundle",
+        "_fmt_unified_output_contract"
+      ],
+      "ast_nodes_inspected": 2121,
+      "violations": []
+    },
+    "nested_prefix_track_counts": {
+      "15": {
+        "PM_DOJO_KALSHI": 8,
+        "EQ_VOL_STRADDLE": 4,
+        "EQ_PEAD_SUPPLY": 3
+      },
+      "30": {
+        "PM_DOJO_KALSHI": 15,
+        "EQ_VOL_STRADDLE": 8,
+        "EQ_PEAD_SUPPLY": 7
+      },
+      "60": {
+        "PM_DOJO_KALSHI": 30,
+        "EQ_VOL_STRADDLE": 15,
+        "EQ_PEAD_SUPPLY": 15
+      },
+      "120": {
+        "PM_DOJO_KALSHI": 60,
+        "EQ_VOL_STRADDLE": 30,
+        "EQ_PEAD_SUPPLY": 30
+      },
+      "240": {
+        "PM_DOJO_KALSHI": 120,
+        "EQ_VOL_STRADDLE": 60,
+        "EQ_PEAD_SUPPLY": 60
+      }
+    },
+    "eval_track_counts": {
+      "PM_DOJO_KALSHI": 48,
+      "EQ_VOL_STRADDLE": 24,
+      "EQ_PEAD_SUPPLY": 24
+    },
+    "eval_stationarity_counts": {
+      "stationary": 48,
+      "nonstationary": 48
+    },
+    "eval_fetch_doc_coverage": "96/96",
+    "firewall_report": {
+      "PM_DOJO_KALSHI": {
+        "max_train_resolve_utc": "2026-02-28T23:59:59Z",
+        "min_eval_cutoff_utc": "2026-03-05T00:00:00Z"
+      },
+      "EQ_VOL_STRADDLE": {
+        "max_train_resolve_utc": "2026-06-04T21:00:00Z",
+        "min_eval_cutoff_utc": "2026-07-13T21:00:00Z"
+      },
+      "EQ_PEAD_SUPPLY": {
+        "max_train_resolve_utc": "2026-06-05T21:00:00Z",
+        "min_eval_cutoff_utc": "2026-07-15T13:00:00Z"
+      }
+    },
+    "event_cluster_overlap_count": 0,
+    "secret_scan_files_checked": 422,
+    "secret_leaks_detected": 0
+  }
+}

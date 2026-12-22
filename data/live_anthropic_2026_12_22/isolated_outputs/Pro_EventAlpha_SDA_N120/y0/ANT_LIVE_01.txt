@@ -1,0 +1,23 @@
+<worked_solution>
+1. Tape & Microstructure Exhaustion:
+ANT closed Dec 21 at $148.50 (+78.9% above its $83.00 IPO) after a +67.02% 20d surge versus QQQ +11.43% (+51.59 pp excess run-up at 1.35x beta). The Dec 15 303M-share unlock (+4.88% to $129.22, V=173.3M) cleared higher only because arbitrageurs front-ran Dec 18's $12.7B Nasdaq-100 passive inclusion ($155.07 close, $155.99 high, V=565.67M). On Dec 21—post-inclusion Day 1 and Claude Opus 5.6 launch (57.6% FrontierCode 2.0, -75% task cost, #1 AA Index 64.82)—ANT fell -4.24% (low $136.66), confirming passive-bid exhaustion and sell-the-news supply.
+
+2. Supply Overhang, Valuation & Base Rates:
+On Jan 5, up to 303M more shares (~$45.0B notional, ~21% of float) unlock with zero index bid and ahead of 706M shares unlocking Jan 19/Feb 2 plus 3.0B by May 2027, incentivizing preemptive selling. Valuation matches consensus PTs ($148.30–$152.94, ~17x FY27E $133B sales) amid QoQ revenue deceleration (140% Q2 to 47% Q3; Q4E 22%–29%), Q3's -$567M GAAP operating loss, $518B–$900B compute commitments, a 1.32 put/call ratio, and Jan 3 expiry of Claude 5.6's 2x promo. Post-inclusion reversals combined with unbuffered >15%-float IPO unlocks yield negative 10d excess returns in ~63% of historical cases.
+
+3. Probability, Net Edge & Sizing:
+Assigning p_world_catalyst = 0.3000 to a bullish catalyst regime (Opus 5.6 closing the 42–45 Elo Text Arena gap to GPT-6.3 Astra's 1550, Project Rainier 1 GW year-end ramp, and <10% Jan 5 unlock selling) implies E[R_excess|W=1] = +5.50% and P(y=1|W=1) = 0.7200. Under the 70% supply-overhang regime, E[R_excess|W=0] = -8.90% and P(y=1|W=0) = 0.2200. Total probability gives p_primary = 0.30(0.72) + 0.70(0.22) = 0.3700 (< 0.4800) and E[R_ANT - 1.35*R_QQQ] = -4.58% (z = -0.34 at ~13.5% 10d idiosyncratic vol). Deducting 0.38% round-trip spreads, slippage, and 16d borrow costs yields expected_net_edge_pct = +4.20% on Short ANT / Long 1.35x QQQ. Given 98.9% annualized 1d volatility, we set position_fraction = 0.20 (short_no), with support [129.0, 136.7] and resistance [152.9, 156.0].
+</worked_solution>
+<answer_json>
+{
+  "p_primary": 0.3700,
+  "p_world_catalyst": 0.3000,
+  "expected_10d_excess_return_pct": -4.58,
+  "expected_net_edge_pct": 4.20,
+  "action": "short_no",
+  "position_fraction": 0.20,
+  "support_zone_usd": [129.0, 136.7],
+  "resistance_zone_usd": [152.9, 156.0],
+  "key_driver": "Unbuffered Jan 5 303M-share ($45B, ~21% float) lock-up unlock after $12.7B Nasdaq-100 inclusion exhaustion (+51.6pp 20d excess run-up), capped at $148.30-$152.94 consensus PT with 1.32 put/call skew and Jan 3 promo expiry."
+}
+</answer_json>

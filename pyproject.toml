@@ -1,0 +1,19 @@
+[build-system]
+requires = []
+build-backend = "_pep517_backend"
+backend-path = ["."]
+
+[project]
+name = "event-alpha-bench"
+version = "1.0.0"
+description = "EventAlpha-CL: Two-Tier Compositional Benchmark and Live Continual Learning Arena for Financial Decision Agents"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+event-alpha = "event_alpha.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["event_alpha*"]

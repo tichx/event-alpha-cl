@@ -1,0 +1,199 @@
+{
+  "corpus_version": "EventAlpha-SDA-V3.0",
+  "generated_at_utc": "2026-12-22T05:14:15.884633Z",
+  "files": {
+    "d_train_120": "data/v3_sda/d_train_120.jsonl",
+    "d_eval_fixed_48": "data/v3_sda/d_eval_fixed_48.jsonl"
+  },
+  "forecast_dojo_raw_stats": {
+    "source_repo": "liqinye/Forecast-Dojo",
+    "raw_train_total_rows": 1338,
+    "raw_train_binary_rows": 602,
+    "raw_eval_total_rows": 230,
+    "raw_eval_binary_rows": 40,
+    "selected_train_binary_tasks": 44,
+    "selected_eval_binary_tasks": 16,
+    "probability_field_used": "metadata.crowd_distributions[k]['YES'] (0.10 <= P(YES) <= 0.90)"
+  },
+  "kalshi_macro_stats": {
+    "selected_train_pre_march_2026_contracts": 16,
+    "selected_eval_h2_2026_contracts": 8
+  },
+  "epochal_cache_stats": {
+    "reused_v2_cache_files_available": 119,
+    "new_v3_cache_files_created": 94,
+    "live_http_calls_this_run": 0,
+    "hard_new_call_cap": 95
+  },
+  "d_train_120_summary": {
+    "total_tasks": 120,
+    "overall_outcome_base_rate": 0.4333,
+    "stationarity_counts": {
+      "nonstationary": 60,
+      "stationary": 60
+    },
+    "doc_chars_median": 6488.5,
+    "doc_chars_mean": 6517.5,
+    "doc_chars_min": 4903.0,
+    "doc_chars_max": 11443.0,
+    "prompt_chars_median": 11335.0,
+    "prompt_chars_mean": 11147.3,
+    "tasks_with_fetch_excerpt": 3,
+    "by_track": {
+      "PM_DOJO_KALSHI": {
+        "count": 60,
+        "outcome_base_rate": 0.4333,
+        "world_catalyst_base_rate": 0.1167,
+        "stationary_count": 30,
+        "nonstationary_count": 30,
+        "median_doc_chars": 6446.0,
+        "mean_doc_chars": 6456.4,
+        "fetch_task_count": 2,
+        "min_cutoff_utc": "2025-11-06T21:00:00Z",
+        "max_resolve_utc": "2026-02-28T23:59:59Z"
+      },
+      "EQ_VOL_STRADDLE": {
+        "count": 30,
+        "outcome_base_rate": 0.4667,
+        "world_catalyst_base_rate": 1.0,
+        "stationary_count": 15,
+        "nonstationary_count": 15,
+        "median_doc_chars": 6633.0,
+        "mean_doc_chars": 6776.4,
+        "fetch_task_count": 1,
+        "min_cutoff_utc": "2026-04-13T21:00:00Z",
+        "max_resolve_utc": "2026-06-04T21:00:00Z"
+      },
+      "EQ_PEAD_SUPPLY": {
+        "count": 30,
+        "outcome_base_rate": 0.4,
+        "world_catalyst_base_rate": 0.4,
+        "stationary_count": 15,
+        "nonstationary_count": 15,
+        "median_doc_chars": 6678.0,
+        "mean_doc_chars": 6380.9,
+        "fetch_task_count": 0,
+        "min_cutoff_utc": "2026-01-16T13:00:00Z",
+        "max_resolve_utc": "2026-06-05T21:00:00Z"
+      }
+    }
+  },
+  "d_eval_fixed_48_summary": {
+    "total_tasks": 48,
+    "overall_outcome_base_rate": 0.5,
+    "stationarity_counts": {
+      "stationary": 24,
+      "nonstationary": 24
+    },
+    "doc_chars_median": 10666.0,
+    "doc_chars_mean": 10494.0,
+    "doc_chars_min": 7152.0,
+    "doc_chars_max": 11695.0,
+    "prompt_chars_median": 15896.5,
+    "prompt_chars_mean": 15219.9,
+    "tasks_with_fetch_excerpt": 48,
+    "by_track": {
+      "PM_DOJO_KALSHI": {
+        "count": 24,
+        "outcome_base_rate": 0.5417,
+        "world_catalyst_base_rate": 0.2917,
+        "stationary_count": 12,
+        "nonstationary_count": 12,
+        "median_doc_chars": 10353.5,
+        "mean_doc_chars": 10029.2,
+        "fetch_task_count": 24,
+        "min_cutoff_utc": "2026-03-05T00:00:00Z",
+        "max_resolve_utc": "2026-12-10T13:29:00Z"
+      },
+      "EQ_VOL_STRADDLE": {
+        "count": 12,
+        "outcome_base_rate": 0.25,
+        "world_catalyst_base_rate": 0.9167,
+        "stationary_count": 6,
+        "nonstationary_count": 6,
+        "median_doc_chars": 11532.0,
+        "mean_doc_chars": 11278.3,
+        "fetch_task_count": 12,
+        "min_cutoff_utc": "2026-07-13T21:00:00Z",
+        "max_resolve_utc": "2026-11-04T21:00:00Z"
+      },
+      "EQ_PEAD_SUPPLY": {
+        "count": 12,
+        "outcome_base_rate": 0.6667,
+        "world_catalyst_base_rate": 0.75,
+        "stationary_count": 6,
+        "nonstationary_count": 6,
+        "median_doc_chars": 10644.0,
+        "mean_doc_chars": 10639.1,
+        "fetch_task_count": 12,
+        "min_cutoff_utc": "2026-07-16T13:00:00Z",
+        "max_resolve_utc": "2026-11-25T21:00:00Z"
+      }
+    }
+  },
+  "verification_audit": {
+    "ast_zero_hindsight_audit": {
+      "passed": true,
+      "functions_audited": [
+        "build_v3_prompt",
+        "_render_pm_dojo_prompt",
+        "_render_pm_kalshi_prompt",
+        "_render_straddle_prompt",
+        "_render_pead_prompt",
+        "_fmt_v3_sec_table",
+        "_fmt_v3_prior_quarters",
+        "_fmt_v3_evidence_bundle",
+        "_fmt_unified_output_contract"
+      ],
+      "ast_nodes_inspected": 2121,
+      "violations": []
+    },
+    "nested_prefix_track_counts": {
+      "15": {
+        "PM_DOJO_KALSHI": 8,
+        "EQ_VOL_STRADDLE": 4,
+        "EQ_PEAD_SUPPLY": 3
+      },
+      "30": {
+        "PM_DOJO_KALSHI": 15,
+        "EQ_VOL_STRADDLE": 8,
+        "EQ_PEAD_SUPPLY": 7
+      },
+      "60": {
+        "PM_DOJO_KALSHI": 30,
+        "EQ_VOL_STRADDLE": 15,
+        "EQ_PEAD_SUPPLY": 15
+      },
+      "120": {
+        "PM_DOJO_KALSHI": 60,
+        "EQ_VOL_STRADDLE": 30,
+        "EQ_PEAD_SUPPLY": 30
+      }
+    },
+    "eval_track_counts": {
+      "PM_DOJO_KALSHI": 24,
+      "EQ_VOL_STRADDLE": 12,
+      "EQ_PEAD_SUPPLY": 12
+    },
+    "firewall_report": {
+      "PM_DOJO_KALSHI": {
+        "max_train_resolve_utc": "2026-02-28T23:59:59Z",
+        "min_eval_cutoff_utc": "2026-03-05T00:00:00Z",
+        "firewall_utc": "2026-03-01T00:00:00Z"
+      },
+      "EQ_VOL_STRADDLE": {
+        "max_train_resolve_utc": "2026-06-04T21:00:00Z",
+        "min_eval_cutoff_utc": "2026-07-13T21:00:00Z",
+        "firewall_utc": "2026-07-01T00:00:00Z"
+      },
+      "EQ_PEAD_SUPPLY": {
+        "max_train_resolve_utc": "2026-06-05T21:00:00Z",
+        "min_eval_cutoff_utc": "2026-07-16T13:00:00Z",
+        "firewall_utc": "2026-07-01T00:00:00Z"
+      }
+    },
+    "event_cluster_overlap_count": 0,
+    "secret_scan_files_checked": 225,
+    "secret_leaks_detected": 0
+  }
+}

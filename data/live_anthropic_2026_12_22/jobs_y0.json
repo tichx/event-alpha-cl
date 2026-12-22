@@ -1,0 +1,42 @@
+[
+  {
+    "arm": "Pro_EventAlpha_SDA_N120",
+    "model_tier": "pro",
+    "stage": "y0",
+    "task_id": "ANT_LIVE_01",
+    "input_path": "/home/antigravity/event_alpha_bench/data/live_anthropic_2026_12_22/isolated_inputs/Pro_EventAlpha_SDA_N120/y0/ANT_LIVE_01.md",
+    "output_path": "/home/antigravity/event_alpha_bench/data/live_anthropic_2026_12_22/isolated_outputs/Pro_EventAlpha_SDA_N120/y0/ANT_LIVE_01.txt"
+  },
+  {
+    "arm": "Pro_EventAlpha_SDA_N120",
+    "model_tier": "pro",
+    "stage": "y0",
+    "task_id": "ANT_LIVE_02",
+    "input_path": "/home/antigravity/event_alpha_bench/data/live_anthropic_2026_12_22/isolated_inputs/Pro_EventAlpha_SDA_N120/y0/ANT_LIVE_02.md",
+    "output_path": "/home/antigravity/event_alpha_bench/data/live_anthropic_2026_12_22/isolated_outputs/Pro_EventAlpha_SDA_N120/y0/ANT_LIVE_02.txt"
+  },
+  {
+    "arm": "Pro_EventAlpha_SDA_N120",
+    "model_tier": "pro",
+    "stage": "y0",
+    "task_id": "ANT_LIVE_03",
+    "input_path": "/home/antigravity/event_alpha_bench/data/live_anthropic_2026_12_22/isolated_inputs/Pro_EventAlpha_SDA_N120/y0/ANT_LIVE_03.md",
+    "output_path": "/home/antigravity/event_alpha_bench/data/live_anthropic_2026_12_22/isolated_outputs/Pro_EventAlpha_SDA_N120/y0/ANT_LIVE_03.txt"
+  },
+  {
+    "arm": "Pro_EventAlpha_SDA_N120",
+    "model_tier": "pro",
+    "stage": "y0",
+    "task_id": "ANT_LIVE_04",
+    "input_path": "/home/antigravity/event_alpha_bench/data/live_anthropic_2026_12_22/isolated_inputs/Pro_EventAlpha_SDA_N120/y0/ANT_LIVE_04.md",
+    "output_path": "/home/antigravity/event_alpha_bench/data/live_anthropic_2026_12_22/isolated_outputs/Pro_EventAlpha_SDA_N120/y0/ANT_LIVE_04.txt"
+  },
+  {
+    "arm": "Pro_EventAlpha_SDA_N120",
+    "model_tier": "pro",
+    "stage": "y0",
+    "task_id": "ANT_LIVE_05",
+    "input_path": "/home/antigravity/event_alpha_bench/data/live_anthropic_2026_12_22/isolated_inputs/Pro_EventAlpha_SDA_N120/y0/ANT_LIVE_05.md",
+    "output_path": "/home/antigravity/event_alpha_bench/data/live_anthropic_2026_12_22/isolated_outputs/Pro_EventAlpha_SDA_N120/y0/ANT_LIVE_05.txt"
+  }
+]

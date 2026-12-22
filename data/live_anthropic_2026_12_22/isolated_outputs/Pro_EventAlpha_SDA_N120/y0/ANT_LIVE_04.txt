@@ -1,0 +1,32 @@
+<worked_solution>
+**1. Market Pricing & Volatility Base Rates:**
+Options price `ANT`'s Q4 2026 debut-earnings ATM straddle at `±13.5%` implied 3-day move (`market_prior_prob = 0.4800`, `half_spread_cost = 0.0350`, `executable_yes_ask = 0.5150`, all-in straddle breakeven `14.5%`). Since its Nov 18, 2026 IPO (`$83.00`), `ANT` closed at `$148.50` on Dec 21 (`+67.02%` 20d) with `6.23%/day` realized volatility (`~98.9%` annualized), implying a `~10.8%` diffusive 3-day move (`6.23% * sqrt(3)`) even without an earnings catalyst. The `13.5%` implied move is only `1.25x` baseline 3-day volatility and sits below the `14.8%` historical mega-IPO debut-earnings average absolute move, likely compressed by institutional call-overwriting (`$170` calls financing downside puts; put/call ratio `1.32`).
+
+**2. World Forecast vs. Conditional Market Reaction (4-Scenario Mixture):**
+Because `ANT` priced its IPO halfway through Q4 and underwriters initiated in mid-Dec (`Q4E` consensus `$20.7B–$22.0B`, `+22%–29%` QoQ vs. Q3's `$17.0B` at `+47%` QoQ), top-line beat probability is high (`p_world_catalyst = P(S1)+P(S2) = 0.6800`), supported by AWS `Project Rainier` (`~1 GW` Trainium2/3) relieving Q3's `$5.0B` spot-compute bottleneck and `Claude Opus 5.6` (`#1` AA Index, `-75%` coding task cost). However, trading at `16.5x–17.5x` FY2027E sales (`$133B–$137B`) right at Street's `$148.30–$152.94` average PT—with `1.009B` shares unlocking Jan 5–Feb 2 post-NDX inclusion and `$70B` largely noncancelable 2027 compute commitments—reaction skew is bimodal and negatively asymmetric:
+- `S1` (`p=0.32`): Rev `>$22.0B` + GAAP margin inflection/strong Q1 (`>$26.5B`) -> `mu=+18.5%`, `sigma=12.0%`, `P(|R|>14.5%)=0.634`.
+- `S2` (`p=0.36`): Rev `$21.0B–$22.0B`, conservative guide/negative GAAP margin -> `mu=-5.5%`, `sigma=14.5%`, `P(|R|>14.5%)=0.351`.
+- `S3` (`p=0.22`): Rev `$19.8B–$21.0B` deceleration compressing `17x` multiple -> `mu=-18.0%`, `sigma=12.0%`, `P(|R|>14.5%)=0.618`.
+- `S4` (`p=0.10`): Rev `<$19.8B` or API optimization shock -> `mu=-28.0%`, `sigma=12.5%`, `P(|R|>14.5%)=0.861`.
+
+**3. Expected Edge & Sizing:**
+Mixture aggregation yields `expected_directional_ev_pct = -2.82%`, `expected_abs_3d_move_pct = 17.5%` (`+3.0%` above `14.5%` breakeven), and `p_primary = 0.5514` (`0.5500`). Net edge over `executable_yes_ask = 0.5150` is `+3.50%` (`expected_net_edge_pct = 3.5`). Full Kelly is `0.035 / 0.485 = 7.22%`; half-Kelly supports `action = "long_yes"` at `position_fraction = 0.04`.
+</worked_solution>
+<answer_json>
+{
+  "p_primary": 0.5500,
+  "p_world_catalyst": 0.6800,
+  "expected_abs_3d_move_pct": 17.5,
+  "expected_directional_ev_pct": -2.82,
+  "expected_net_edge_pct": 3.5,
+  "action": "long_yes",
+  "position_fraction": 0.04,
+  "scenario_matrix": [
+    {"scenario": "S1_beat_and_margin_inflection", "scenario_prob": 0.32, "cond_up_prob": 0.90, "expected_3d_return_pct": 18.5},
+    {"scenario": "S2_top_line_beat_margin_or_guide_mixed", "scenario_prob": 0.36, "cond_up_prob": 0.35, "expected_3d_return_pct": -5.5},
+    {"scenario": "S3_inline_deceleration_valuation_compression", "scenario_prob": 0.22, "cond_up_prob": 0.10, "expected_3d_return_pct": -18.0},
+    {"scenario": "S4_revenue_miss_or_capex_shock", "scenario_prob": 0.10, "cond_up_prob": 0.03, "expected_3d_return_pct": -28.0}
+  ],
+  "key_driver": "ATM straddle (±13.5% implied, 14.5% all-in breakeven) underprices debut-earnings tail dispersion relative to ANT's 10.8% non-event 3-day baseline vol, 14.8% mega-IPO debut base rate, 17x FY27 sales valuation with 1.01B pre-earnings share unlocks, and bimodal GAAP margin/compute leverage (1 GW Trainium ramp vs. $70B fixed 2027 compute obligations)."
+}
+</answer_json>

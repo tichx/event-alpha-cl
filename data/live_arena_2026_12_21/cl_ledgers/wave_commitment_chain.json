@@ -1,0 +1,22 @@
+{
+  "chain_version": "1.0.0",
+  "genesis_ai_forecasts_merkle_root_sha256": "3cf74d8772848c03386b254e7b8620a72d2e9575e1e27e4d0487169af9f7e309",
+  "waves": [
+    {
+      "wave_index": 0,
+      "wave_id": "wave_0",
+      "registered_at_utc": "2026-12-22T02:11:19.474312Z",
+      "forecasts_file": "dual_track_wave0_forecasts.jsonl",
+      "forecasts_file_sha256": "e40443e0804d8896837a2aaaee840a68bfc9ddfe7bcdb6f81136456401bebe43",
+      "rows_count": 165,
+      "markets_count": 55,
+      "newly_settled_count": 0,
+      "newly_discovered_count": 0,
+      "coldstart_ledger_sha256": "4bc101e3b9b23407efea4ca9d02333665dac877f322a20e2372845945bffbd2b",
+      "warmstart_ledger_sha256": "5d1a96497536b467570f1fef217c0d7712612574e95f8d531d6664297e9e7875",
+      "prev_wave_merkle_root_sha256": "3cf74d8772848c03386b254e7b8620a72d2e9575e1e27e4d0487169af9f7e309",
+      "wave_rows_merkle_root_sha256": "d548c6e44bb3fb37c12dfa1fa47cb53626bbe64b8292a929d73db093e0e91891",
+      "chained_merkle_root_sha256": "730537137d227101230931d0f90cdc27598a1becc626761c8a611c0755f9f83c"
+    }
+  ]
+}

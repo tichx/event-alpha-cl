@@ -1,0 +1,24 @@
+<worked_solution>
+Polymarket quotes Anthropic FY2027 GAAP revenue guidance `>$110B` at `0.3500/0.3600` (`no_ask = 0.6500`, `p_mid = 0.3550`, `1.0¢` spread). It resolves `Yes` only if Q4 2026 earnings materials (release, deck, 10-K, or call transcript) provide explicit full-year FY2027 total GAAP revenue guidance (dollar midpoint or `%` growth over FY2026) strictly above `$110B`; Q1-only guidance and `ARR` resolve `No`.
+
+**1. World Trajectory (`p_world_catalyst = 0.8400`):** Anthropic posted `$33.2B` in `1–9M 2026` GAAP revenue (`Q2: $11.6B`, `+140%` QoQ; `Q3: $17.0B`, `+47%` QoQ), with `FY2026E` consensus at `$53.9B–$55.2B` (`Q4E ~$21.35B`) and `FY2027E` consensus at `$133B–$137B`. Fitting Polymarket's `Actual FY2027 GAAP Revenue` ladder (`>$100B` @ `0.895`, `>$120B` @ `0.750`, `>$140B` @ `0.565`, `>$160B` @ `0.375` -> `N($146.8B, $38.0B)`) implies an `~84.0%` probability actual FY2027 GAAP revenue exceeds `$110B`.
+
+**2. Joint Decomposition (`p_primary = 0.3555`):**
+- `P(Issues full-year FY27 GAAP guidance) = 0.3950`: Weighting `53%` toward `$1T+` mega-cap/usage peers (`NVDA`, `AMZN`, `META`, `AVGO`; `~12%` full-year revenue guidance rate)—given S-1 warnings that API/seat usage is curtailable on short notice against `$70B` 2027 compute commitments, `Claude 5.6`'s `-75%` per-task cost drop (promo ending Jan 3), AI-lab `ARR` conventions, and `3.0B` Q1 lock-up shares—and `47%` toward B2B cloud IPO norms (`~70%` rate across `11,900` `>=$100k` customers, `~900%` NRR, 8+ underwriters, and qualifying call `%` growth remarks) gives `0.3950`.
+- `P(Guided > $110B | guides full-year) = 0.9000`: With Q1 2027 market expectations near `$25.9B` (`$103.6B` annualized) and `Project Rainier` adding `~1 GW` Trainium2/3 by year-end 2026, a `5%–15%` CFO haircut to `$135B` consensus lands at `$115B–$128B`. Endogenous disclosure leaves a `10%` tail for exact-`$110B` (`$105B–$115B` / `+100%` YoY) or post-promo resets.
+
+**3. Edge & Action:** `p_primary = 0.3950 * 0.9000 = 0.3555` sits inside `[0.3500, 0.3600]`, giving `-0.45 pp` directional edge on `YES @ 0.36` and `-0.55 pp` on `NO @ 0.65`, justifying **abstain** (`0.0%` actionable directional edge). Conversely, `Long >$110B YES @ 36¢` + `Buy >$130B NO @ 68¢` (`$1.04` cost, `4.0%` break-even) exploits underpriced CFO sandbagging (`P($110B < Guide <= $130B) ≈ 15.0%` vs `2.5%` market-implied) for `+$0.11` (`~+10.1%` net ROI) expected profit and `-$0.04` (`-3.85%`) capped max loss.
+</worked_solution>
+<answer_json>
+{
+  "p_primary": 0.3555,
+  "p_world_catalyst": 0.8400,
+  "p_issues_full_year_gaap_guidance": 0.3950,
+  "p_above_110b_given_full_year_guidance": 0.9000,
+  "expected_net_edge_pct": 0.0,
+  "action": "abstain",
+  "position_fraction": 0.0,
+  "relative_value_pair_note": "Long >$110B YES @ 0.36 + Buy >$130B NO @ 0.68 ($1.04 outlay, -$0.04 capped max loss, +$0.96 upside in ($110B,$130B]) offers ~+10.1% expected net ROI: P($110B < Guided FY27 <= $130B) is ~15.0% (CFO 5%-15% beat-and-raise haircut below $133B-$137B consensus) vs 2.5% market-implied and 4.0% break-even.",
+  "key_driver": "Standalone >$110B YES is fairly priced inside 0.35/0.36 (0.3950 full-year GAAP disclosure probability x 0.9000 conditional >$110B rate = 0.3555), as mega-cap Q1-only/ARR conventions and short-notice API curtailment offset ~84% underlying >$110B FY27 revenue trajectory; positive net edge sits in the >$110B YES / >$130B NO corridor spread."
+}
+</answer_json>

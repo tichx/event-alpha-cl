@@ -1,0 +1,128 @@
+{
+  "ledger_version": "1.0.0",
+  "track_id": "track_b0_cl_coldstart",
+  "track_mode": "coldstart",
+  "created_at_utc": "2026-12-22T02:11:19.474312Z",
+  "updated_at_utc": "2026-12-22T02:11:19.474312Z",
+  "waves_completed": 0,
+  "active_wave_id": "wave_0",
+  "settled_live_market_keys": [],
+  "world_calibration_module": {
+    "prior_slope": 1.0,
+    "prior_intercept": 0.0,
+    "temperature_slope": 1.0,
+    "intercept_bias": 0.0,
+    "bucket_blend_weight": 0.0,
+    "bucket_logit_shifts": {
+      "0.0-0.2": 0.0,
+      "0.2-0.5": 0.0,
+      "0.5-0.8": 0.0,
+      "0.8-1.0": 0.0
+    },
+    "prior_pseudo_count": 8.0,
+    "n_observations_used": 0,
+    "observations": []
+  },
+  "market_execution_module": {
+    "execution_rule": "fixed_mid_edge_5pp",
+    "use_spread_aware_execution": false,
+    "wave0_fixed_mid_edge_threshold": 0.05,
+    "global_min_net_edge": 0.03,
+    "domains": {
+      "fed_monetary_policy": {
+        "tau_domain": 0.03,
+        "initial_tau_domain": 0.03,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.03
+        ]
+      },
+      "inflation_cpi": {
+        "tau_domain": 0.03,
+        "initial_tau_domain": 0.03,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.03
+        ]
+      },
+      "gdp_macro": {
+        "tau_domain": 0.03,
+        "initial_tau_domain": 0.03,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.03
+        ]
+      },
+      "corporate_earnings_ma_credit": {
+        "tau_domain": 0.03,
+        "initial_tau_domain": 0.03,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.03
+        ]
+      },
+      "tech_ai_compute": {
+        "tau_domain": 0.03,
+        "initial_tau_domain": 0.03,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.03
+        ]
+      },
+      "public_policy_tariffs": {
+        "tau_domain": 0.03,
+        "initial_tau_domain": 0.03,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.03
+        ]
+      },
+      "financial_markets_commodities": {
+        "tau_domain": 0.03,
+        "initial_tau_domain": 0.03,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.03
+        ]
+      },
+      "financial_markets_indices": {
+        "tau_domain": 0.03,
+        "initial_tau_domain": 0.03,
+        "settled_live_markets": 0,
+        "executed_live_trades": 0,
+        "realized_net_pnl_usd": 0.0,
+        "cumulative_spread_drag_usd": 0.0,
+        "tau_history": [
+          0.03
+        ]
+      }
+    }
+  },
+  "outlier_quarantine": {
+    "sigma_threshold": 2.5,
+    "quarantined_count": 0,
+    "quarantined_events": []
+  },
+  "ledger_sha256": "4bc101e3b9b23407efea4ca9d02333665dac877f322a20e2372845945bffbd2b"
+}

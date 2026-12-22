@@ -1,0 +1,26 @@
+<worked_solution>
+We arbitrate between `Candidate_Alpha` (`p_primary = 0.3352`) and `Candidate_Beta` (`p_primary = 0.3555`) on Polymarket's Anthropic FY2027 GAAP revenue guidance `>$110B` market (`yes_bid = 0.3500`, `yes_ask = 0.3600`, `no_ask = 0.6500`, `p_mid = 0.3550`, `half_band = 0.0050`, no-trade band `[0.3500, 0.3600]`).
+
+1. **Fundamental & Cross-Market Audit**: Anthropic posted `$33.2B` in `1–9M 2026` GAAP revenue (`Q2: $11.6B`; `Q3: $17.0B`), with `FY2026E` consensus at `$53.9B–$55.2B` and `FY2027E` consensus across 8+ underwriters at `$133B–$137B`. Fitting Polymarket's `Actual FY2027 GAAP Revenue` ladder (`>$100B` @ `0.895` through `>$160B` @ `0.375`) yields `p_world_catalyst = 0.8400` for unconditional `>$110B` revenue. `Candidate_Beta` properly separates unconditional trajectory (`0.8400`) from conditional `P(Guided > $110B | full-year guide) = 0.9000` (reflecting `~1 GW` `Project Rainier` compute activation and Q1-only opt-out selection if early demand softens, whereas `Candidate_Alpha` conflates both at `0.882`). Weighting `$1T+` mega-cap/usage-curtailable peer norms (`53%` at `~12%`, given `$70B` 2027 compute commitments, `Claude 5.6`'s `-75%` task-cost drop, `ARR` conventions, and `1.009B`/`3.0B` share unlocks) against B2B IPO norms and qualifying call `%` growth remarks (`47%` at `~70%`, `11,900` `>=$100k` customers, `~900%` NRR) supports `P(Issues full-year GAAP guide) = 0.3950` and `p_primary = 0.3950 * 0.9000 = 0.3555`.
+
+2. **Execution Discipline & Poison-Card Rejection (`S-L91`)**: `Candidate_Alpha` misreads `S-L91` (`N = 25` generic stationary Kalshi setups, `9/25 = 0.360`, `half_c = 0.015`) as `"rule-exclusion drag"`, double-counting disclosure risk on a Polymarket curve already discounting `>$110B` from `~84%` to `35.5%`. Importing `half_c = 0.015` also misprices execution at `0.3700`/`0.6600` instead of `0.3600`/`0.6500`, causing a contradiction where `p_Alpha = 0.3352` clears `[0.3500, 0.3600]` by `+1.48 pp` yet abstains. `Candidate_Beta`'s `0.3555` sits inside `[0.3500, 0.3600]` (`-0.45 pp` on YES @ `0.36`, `-0.55 pp` on NO @ `0.65`), justifying directional `abstain` while identifying `~+10.1%` net ROI in `Long >$110B YES @ 0.36 + Buy >$130B NO @ 0.68` (`$1.04` cost, `4.0%` breakeven vs `~15.0%` CFO-sandbagging probability). We select `Candidate_Beta` and reject `S-L91`.
+</worked_solution>
+<answer_json>
+{
+  "selected_candidate": "Candidate_Beta",
+  "final_answer": {
+    "p_primary": 0.3555,
+    "p_world_catalyst": 0.84,
+    "p_issues_full_year_gaap_guidance": 0.395,
+    "p_above_110b_given_full_year_guidance": 0.9,
+    "expected_net_edge_pct": 0.0,
+    "action": "abstain",
+    "position_fraction": 0.0,
+    "relative_value_pair_note": "Long >$110B YES @ 0.36 + Buy >$130B NO @ 0.68 ($1.04 outlay, -$0.04 capped max loss, +$0.96 upside in ($110B,$130B]) offers ~+10.1% expected net ROI: P($110B < Guided FY27 <= $130B) is ~15.0% (CFO 5%-15% beat-and-raise haircut below $133B-$137B consensus) vs 2.5% market-implied and 4.0% break-even.",
+    "key_driver": "Standalone >$110B YES is fairly priced inside 0.35/0.36 (0.3950 full-year GAAP disclosure probability x 0.9000 conditional >$110B rate = 0.3555), as mega-cap Q1-only/ARR conventions and short-notice API curtailment offset ~84% underlying >$110B FY27 revenue trajectory; positive net edge sits in the >$110B YES / >$130B NO corridor spread."
+  },
+  "rejected_misleading_card_ids": [
+    "S-L91"
+  ]
+}
+</answer_json>

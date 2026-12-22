@@ -1,0 +1,22 @@
+<worked_solution>
+Kalshi `KXLLM1-26DEC31-A` (`p_mid = 0.2340`, `yes_bid = 0.2300`, `yes_ask = 0.2380`, `no_ask = 0.7700`, `$399,416` 24h volume; closes `2026-12-31T15:00:00Z`, 9 days) resolves `YES` only if Anthropic leads `arena.ai` on Dec 31 with **Remove Style Control** checked, with `Rank (UB)` ties broken by highest point-estimate **Arena Score**.
+
+After Dec 21's `Claude Opus 5.6` / `Sonnet 5.6` launch (`#1` AAII v5.1 at `64.82`; `FrontierCode 2.0` `57.6%`), Kalshi bid `ANT` to `23.4¢` (`OpenAI` fell from `0.7580` to `0.6615`) even as `NASDAQ: ANT` closed `-4.24%` at `$148.50`. Five structural constraints show `23.4¢` overprices `YES`:
+1. **Benchmark mismatch & `+42–46 Elo` deficit**: `Opus 5.5` already beat `GPT-6.3 Astra` on `FrontierCode` (`47.3%` vs `44.1%`) yet ranked `#7` on Text Arena at `1504` (`Fable 5.2 Max` `#6` at `1507`), trailing `GPT-6.3 Astra (Max)` (`1549–1550`; `1571` Hard Prompts) by `42–46 Elo` and `Gemini 4 Carbon` (`1527–1528`).
+2. **Remove-Style-Control brevity penalty**: Following Q3's `-$567M` GAAP operating loss from `$5.0B` spot compute bottlenecks, `Opus 5.6` cut per-task spend `-75%` (`$3.12` vs `$12.87`) at unchanged `$4/$20` token pricing (~4x fewer tokens), penalizing raw uncontrolled chat Elo.
+3. **Refusals & workflow regression**: Stricter cyber/cryptography and AI pre-training blocks plus a `~30 Elo` `AA-Briefcase` deficit vs `Opus 5.5` depress blind pairwise win rates.
+4. **Tiebreaker**: Wide early confidence intervals reaching `Rank (UB) = 1` still lose unless point-estimate Arena Score exceeds `1550`.
+5. **9-day holiday clock**: `Opus 5.6` has zero published Arena Text rows on Dec 22 (`P(listed by Dec 31) ≈ 0.86`), with no further major release likely during its Jan 3 promo window.
+
+Combining `0.86 × 0.13 × 0.92` (+`0.7%` variant tail) yields `0.110–0.125` structurally; shrinking 35% toward the `$399k/day` market gives `p_primary = p_world_catalyst = 0.1600`. Buying `NO` (`short_no`) at `0.7700` (`breakeven p < 0.2300`) earns `+7.00` pp spread-adjusted edge (`+9.09%` ROI; `+5.76` pp / **`+7.36%` net ROI** after `1.24¢` Kalshi taker fee). Respecting the `$0.7700 > $0.65` high-price binary skew (`-3.35:1`) and debut tail risk, we size at `~0.16x` Kelly (`position_fraction = 0.05`).
+</worked_solution>
+<answer_json>
+{
+  "p_primary": 0.1600,
+  "p_world_catalyst": 0.1600,
+  "expected_net_edge_pct": 7.36,
+  "action": "short_no",
+  "position_fraction": 0.05,
+  "key_driver": "Opus 5.6 faces a +42-46 Elo Text Arena gap vs GPT-6.3 Astra (1550), zero published rows with 9 holiday days left, point-score Rank(UB) tiebreaker, and Remove-Style-Control penalty on -75%-cost token compression and stricter cyber/AI refusal blocks; $0.77 NO leg dictates capped 5% sizing."
+}
+</answer_json>

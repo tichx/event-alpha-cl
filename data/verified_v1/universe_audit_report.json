@@ -1,0 +1,274 @@
+{
+  "panel_path": "/home/antigravity/Event_Alpha_Benchmark_v0/panel.jsonl",
+  "pit_protocol": {
+    "protocol_id": "EventAlpha_PIT_Mechanical_Universe_v1",
+    "retrospective_v0_disclosure": "The v0 historical replay panel (Jan 2025 - Nov 2026, 48 US equities, 380 quarterly events) was stratified across 6 GICS super-sector groups x 8 large-cap liquid issuers selected ex-post. Because all 48 constituents survived continuously through Nov 2026 without delisting or bankruptcy, unadjusted historical replay exhibits upward mega-cap survivorship & analyst-management beat bias (EPS beat base rate drifting from 79.17% in 2025 to 90.43% in 2026) and severe right-tail outlier fragility (ex5_bp < 0 across all linear beat-following strategies).",
+    "prospective_mechanical_pit_rules": {
+      "rebalance_clock": "Frozen at 16:00 ET on the final NYSE trading session prior to each calendar quarter (T_rebalance).",
+      "hard_eligibility_filters_at_T_rebalance": {
+        "primary_exchange": [
+          "NYSE",
+          "NASDAQ"
+        ],
+        "security_type": "US common equity (exclude ADRs, ETFs, closed-end funds, SPACs)",
+        "min_pit_float_market_cap_usd_b": 25.0,
+        "min_trailing_60d_median_dollar_volume_usd_m": 250.0,
+        "max_front_month_atm_straddle_bid_ask_spread_bp": 25.0,
+        "min_active_sell_side_eps_estimates": 4
+      },
+      "sector_stratified_ranking_formula": "Within each of the 6 super-sectors, compute composite liquidity-size score S_i = 0.5 * pct_rank(PIT_Market_Cap_i) + 0.5 * pct_rank(ADDV_60d_i) using strictly pre-T_rebalance data, and lock the top K = 8 issuers per sector (ties broken lexicographically by permno/symbol).",
+      "mid_quarter_delisting_and_halt_retention": "Constituents locked at T_rebalance CANNOT be retroactively dropped if halted, acquired, bankrupt, or postponed mid-quarter. Halted/untradable cutoffs record explicit non-fill (0 PnL if prior to entry, or terminal delisting settlement return if post-entry) to eliminate survivorship pruning."
+    }
+  },
+  "sector_balance": {
+    "num_sectors": 6,
+    "num_unique_issuers": 48,
+    "issuers_per_sector": {
+      "chips": 8,
+      "consumer": 8,
+      "energy_industry": 8,
+      "finance": 8,
+      "health": 8,
+      "platform": 8
+    },
+    "tickers_by_sector": {
+      "chips": [
+        "AMAT",
+        "AMD",
+        "AVGO",
+        "INTC",
+        "MU",
+        "NVDA",
+        "QCOM",
+        "TXN"
+      ],
+      "consumer": [
+        "COST",
+        "HD",
+        "LOW",
+        "MCD",
+        "NKE",
+        "SBUX",
+        "TGT",
+        "WMT"
+      ],
+      "energy_industry": [
+        "BA",
+        "CAT",
+        "COP",
+        "CVX",
+        "DE",
+        "GE",
+        "SLB",
+        "XOM"
+      ],
+      "finance": [
+        "BAC",
+        "C",
+        "GS",
+        "JPM",
+        "MA",
+        "MS",
+        "V",
+        "WFC"
+      ],
+      "health": [
+        "ABBV",
+        "AMGN",
+        "GILD",
+        "JNJ",
+        "LLY",
+        "MRK",
+        "PFE",
+        "UNH"
+      ],
+      "platform": [
+        "AAPL",
+        "AMZN",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "NFLX",
+        "TSLA",
+        "UBER"
+      ]
+    },
+    "events_by_sector": {
+      "chips": 62,
+      "consumer": 62,
+      "energy_industry": 64,
+      "finance": 64,
+      "health": 64,
+      "platform": 64
+    },
+    "total_events": 380,
+    "sector_event_hhi": 0.166704,
+    "ideal_uniform_hhi": 0.166667,
+    "normalized_shannon_entropy": 0.999938,
+    "retrospective_delistings_count": 0
+  },
+  "base_rate_drift": {
+    "train_2025_n": 192,
+    "train_2025_beats": 152,
+    "train_2025_beat_rate_pct": 79.17,
+    "test_2026_n": 188,
+    "test_2026_beats": 170,
+    "test_2026_beat_rate_pct": 90.43,
+    "drift_summary_str": "79.17% -> 90.43%",
+    "beat_rate_drift_pp": 11.26,
+    "two_proportion_z_stat": 3.0512,
+    "two_proportion_p_value": 0.002279,
+    "h1_2026_beat_rate_pct": 92.71,
+    "h2_2026_beat_rate_pct": 88.04,
+    "beat_yet_underperform_2026_count": 86,
+    "beat_yet_underperform_2026_rate_pct": 50.59,
+    "all_5_worst_2026_crashes_were_eps_beats": true,
+    "worst_5_2026_events": [
+      {
+        "id": "INTC_2026-10-29",
+        "beat": 1,
+        "delta_eps": 0.1134,
+        "excess_return_pct": -29.01
+      },
+      {
+        "id": "INTC_2026-01-22",
+        "beat": 1,
+        "delta_eps": 0.07,
+        "excess_return_pct": -17.48
+      },
+      {
+        "id": "AMD_2026-02-03",
+        "beat": 1,
+        "delta_eps": 0.21,
+        "excess_return_pct": -17.39
+      },
+      {
+        "id": "UNH_2026-01-27",
+        "beat": 1,
+        "delta_eps": 0.02,
+        "excess_return_pct": -16.77
+      },
+      {
+        "id": "NKE_2026-03-31",
+        "beat": 1,
+        "delta_eps": 0.06,
+        "excess_return_pct": -16.58
+      }
+    ],
+    "best_5_2026_events": [
+      {
+        "id": "INTC_2026-04-23",
+        "beat": 1,
+        "delta_eps": 0.281,
+        "excess_return_pct": 26.08
+      },
+      {
+        "id": "AMD_2026-05-05",
+        "beat": 1,
+        "delta_eps": 0.08,
+        "excess_return_pct": 21.18
+      },
+      {
+        "id": "TXN_2026-04-22",
+        "beat": 1,
+        "delta_eps": 0.31,
+        "excess_return_pct": 20.43
+      },
+      {
+        "id": "QCOM_2026-04-29",
+        "beat": 1,
+        "delta_eps": 0.09,
+        "excess_return_pct": 18.74
+      },
+      {
+        "id": "AMZN_2026-07-30",
+        "beat": 1,
+        "delta_eps": 3.93,
+        "excess_return_pct": 17.41
+      }
+    ]
+  },
+  "outlier_concentration_ex5_bp": {
+    "assumed_round_trip_fee_bp": 10.0,
+    "strategies": {
+      "FF": {
+        "opportunities": 188,
+        "trades": 8,
+        "coverage_pct": 4.26,
+        "positive_trades": 5,
+        "net_bp_per_opportunity": 0.2077,
+        "net_bp_per_trade": 4.8798,
+        "ex5_bp": -8.2843,
+        "top5_outlier_contribution_bp": 8.492,
+        "sign_flips_negative_without_top5": true
+      },
+      "UF": {
+        "opportunities": 188,
+        "trades": 12,
+        "coverage_pct": 6.38,
+        "positive_trades": 5,
+        "net_bp_per_opportunity": -6.4203,
+        "net_bp_per_trade": -100.5848,
+        "ex5_bp": -14.9123,
+        "top5_outlier_contribution_bp": 8.492,
+        "sign_flips_negative_without_top5": false
+      },
+      "FU": {
+        "opportunities": 188,
+        "trades": 19,
+        "coverage_pct": 10.11,
+        "positive_trades": 8,
+        "net_bp_per_opportunity": -12.4039,
+        "net_bp_per_trade": -122.7337,
+        "ex5_bp": -24.3499,
+        "top5_outlier_contribution_bp": 11.9459,
+        "sign_flips_negative_without_top5": false
+      },
+      "UU": {
+        "opportunities": 188,
+        "trades": 28,
+        "coverage_pct": 14.89,
+        "positive_trades": 14,
+        "net_bp_per_opportunity": -6.5663,
+        "net_bp_per_trade": -44.0882,
+        "ex5_bp": -22.6153,
+        "top5_outlier_contribution_bp": 16.049,
+        "sign_flips_negative_without_top5": false
+      },
+      "always": {
+        "opportunities": 188,
+        "trades": 188,
+        "coverage_pct": 100.0,
+        "positive_trades": 88,
+        "net_bp_per_opportunity": -16.7498,
+        "net_bp_per_trade": -16.7498,
+        "ex5_bp": -71.7165,
+        "top5_outlier_contribution_bp": 54.9666,
+        "sign_flips_negative_without_top5": false
+      },
+      "perfect_event": {
+        "opportunities": 188,
+        "trades": 170,
+        "coverage_pct": 90.43,
+        "positive_trades": 84,
+        "net_bp_per_opportunity": 20.431,
+        "net_bp_per_trade": 22.5943,
+        "ex5_bp": -34.5356,
+        "top5_outlier_contribution_bp": 54.9666,
+        "sign_flips_negative_without_top5": true
+      }
+    }
+  },
+  "temporal_firewall_audit": {
+    "firewall_date": "2026-07-01",
+    "zone_a_2025_prior_count": 192,
+    "zone_b_h1_strict_count": 95,
+    "zone_b_h1_strict_max_exit_date": "2026-06-25",
+    "boundary_quarantined_ids": [
+      "NKE_2026-06-30"
+    ],
+    "zone_c_h2_strict_count": 92,
+    "zone_c_h2_strict_min_entry_date": "2026-07-13",
+    "zero_session_overlap_verified": true
+  }
+}

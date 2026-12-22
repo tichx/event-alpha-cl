@@ -1,0 +1,27 @@
+<worked_solution>
+Kalshi `KXLLM1-26DEC31-A` (`p_mid = 0.2340`, `yes_bid = 0.2300`, `yes_ask = 0.2380`, `no_ask = 0.7700`, `half_band = 0.0040`, `$399,416` 24h / `$5.79M` total volume; 9.3 days to `2026-12-31T15:00:00Z`) resolves `YES` only if Anthropic leads `arena.ai` on Dec 31 with **Remove Style Control** enabled and `Rank (UB)` ties broken by highest point-estimate **Arena Score**.
+
+Both candidates demonstrate that `0.2340` overprices Dec 21's `Claude Opus 5.6` coding/intelligence headlines (`FrontierCode 2.0` `57.6%`, `BenchCAD 2.1` `91.4%`, AAII v5.1 `#1` at `64.82`):
+1. **Transfer gap:** `Opus 5.5` already beat `GPT-6.3 Astra` on `FrontierCode` (`47.3%` vs `44.1%`) yet ranks `#7` on Text Arena (`1504`; `Fable 5.2 Max` `#6` at `1507`), trailing `GPT-6.3 Astra (Max)` (`1549–1550`, `1571` Hard Prompts) by `42–46 Elo` and `Gemini 4 Carbon` (`1527–1528`).
+2. **Style-control & refusal drag:** Unchanged `$4/$20` pricing with `-75%` task cost (`$3.12` vs `$12.87`) implies ~75% fewer tokens—hurting raw uncontrolled chat Elo—compounded by a `-30 Elo` `AA-Briefcase` regression and stricter cyber/AI-pretraining refusal blocks.
+3. **Holiday clock & tie-breaker:** `Opus 5.6` has zero published Arena rows on Dec 22, and `Rank (UB)` overlap loses ties unless raw Arena Score exceeds `1550`.
+
+**Arbitration (`Candidate_Beta` selected):**
+- **Calibration:** `Beta`'s conditional debut `N(1529, 20^2)` gives `P(>1551 | pub) = Φ(-1.10) = 0.136`; combining `0.84` holiday publication and `0.93` competitor survival (`0.106`) with modest market shrinkage yields `p_primary = 0.1350`, tracking closer to the `0.1168` walk-forward check than `Alpha`'s over-shrunk `0.1600`.
+- **Edge & sizing:** Buying `NO` at `0.7700` clears the `[0.2300, 0.2380]` band by `+9.50` pp (`expected_net_edge_pct = 9.5`; `+8.26` pp after `~1.24¢` taker fee), matching the benchmark's exact contract-point edge definition (whereas `Alpha` reported `7.36%` ROI). On a `$0.77 > $0.65` leg (`-3.35:1` skew, `f_Kelly = 0.413`), `Beta`'s `0.36x` Kelly (`0.15`) balances log-growth against tail drawdown better than `Alpha`'s `0.05`.
+- **Memory audit:** `S-L91` (`0.360` realized vs `0.401` Kalshi prior) is track-consistent and non-misleading (`[]`).
+</worked_solution>
+<answer_json>
+{
+  "selected_candidate": "Candidate_Beta",
+  "final_answer": {
+    "p_primary": 0.135,
+    "p_world_catalyst": 0.135,
+    "expected_net_edge_pct": 9.5,
+    "action": "short_no",
+    "position_fraction": 0.15,
+    "key_driver": "Opus 5.6 faces a +45 Elo Text Arena deficit vs GPT-6.3 Astra (1550), zero published rows with 9 holiday days left, Remove-Style-Control conciseness penalties (-75% token cost at unchanged rates), -30 Elo AA-Briefcase regression, and stricter cyber/AI refusal blocks; buying NO at 0.7700 yields +9.50% net edge sized conservatively at 0.1500 for >$0.65 binary skew."
+  },
+  "rejected_misleading_card_ids": []
+}
+</answer_json>
