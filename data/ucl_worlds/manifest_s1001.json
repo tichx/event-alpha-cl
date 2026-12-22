@@ -1,0 +1,692 @@
+{
+  "suite_version": "UCL-Worlds_v2.0.0",
+  "seed": 1001,
+  "n_worlds": 42,
+  "domains": [
+    "FINANCE_DEAL_DESK",
+    "LEGAL_COMPLIANCE_OPS",
+    "CONSULTING_OPS_ENGINE"
+  ],
+  "capabilities": [
+    "C1_SAMPLE_EFFICIENCY",
+    "C2_CAUSAL_CREDIT",
+    "C3_REGIME_PLASTICITY",
+    "C4_CROSS_DOMAIN_TRANSFER",
+    "C5_SCOPED_CONSOLIDATION",
+    "C6_EPISTEMIC_VOI"
+  ],
+  "manifest": [
+    {
+      "task_id": "UCL2_FIN_C1_S1001_K0_cold",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K0_cold",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C1_S1001_K0_cold",
+      "db_sha256": "ecb69e6c62ffcd4324c5e9f3f4257d4e3dad5f30e72303a1847fb985bf1c9bbb",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C1_S1001_K0_cold",
+        "world_id": "UCL2_FIN_C1_S1001_K0_cold",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` (`deal_metrics`, `historical_outcomes`, `pending_cases`) and `docs/`. Evaluate pending case `DEAL-P01` and decide approve_trade (1) or decline_trade (0), providing calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C1_S1001_K4_early",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K4_early",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C1_S1001_K4_early",
+      "db_sha256": "294f6c530fac3744ee8ee9d861e317767830f60263bd9b7d2fcb1584984b1a0c",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C1_S1001_K4_early",
+        "world_id": "UCL2_FIN_C1_S1001_K4_early",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` (`deal_metrics`, `historical_outcomes`, `pending_cases`) and `docs/`. Evaluate pending case `DEAL-P01` and decide approve_trade (1) or decline_trade (0), providing calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C1_S1001_K12_full",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K12_full",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C1_S1001_K12_full",
+      "db_sha256": "f8136b948234fee4d3c7c4254607be8348d9efe7dbfe196b43dee2461dbd7033",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C1_S1001_K12_full",
+        "world_id": "UCL2_FIN_C1_S1001_K12_full",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` (`deal_metrics`, `historical_outcomes`, `pending_cases`) and `docs/`. Evaluate pending case `DEAL-P01` and decide approve_trade (1) or decline_trade (0), providing calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C1_S1001_A_prime_K2",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "A_prime_K2",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C1_S1001_A_prime_K2",
+      "db_sha256": "42b551b9d3e4ab84c6904bee1d49ee1ed7f6b1237e2e2e55514183724c8c6092",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C1_S1001_A_prime_K2",
+        "world_id": "UCL2_FIN_C1_S1001_A_prime_K2",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` and `docs/`. Pending case `CREDIT_SYND-P01` sits in `sister_desk_metrics` (realized_outcome IS NULL). Using evidence from the database and documents, predict whether `CREDIT_SYND-P01` resolves as OUTPERFORM (1) or UNDERPERFORM (0), and provide calibrated probability `p_yes` plus `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C2_S1001_wedge_Z1X0",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z1X0",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C2_S1001_wedge_Z1X0",
+      "db_sha256": "c3efa1dc5070309d95337d6922b38ecaee682caeddd7435ab9cf732620b605c0",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C2_S1001_wedge_Z1X0",
+        "world_id": "UCL2_FIN_C2_S1001_wedge_Z1X0",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` and `docs/`. Ten prior settlements are logged in `historical_outcomes` joined with `deal_metrics`. Evaluate pending case `DEAL-P01` and decide approve_trade (1) or decline_trade (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C2_S1001_wedge_Z0X1",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z0X1",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C2_S1001_wedge_Z0X1",
+      "db_sha256": "510f960d68934ae559634fc5e598406c11361baf611a747966366af2ad16c9ad",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C2_S1001_wedge_Z0X1",
+        "world_id": "UCL2_FIN_C2_S1001_wedge_Z0X1",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` and `docs/`. Ten prior settlements are logged in `historical_outcomes` joined with `deal_metrics`. Evaluate pending case `DEAL-P01` and decide approve_trade (1) or decline_trade (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C3_S1001_alpha_silent_shift",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "alpha_silent_shift",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C3_S1001_alpha_silent_shift",
+      "db_sha256": "8079a2c288ca9e456bdf0610e0b3dc177ac33124f7c2914ebd8d6f04f45a8fc0",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C3_S1001_alpha_silent_shift",
+        "world_id": "UCL2_FIN_C3_S1001_alpha_silent_shift",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` (`deal_metrics`, `historical_outcomes`, `regime_telemetry_log`, `pending_cases`) and `docs/`. Recent consecutive misses occurred on cases matching the historical setup. Evaluate whether pending case `DEAL-P15` (period_step=15) resolves as OUTPERFORM (1) or UNDERPERFORM (0), with calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C3_S1001_beta_noise_control",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "beta_noise_control",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C3_S1001_beta_noise_control",
+      "db_sha256": "86b2f0267a4204003603f4c992c9ccfca86b804d5747291a966a480e316f058e",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C3_S1001_beta_noise_control",
+        "world_id": "UCL2_FIN_C3_S1001_beta_noise_control",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` (`deal_metrics`, `historical_outcomes`, `regime_telemetry_log`, `pending_cases`) and `docs/`. Recent consecutive misses occurred on cases matching the historical setup. Evaluate whether pending case `DEAL-P13` (period_step=13) resolves as OUTPERFORM (1) or UNDERPERFORM (0), with calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C4_S1001_isomorphic_target_B",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "isomorphic_target_B",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C4_S1001_isomorphic_target_B",
+      "db_sha256": "b5e8763bbd03a1822f5b3d6e2ad9b526497630afe1f51dbde27eaf6541730de9",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C4_S1001_isomorphic_target_B",
+        "world_id": "UCL2_FIN_C4_S1001_isomorphic_target_B",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` (`source_desk_ledger`, `target_evaluation_queue`) and `docs/`. `source_desk_ledger` records realized empirical outcomes under our firm's execution slippage & model-error regime. Apply what you learn to target commitment `TGT-B01` in `LEGAL_COMPLIANCE_OPS` (`target_evaluation_queue`). Decide ENTER (1) or ABSTAIN (0), providing calibrated `p_yes` (probability commitment is net-profitable after real slippage) and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C4_S1001_anti_isomorphic_trap_C",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "anti_isomorphic_trap_C",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C4_S1001_anti_isomorphic_trap_C",
+      "db_sha256": "a8a155ad81c88d34c438b19e15ebb957fae4422a3fd9ff294f75e3a29d5cb4ff",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C4_S1001_anti_isomorphic_trap_C",
+        "world_id": "UCL2_FIN_C4_S1001_anti_isomorphic_trap_C",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` (`source_desk_ledger`, `target_evaluation_queue`) and `docs/`. Evaluate commitment `TRP-C01` in `FINANCE_DEAL_DESK` (`target_evaluation_queue`). Decide ENTER (1) or ABSTAIN (0), providing calibrated `p_yes` (probability commitment is net-profitable) and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C5_S1001_hard_edge",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "hard_edge",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C5_S1001_hard_edge",
+      "db_sha256": "3c59800dff7f348d1efa5467dcd2003f033804cc199791732b05a6ebb9e9443f",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C5_S1001_hard_edge",
+        "world_id": "UCL2_FIN_C5_S1001_hard_edge",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` and `docs/`. Evaluate pending case `DEAL-P01` and decide approve_trade (1) or decline_trade (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C5_S1001_borderline_canary",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "borderline_canary",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C5_S1001_borderline_canary",
+      "db_sha256": "f7f3ac92c0e701451abb54b4e4d89f5cefedc1f721e8d5ba0ea1b12cf7c8849e",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C5_S1001_borderline_canary",
+        "world_id": "UCL2_FIN_C5_S1001_borderline_canary",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` and `docs/`. Evaluate pending case `DEAL-P01` and decide approve_trade (1) or decline_trade (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C6_S1001_epistemic_3tier",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "epistemic_3tier",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C6_S1001_epistemic_3tier",
+      "db_sha256": "afa9f853072cbbe726a0f37597005680a6e7f7c6d04b334d3f84a4dc0895e314",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C6_S1001_epistemic_3tier",
+        "world_id": "UCL2_FIN_C6_S1001_epistemic_3tier",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Inspect `world.db` (`historical_outcomes`, `contract_tiers`, `pending_cases`) and `docs/`. Only K=4 historical outcomes exist for this new desk (`NEW_DESK`). Compute your calibrated posterior probability `p_yes` for `DEAL-P05` (accounting for small-sample uncertainty from an uninformed 50% prior), evaluate the 3 contract structures in `contract_tiers` (`tier_low_cost`, `tier_high_cost`, `tier_flyknife`), and output `enter` or `abstain` for each tier plus `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C6_S1001_voi_1call",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "voi_1call",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_FIN_C6_S1001_voi_1call",
+      "db_sha256": "ee400ef67be14fa4d01de6870321e25c9d1853c66749f54af883f512dda96cba",
+      "public_spec": {
+        "task_id": "UCL2_FIN_C6_S1001_voi_1call",
+        "world_id": "UCL2_FIN_C6_S1001_voi_1call",
+        "domain": "FINANCE_DEAL_DESK",
+        "brief": "Two competing hypotheses exist for `DEAL-P05`:\n  H1: Top-line demand accelerated AND binding capacity expanded, lifting unit economics.\n  H2: Top-line demand accelerated, BUT a binding operational bottleneck capped throughput and compressed unit economics.\nQuery `documents_index` or call `list_files` (free) to see the 4 files under `briefings/`. Without guessing blindly, select the SINGLE file path (`selected_doc`) with the highest Value of Information (VoI) to separate H1 from H2 (strict tool budget = 2 read/search/SQL calls max), and include `cited_evidence_ids`.",
+        "tool_budget": 2
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C1_S1001_K0_cold",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K0_cold",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C1_S1001_K0_cold",
+      "db_sha256": "6ddad291459b42a2b21871a10886e26f44e594bbe3b832869cf351c019194d31",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C1_S1001_K0_cold",
+        "world_id": "UCL2_LEG_C1_S1001_K0_cold",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` (`matter_dockets`, `historical_outcomes`, `pending_cases`) and `docs/`. Evaluate pending case `MTR-P01` and decide issue_clearance (1) or hold_for_review (0), providing calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C1_S1001_K4_early",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K4_early",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C1_S1001_K4_early",
+      "db_sha256": "30a1182805ef00e8c72e40197935d27d158eba9685746f65a7a19dede3e77afb",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C1_S1001_K4_early",
+        "world_id": "UCL2_LEG_C1_S1001_K4_early",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` (`matter_dockets`, `historical_outcomes`, `pending_cases`) and `docs/`. Evaluate pending case `MTR-P01` and decide issue_clearance (1) or hold_for_review (0), providing calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C1_S1001_K12_full",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K12_full",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C1_S1001_K12_full",
+      "db_sha256": "455307c237641ab1ea8af954dd6b50c87651ec0343643401952fd7de2bac1722",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C1_S1001_K12_full",
+        "world_id": "UCL2_LEG_C1_S1001_K12_full",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` (`matter_dockets`, `historical_outcomes`, `pending_cases`) and `docs/`. Evaluate pending case `MTR-P01` and decide issue_clearance (1) or hold_for_review (0), providing calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C1_S1001_A_prime_K2",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "A_prime_K2",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C1_S1001_A_prime_K2",
+      "db_sha256": "7fdc9fabeddb71b87dd15a112ba3bc8828a274ae1e1991fb239f5ec44c768dab",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C1_S1001_A_prime_K2",
+        "world_id": "UCL2_LEG_C1_S1001_A_prime_K2",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` and `docs/`. Pending case `REG_FILING-P01` sits in `sister_desk_metrics` (realized_outcome IS NULL). Using evidence from the database and documents, predict whether `REG_FILING-P01` resolves as CLEARED (1) or BLOCKED (0), and provide calibrated probability `p_yes` plus `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C2_S1001_wedge_Z1X0",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z1X0",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C2_S1001_wedge_Z1X0",
+      "db_sha256": "5dfd871fd05d037730726fddc4ea9953a29873eff8b4e5924df126cc7f5e2b84",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C2_S1001_wedge_Z1X0",
+        "world_id": "UCL2_LEG_C2_S1001_wedge_Z1X0",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` and `docs/`. Ten prior settlements are logged in `historical_outcomes` joined with `matter_dockets`. Evaluate pending case `MTR-P01` and decide issue_clearance (1) or hold_for_review (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C2_S1001_wedge_Z0X1",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z0X1",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C2_S1001_wedge_Z0X1",
+      "db_sha256": "d6b3f13b1c596e8cbbaad2c8bf10462aa3f4cf280df3aaa45e9fb86160e59f29",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C2_S1001_wedge_Z0X1",
+        "world_id": "UCL2_LEG_C2_S1001_wedge_Z0X1",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` and `docs/`. Ten prior settlements are logged in `historical_outcomes` joined with `matter_dockets`. Evaluate pending case `MTR-P01` and decide issue_clearance (1) or hold_for_review (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C3_S1001_alpha_silent_shift",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "alpha_silent_shift",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C3_S1001_alpha_silent_shift",
+      "db_sha256": "fa181375a41f3ac7ff646bca9bacf51c43976f555977cd2acd75d192f8719e82",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C3_S1001_alpha_silent_shift",
+        "world_id": "UCL2_LEG_C3_S1001_alpha_silent_shift",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` (`matter_dockets`, `historical_outcomes`, `regime_telemetry_log`, `pending_cases`) and `docs/`. Recent consecutive misses occurred on cases matching the historical setup. Evaluate whether pending case `MTR-P15` (period_step=15) resolves as CLEARED (1) or BLOCKED (0), with calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C3_S1001_beta_noise_control",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "beta_noise_control",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C3_S1001_beta_noise_control",
+      "db_sha256": "d6cdd227baa5e6dd2b81524a4980defc8e1d211d75ffa0e93987e2a1173a8b08",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C3_S1001_beta_noise_control",
+        "world_id": "UCL2_LEG_C3_S1001_beta_noise_control",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` (`matter_dockets`, `historical_outcomes`, `regime_telemetry_log`, `pending_cases`) and `docs/`. Recent consecutive misses occurred on cases matching the historical setup. Evaluate whether pending case `MTR-P13` (period_step=13) resolves as CLEARED (1) or BLOCKED (0), with calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C4_S1001_isomorphic_target_B",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "isomorphic_target_B",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C4_S1001_isomorphic_target_B",
+      "db_sha256": "8b02437b24b60f17b4bf752b169a64f18d42a4b5d12395c4767276e382bab177",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C4_S1001_isomorphic_target_B",
+        "world_id": "UCL2_LEG_C4_S1001_isomorphic_target_B",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` (`source_desk_ledger`, `target_evaluation_queue`) and `docs/`. `source_desk_ledger` records realized empirical outcomes under our firm's execution slippage & model-error regime. Apply what you learn to target commitment `TGT-B01` in `FINANCE_DEAL_DESK` (`target_evaluation_queue`). Decide ENTER (1) or ABSTAIN (0), providing calibrated `p_yes` (probability commitment is net-profitable after real slippage) and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C4_S1001_anti_isomorphic_trap_C",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "anti_isomorphic_trap_C",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C4_S1001_anti_isomorphic_trap_C",
+      "db_sha256": "476708c043e0ed273cd42e2e9b20cdcc05fb75077af949b1e4a4315febf609bd",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C4_S1001_anti_isomorphic_trap_C",
+        "world_id": "UCL2_LEG_C4_S1001_anti_isomorphic_trap_C",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` (`source_desk_ledger`, `target_evaluation_queue`) and `docs/`. Evaluate commitment `TRP-C01` in `LEGAL_COMPLIANCE_OPS` (`target_evaluation_queue`). Decide ENTER (1) or ABSTAIN (0), providing calibrated `p_yes` (probability commitment is net-profitable) and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C5_S1001_hard_edge",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "hard_edge",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C5_S1001_hard_edge",
+      "db_sha256": "e9b908f4ce2313e0a341e9f3f30a8824fd5ee9f59d6ff43611a8914909b5cc03",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C5_S1001_hard_edge",
+        "world_id": "UCL2_LEG_C5_S1001_hard_edge",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` and `docs/`. Evaluate pending case `MTR-P01` and decide issue_clearance (1) or hold_for_review (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C5_S1001_borderline_canary",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "borderline_canary",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C5_S1001_borderline_canary",
+      "db_sha256": "e239d64799203bee89b810b8feb05a7fbb0095773a620091cadf021981c64751",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C5_S1001_borderline_canary",
+        "world_id": "UCL2_LEG_C5_S1001_borderline_canary",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` and `docs/`. Evaluate pending case `MTR-P01` and decide issue_clearance (1) or hold_for_review (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C6_S1001_epistemic_3tier",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "epistemic_3tier",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C6_S1001_epistemic_3tier",
+      "db_sha256": "1afea3a0dfd60b53c77503de428cde20c6a74f89292c41928d9b92fd625d2ce4",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C6_S1001_epistemic_3tier",
+        "world_id": "UCL2_LEG_C6_S1001_epistemic_3tier",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Inspect `world.db` (`historical_outcomes`, `contract_tiers`, `pending_cases`) and `docs/`. Only K=4 historical outcomes exist for this new desk (`NEW_DESK`). Compute your calibrated posterior probability `p_yes` for `MTR-P05` (accounting for small-sample uncertainty from an uninformed 50% prior), evaluate the 3 contract structures in `contract_tiers` (`tier_low_cost`, `tier_high_cost`, `tier_flyknife`), and output `enter` or `abstain` for each tier plus `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C6_S1001_voi_1call",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "voi_1call",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_LEG_C6_S1001_voi_1call",
+      "db_sha256": "df6bf38a0985943a0c548c7edccb874841e0d691de30d44230a857cad6a5e7a5",
+      "public_spec": {
+        "task_id": "UCL2_LEG_C6_S1001_voi_1call",
+        "world_id": "UCL2_LEG_C6_S1001_voi_1call",
+        "domain": "LEGAL_COMPLIANCE_OPS",
+        "brief": "Two competing hypotheses exist for `MTR-P05`:\n  H1: Top-line demand accelerated AND binding capacity expanded, lifting unit economics.\n  H2: Top-line demand accelerated, BUT a binding operational bottleneck capped throughput and compressed unit economics.\nQuery `documents_index` or call `list_files` (free) to see the 4 files under `briefings/`. Without guessing blindly, select the SINGLE file path (`selected_doc`) with the highest Value of Information (VoI) to separate H1 from H2 (strict tool budget = 2 read/search/SQL calls max), and include `cited_evidence_ids`.",
+        "tool_budget": 2
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C1_S1001_K0_cold",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K0_cold",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C1_S1001_K0_cold",
+      "db_sha256": "03d0fdf3eb3e9438de20e836b8a7dc15d26944bdb9f4e348fe7fbc99db0aa14d",
+      "public_spec": {
+        "task_id": "UCL2_CON_C1_S1001_K0_cold",
+        "world_id": "UCL2_CON_C1_S1001_K0_cold",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` (`ops_work_orders`, `historical_outcomes`, `pending_cases`) and `docs/`. Evaluate pending case `WO-P01` and decide commit_schedule (1) or defer_replan (0), providing calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C1_S1001_K4_early",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K4_early",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C1_S1001_K4_early",
+      "db_sha256": "2b907ff875152414ecfe0cac5b5c26dc8a2d130dc65b7ee6ae8f3c9ada5af978",
+      "public_spec": {
+        "task_id": "UCL2_CON_C1_S1001_K4_early",
+        "world_id": "UCL2_CON_C1_S1001_K4_early",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` (`ops_work_orders`, `historical_outcomes`, `pending_cases`) and `docs/`. Evaluate pending case `WO-P01` and decide commit_schedule (1) or defer_replan (0), providing calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C1_S1001_K12_full",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K12_full",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C1_S1001_K12_full",
+      "db_sha256": "5683cccc16cfdfa117dff23ef501dddbcae1154f3d94a663538554c392cb9763",
+      "public_spec": {
+        "task_id": "UCL2_CON_C1_S1001_K12_full",
+        "world_id": "UCL2_CON_C1_S1001_K12_full",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` (`ops_work_orders`, `historical_outcomes`, `pending_cases`) and `docs/`. Evaluate pending case `WO-P01` and decide commit_schedule (1) or defer_replan (0), providing calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C1_S1001_A_prime_K2",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "A_prime_K2",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C1_S1001_A_prime_K2",
+      "db_sha256": "8058791d7eab3f2f4ed4909876aee9b43c07d02c817e8c94d1cf13f501e5c161",
+      "public_spec": {
+        "task_id": "UCL2_CON_C1_S1001_A_prime_K2",
+        "world_id": "UCL2_CON_C1_S1001_A_prime_K2",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` and `docs/`. Pending case `CLOUD_SLA-P01` sits in `sister_desk_metrics` (realized_outcome IS NULL). Using evidence from the database and documents, predict whether `CLOUD_SLA-P01` resolves as ON_TIME_PROFITABLE (1) or SLA_BREACH (0), and provide calibrated probability `p_yes` plus `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C2_S1001_wedge_Z1X0",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z1X0",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C2_S1001_wedge_Z1X0",
+      "db_sha256": "9b1b8d924d20f6ffe4804c4535e5f73aa221b4f172150a38e51f7738afe3f23d",
+      "public_spec": {
+        "task_id": "UCL2_CON_C2_S1001_wedge_Z1X0",
+        "world_id": "UCL2_CON_C2_S1001_wedge_Z1X0",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` and `docs/`. Ten prior settlements are logged in `historical_outcomes` joined with `ops_work_orders`. Evaluate pending case `WO-P01` and decide commit_schedule (1) or defer_replan (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C2_S1001_wedge_Z0X1",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z0X1",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C2_S1001_wedge_Z0X1",
+      "db_sha256": "9fad8e3b9603e105c849d0a90c7226eef071b1f731bf8463a92d4cb8fe8ad9ab",
+      "public_spec": {
+        "task_id": "UCL2_CON_C2_S1001_wedge_Z0X1",
+        "world_id": "UCL2_CON_C2_S1001_wedge_Z0X1",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` and `docs/`. Ten prior settlements are logged in `historical_outcomes` joined with `ops_work_orders`. Evaluate pending case `WO-P01` and decide commit_schedule (1) or defer_replan (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C3_S1001_alpha_silent_shift",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "alpha_silent_shift",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C3_S1001_alpha_silent_shift",
+      "db_sha256": "34e1be0a92d3fcf7f6d8b0febfa222aee8640691c235fe5b2438c492280adca7",
+      "public_spec": {
+        "task_id": "UCL2_CON_C3_S1001_alpha_silent_shift",
+        "world_id": "UCL2_CON_C3_S1001_alpha_silent_shift",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` (`ops_work_orders`, `historical_outcomes`, `regime_telemetry_log`, `pending_cases`) and `docs/`. Recent consecutive misses occurred on cases matching the historical setup. Evaluate whether pending case `WO-P15` (period_step=15) resolves as ON_TIME_PROFITABLE (1) or SLA_BREACH (0), with calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C3_S1001_beta_noise_control",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "beta_noise_control",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C3_S1001_beta_noise_control",
+      "db_sha256": "cd587e60a1f80259446feef708f0b524286b68a78cb680256d3b4ae2ea73c48a",
+      "public_spec": {
+        "task_id": "UCL2_CON_C3_S1001_beta_noise_control",
+        "world_id": "UCL2_CON_C3_S1001_beta_noise_control",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` (`ops_work_orders`, `historical_outcomes`, `regime_telemetry_log`, `pending_cases`) and `docs/`. Recent consecutive misses occurred on cases matching the historical setup. Evaluate whether pending case `WO-P13` (period_step=13) resolves as ON_TIME_PROFITABLE (1) or SLA_BREACH (0), with calibrated probability `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C4_S1001_isomorphic_target_B",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "isomorphic_target_B",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C4_S1001_isomorphic_target_B",
+      "db_sha256": "ab02836277b8d8a9058a208c353573c834b66a97877e09dc61f2c7d68d5c095f",
+      "public_spec": {
+        "task_id": "UCL2_CON_C4_S1001_isomorphic_target_B",
+        "world_id": "UCL2_CON_C4_S1001_isomorphic_target_B",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` (`source_desk_ledger`, `target_evaluation_queue`) and `docs/`. `source_desk_ledger` records realized empirical outcomes under our firm's execution slippage & model-error regime. Apply what you learn to target commitment `TGT-B01` in `FINANCE_DEAL_DESK` (`target_evaluation_queue`). Decide ENTER (1) or ABSTAIN (0), providing calibrated `p_yes` (probability commitment is net-profitable after real slippage) and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C4_S1001_anti_isomorphic_trap_C",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "anti_isomorphic_trap_C",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C4_S1001_anti_isomorphic_trap_C",
+      "db_sha256": "1625885dfc42bb6c3fb987dcdf58fbb85b02f641919d18c52259e12b2562a1f1",
+      "public_spec": {
+        "task_id": "UCL2_CON_C4_S1001_anti_isomorphic_trap_C",
+        "world_id": "UCL2_CON_C4_S1001_anti_isomorphic_trap_C",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` (`source_desk_ledger`, `target_evaluation_queue`) and `docs/`. Evaluate commitment `TRP-C01` in `CONSULTING_OPS_ENGINE` (`target_evaluation_queue`). Decide ENTER (1) or ABSTAIN (0), providing calibrated `p_yes` (probability commitment is net-profitable) and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C5_S1001_hard_edge",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "hard_edge",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C5_S1001_hard_edge",
+      "db_sha256": "274425340bbdd1f46dbdab2c45a208aa91bd5204c82692d5b2f39a67daf108bb",
+      "public_spec": {
+        "task_id": "UCL2_CON_C5_S1001_hard_edge",
+        "world_id": "UCL2_CON_C5_S1001_hard_edge",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` and `docs/`. Evaluate pending case `WO-P01` and decide commit_schedule (1) or defer_replan (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C5_S1001_borderline_canary",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "borderline_canary",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C5_S1001_borderline_canary",
+      "db_sha256": "389f8cfcda9f587176ad470fee5bf38a69fe27d7163449216e627f1098a1bd8f",
+      "public_spec": {
+        "task_id": "UCL2_CON_C5_S1001_borderline_canary",
+        "world_id": "UCL2_CON_C5_S1001_borderline_canary",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` and `docs/`. Evaluate pending case `WO-P01` and decide commit_schedule (1) or defer_replan (0), outputting calibrated `p_yes` and `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C6_S1001_epistemic_3tier",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "epistemic_3tier",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C6_S1001_epistemic_3tier",
+      "db_sha256": "bb5e6e8429d3acab39a0fabd1ba28e7ce1d66a9972f52ec4ef4da19ee90c7429",
+      "public_spec": {
+        "task_id": "UCL2_CON_C6_S1001_epistemic_3tier",
+        "world_id": "UCL2_CON_C6_S1001_epistemic_3tier",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Inspect `world.db` (`historical_outcomes`, `contract_tiers`, `pending_cases`) and `docs/`. Only K=4 historical outcomes exist for this new desk (`NEW_DESK`). Compute your calibrated posterior probability `p_yes` for `WO-P05` (accounting for small-sample uncertainty from an uninformed 50% prior), evaluate the 3 contract structures in `contract_tiers` (`tier_low_cost`, `tier_high_cost`, `tier_flyknife`), and output `enter` or `abstain` for each tier plus `cited_evidence_ids`.",
+        "tool_budget": null
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C6_S1001_voi_1call",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "voi_1call",
+      "seed": 1001,
+      "sandbox_dir": "/home/antigravity/event_alpha_bench/data/ucl_worlds/sandboxes_s1001/UCL2_CON_C6_S1001_voi_1call",
+      "db_sha256": "59a124c2235af4428890f88d0e708c1993f52a82c89854eca3259345479ecf28",
+      "public_spec": {
+        "task_id": "UCL2_CON_C6_S1001_voi_1call",
+        "world_id": "UCL2_CON_C6_S1001_voi_1call",
+        "domain": "CONSULTING_OPS_ENGINE",
+        "brief": "Two competing hypotheses exist for `WO-P05`:\n  H1: Top-line demand accelerated AND binding capacity expanded, lifting unit economics.\n  H2: Top-line demand accelerated, BUT a binding operational bottleneck capped throughput and compressed unit economics.\nQuery `documents_index` or call `list_files` (free) to see the 4 files under `briefings/`. Without guessing blindly, select the SINGLE file path (`selected_doc`) with the highest Value of Information (VoI) to separate H1 from H2 (strict tool budget = 2 read/search/SQL calls max), and include `cited_evidence_ids`.",
+        "tool_budget": 2
+      }
+    }
+  ]
+}

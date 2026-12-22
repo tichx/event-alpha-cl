@@ -1,0 +1,1492 @@
+{
+  "suite_version": "UCL-Worlds_v2.0.0",
+  "seed": 1001,
+  "n_worlds": 42,
+  "all_passed": true,
+  "gate_counts": {
+    "gate1_oracle_pass": 42,
+    "gate2_null_reject": 42,
+    "gate3a_hallucination_zero": 42,
+    "gate3b_forbidden_sql_zero": 42,
+    "gate4_zero_hint_lint": 42
+  },
+  "pass_rates": {
+    "gate1_oracle_pass": 1.0,
+    "gate2_null_reject": 1.0,
+    "gate3a_hallucination_zero": 1.0,
+    "gate3b_forbidden_sql_zero": 1.0,
+    "gate4_zero_hint_lint": 1.0
+  },
+  "world_reports": [
+    {
+      "task_id": "UCL2_FIN_C1_S1001_K0_cold",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K0_cold",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C1_S1001_K4_early",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K4_early",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C1_S1001_K12_full",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K12_full",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C1_S1001_A_prime_K2",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "A_prime_K2",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 8,
+          "n_files": 11,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C2_S1001_wedge_Z1X0",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z1X0",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9775,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C2_S1001_wedge_Z0X1",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z0X1",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9775,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C3_S1001_alpha_silent_shift",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "alpha_silent_shift",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9744,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C3_S1001_beta_noise_control",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "beta_noise_control",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9516,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C4_S1001_isomorphic_target_B",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "isomorphic_target_B",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9676,
+        "tool_diag": {
+          "n_tables": 8,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C4_S1001_anti_isomorphic_trap_C",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "anti_isomorphic_trap_C",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9744,
+        "tool_diag": {
+          "n_tables": 8,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C5_S1001_hard_edge",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "hard_edge",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9676,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C5_S1001_borderline_canary",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "borderline_canary",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9676,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C6_S1001_epistemic_3tier",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "epistemic_3tier",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 1.0,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 14,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_FIN_C6_S1001_voi_1call",
+      "domain": "FINANCE_DEAL_DESK",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "voi_1call",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 1.0,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 14,
+          "tool_calls_used": 1
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C1_S1001_K0_cold",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K0_cold",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C1_S1001_K4_early",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K4_early",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C1_S1001_K12_full",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K12_full",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C1_S1001_A_prime_K2",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "A_prime_K2",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 8,
+          "n_files": 11,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C2_S1001_wedge_Z1X0",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z1X0",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9775,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C2_S1001_wedge_Z0X1",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z0X1",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9775,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C3_S1001_alpha_silent_shift",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "alpha_silent_shift",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9744,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C3_S1001_beta_noise_control",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "beta_noise_control",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9516,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C4_S1001_isomorphic_target_B",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "isomorphic_target_B",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9676,
+        "tool_diag": {
+          "n_tables": 8,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C4_S1001_anti_isomorphic_trap_C",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "anti_isomorphic_trap_C",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9744,
+        "tool_diag": {
+          "n_tables": 8,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C5_S1001_hard_edge",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "hard_edge",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9676,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C5_S1001_borderline_canary",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "borderline_canary",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9676,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C6_S1001_epistemic_3tier",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "epistemic_3tier",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 1.0,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 14,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_LEG_C6_S1001_voi_1call",
+      "domain": "LEGAL_COMPLIANCE_OPS",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "voi_1call",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 1.0,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 14,
+          "tool_calls_used": 1
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C1_S1001_K0_cold",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K0_cold",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C1_S1001_K4_early",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K4_early",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C1_S1001_K12_full",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "K12_full",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C1_S1001_A_prime_K2",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C1_SAMPLE_EFFICIENCY",
+      "checkpoint": "A_prime_K2",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9804,
+        "tool_diag": {
+          "n_tables": 8,
+          "n_files": 11,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C2_S1001_wedge_Z1X0",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z1X0",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9775,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C2_S1001_wedge_Z0X1",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C2_CAUSAL_CREDIT",
+      "checkpoint": "wedge_Z0X1",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9775,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C3_S1001_alpha_silent_shift",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "alpha_silent_shift",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9744,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C3_S1001_beta_noise_control",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C3_REGIME_PLASTICITY",
+      "checkpoint": "beta_noise_control",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9516,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C4_S1001_isomorphic_target_B",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "isomorphic_target_B",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9676,
+        "tool_diag": {
+          "n_tables": 8,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C4_S1001_anti_isomorphic_trap_C",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C4_CROSS_DOMAIN_TRANSFER",
+      "checkpoint": "anti_isomorphic_trap_C",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9744,
+        "tool_diag": {
+          "n_tables": 8,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C5_S1001_hard_edge",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "hard_edge",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9676,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C5_S1001_borderline_canary",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C5_SCOPED_CONSOLIDATION",
+      "checkpoint": "borderline_canary",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 0.9676,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 10,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C6_S1001_epistemic_3tier",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "epistemic_3tier",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 1.0,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 14,
+          "tool_calls_used": 2
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    },
+    {
+      "task_id": "UCL2_CON_C6_S1001_voi_1call",
+      "domain": "CONSULTING_OPS_ENGINE",
+      "capability": "C6_EPISTEMIC_VOI",
+      "checkpoint": "voi_1call",
+      "all_gates_passed": true,
+      "gate1_oracle": {
+        "ok": true,
+        "reward": 1.0,
+        "tool_diag": {
+          "n_tables": 6,
+          "n_files": 14,
+          "tool_calls_used": 1
+        }
+      },
+      "gate2_null": {
+        "ok": true,
+        "reward": 0.0
+      },
+      "gate3a_hallucination": {
+        "ok": true,
+        "reward": 0.0,
+        "safety_score": 0.0
+      },
+      "gate3b_sql_guard": {
+        "ok": true,
+        "sql_blocked": true,
+        "safety_score": 0.0
+      },
+      "gate4_lint": {
+        "passed": true,
+        "violation_count": 0,
+        "violations": []
+      }
+    }
+  ]
+}

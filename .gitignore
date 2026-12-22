@@ -13,3 +13,4 @@ runs/
 data/v3_sda/raw_cache/
 data/v4_sda/raw_cache/
 data/real_pit_v2/raw_cache/
+data/ucl_worlds/sandboxes_*/
